@@ -1,0 +1,45 @@
+{
+  "issue_date": "2026-11-29",
+  "issue_number": 14,
+  "generated_at": "2026-11-29T11:47:23.142538+08:00",
+  "description": "从 4 个数据通道收录 0 条 AI 研究更新，聚焦AI 研究。",
+  "ai_enabled": false,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "empty",
+      "item_count": 0,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 4,
+      "errors": []
+    }
+  ],
+  "items": []
+}
