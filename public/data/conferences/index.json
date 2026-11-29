@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-22T09:46:08.027725+00:00",
-  "total_papers": 35540,
+  "generated_at": "2026-11-29T10:22:37.800821+00:00",
+  "total_papers": 35526,
   "conferences": [
     {
       "slug": "preprints-2026",
@@ -10,72 +10,67 @@
       "kind": "preprint",
       "source_url": "https://huggingface.co/papers",
       "source": "Hugging Face Daily",
-      "paper_count": 74,
+      "paper_count": 60,
       "tracks": [
         {
           "name": "Hugging Face Daily",
-          "count": 74
+          "count": 60
         }
       ],
       "topics": [
         {
-          "name": "大模型",
-          "count": 32,
-          "share": 43.2
-        },
-        {
-          "name": "训练与系统",
-          "count": 29,
-          "share": 39.2
+          "name": "Agent",
+          "count": 24,
+          "share": 40.0
         },
         {
           "name": "评测与安全",
-          "count": 23,
-          "share": 31.1
+          "count": 22,
+          "share": 36.7
         },
         {
-          "name": "多模态",
-          "count": 18,
-          "share": 24.3
+          "name": "训练与系统",
+          "count": 21,
+          "share": 35.0
         },
         {
-          "name": "Agent",
-          "count": 18,
-          "share": 24.3
+          "name": "大模型",
+          "count": 19,
+          "share": 31.7
         },
         {
           "name": "生成与视觉",
           "count": 15,
-          "share": 20.3
-        },
-        {
-          "name": "推理",
-          "count": 12,
-          "share": 16.2
+          "share": 25.0
         },
         {
           "name": "机器人与具身",
-          "count": 7,
-          "share": 9.5
+          "count": 12,
+          "share": 20.0
+        },
+        {
+          "name": "多模态",
+          "count": 10,
+          "share": 16.7
         },
         {
           "name": "检索与知识",
-          "count": 7,
-          "share": 9.5
+          "count": 8,
+          "share": 13.3
+        },
+        {
+          "name": "推理",
+          "count": 4,
+          "share": 6.7
         },
         {
           "name": "AI for Science",
-          "count": 3,
-          "share": 4.1
-        },
-        {
-          "name": "语音与音频",
           "count": 2,
-          "share": 2.7
+          "share": 3.3
         }
       ],
-      "summary": "高质量预印本 2026 共收录 74 篇论文，覆盖 1 个 Track。主题信号最集中的方向为大模型（32篇，43.2%）、训练与系统（29篇，39.2%）、评测与安全（23篇，31.1%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 6 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "summary": "高质量预印本 2026 共收录 60 篇论文，覆盖 1 个 Track。主题信号最集中的方向为Agent（24篇，40.0%）、评测与安全（22篇，36.7%）、训练与系统（21篇，35.0%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 5 篇未能通过关键词明确归类。",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -196,63 +191,63 @@
       ],
       "topics": [
         {
-          "name": "评测与安全",
-          "count": 452,
-          "share": 46.4
-        },
-        {
-          "name": "检索与知识",
-          "count": 387,
-          "share": 39.7
+          "name": "大模型",
+          "count": 135,
+          "share": 13.9
         },
         {
           "name": "训练与系统",
-          "count": 352,
-          "share": 36.1
+          "count": 97,
+          "share": 10.0
         },
         {
-          "name": "大模型",
-          "count": 261,
-          "share": 26.8
+          "name": "评测与安全",
+          "count": 92,
+          "share": 9.4
         },
         {
           "name": "Agent",
-          "count": 170,
-          "share": 17.5
-        },
-        {
-          "name": "推理",
-          "count": 120,
-          "share": 12.3
-        },
-        {
-          "name": "多模态",
-          "count": 109,
-          "share": 11.2
+          "count": 72,
+          "share": 7.4
         },
         {
           "name": "生成与视觉",
-          "count": 98,
-          "share": 10.1
+          "count": 62,
+          "share": 6.4
+        },
+        {
+          "name": "推理",
+          "count": 59,
+          "share": 6.1
+        },
+        {
+          "name": "多模态",
+          "count": 59,
+          "share": 6.1
+        },
+        {
+          "name": "检索与知识",
+          "count": 58,
+          "share": 6.0
         },
         {
           "name": "AI for Science",
-          "count": 76,
-          "share": 7.8
+          "count": 38,
+          "share": 3.9
         },
         {
           "name": "机器人与具身",
-          "count": 33,
-          "share": 3.4
+          "count": 20,
+          "share": 2.1
         },
         {
           "name": "语音与音频",
-          "count": 20,
-          "share": 2.1
+          "count": 11,
+          "share": 1.1
         }
       ],
-      "summary": "IJCAI 2026 共收录 974 篇论文，覆盖 26 个 Track。主题信号最集中的方向为评测与安全（452篇，46.4%）、检索与知识（387篇，39.7%）、训练与系统（352篇，36.1%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 66 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "summary": "IJCAI 2026 共收录 974 篇论文，覆盖 26 个 Track。主题信号最集中的方向为大模型（135篇，13.9%）、训练与系统（97篇，10.0%）、评测与安全（92篇，9.4%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 478 篇未能通过关键词明确归类。",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -329,7 +324,7 @@
         }
       ],
       "summary": "ICML 2026 共收录 6552 篇论文，覆盖 1 个 Track。主题信号最集中的方向为训练与系统（3163篇，48.3%）、评测与安全（2786篇，42.5%）、大模型（2703篇，41.3%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 400 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -406,7 +401,7 @@
         }
       ],
       "summary": "ICLR 2026 共收录 5468 篇论文，覆盖 1 个 Track。主题信号最集中的方向为训练与系统（2723篇，49.8%）、大模型（2511篇，45.9%）、评测与安全（2328篇，42.6%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 242 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -495,7 +490,7 @@
         }
       ],
       "summary": "EMNLP 2026 共收录 5534 篇论文，覆盖 4 个 Track。主题信号最集中的方向为大模型（2055篇，37.1%）、评测与安全（1059篇，19.1%）、Agent（948篇，17.1%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 1137 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -580,7 +575,7 @@
         }
       ],
       "summary": "CVPR 2026 共收录 4042 篇论文，覆盖 3 个 Track。主题信号最集中的方向为生成与视觉（820篇，20.3%）、多模态（664篇，16.4%）、大模型（416篇，10.3%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 1687 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -673,7 +668,7 @@
         }
       ],
       "summary": "ACL 2026 共收录 4698 篇论文，覆盖 5 个 Track。主题信号最集中的方向为大模型（1905篇，40.5%）、评测与安全（918篇，19.5%）、推理（806篇，17.2%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 834 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -704,6 +699,10 @@
           "count": 102
         },
         {
+          "name": "AAAI-26 Technical Tracks 6",
+          "count": 101
+        },
+        {
           "name": "AAAI-26 Technical Tracks 8",
           "count": 101
         },
@@ -713,10 +712,6 @@
         },
         {
           "name": "AAAI-26 Technical Tracks 14",
-          "count": 101
-        },
-        {
-          "name": "AAAI-26 Technical Tracks 6",
           "count": 101
         },
         {
@@ -732,19 +727,19 @@
           "count": 100
         },
         {
-          "name": "AAAI-26 Technical Tracks 10",
-          "count": 100
-        },
-        {
           "name": "AAAI-26 Technical Tracks 11",
           "count": 100
         },
         {
-          "name": "AAAI-26 Technical Tracks 12",
+          "name": "AAAI-26 Technical Tracks 10",
           "count": 100
         },
         {
           "name": "AAAI-26 Technical Tracks 13",
+          "count": 100
+        },
+        {
+          "name": "AAAI-26 Technical Tracks 12",
           "count": 100
         },
         {
@@ -846,7 +841,7 @@
         }
       ],
       "summary": "AAAI 2026 共收录 2375 篇论文，覆盖 25 个 Track。主题信号最集中的方向为生成与视觉（398篇，16.8%）、多模态（265篇，11.2%）、大模型（262篇，11.0%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 1062 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     },
@@ -931,7 +926,7 @@
         }
       ],
       "summary": "NeurIPS 2025 共收录 5823 篇论文，覆盖 3 个 Track。主题信号最集中的方向为大模型（1046篇，18.0%）、训练与系统（848篇，14.6%）、评测与安全（624篇，10.7%）。同一论文可以属于多个主题，因此主题计数不用于计算论文总量；本期有 2623 篇未能通过关键词明确归类。",
-      "generated_at": "2026-11-22T09:46:08.027725+00:00",
+      "generated_at": "2026-11-29T10:22:37.800821+00:00",
       "errors": [],
       "status": "complete"
     }
@@ -939,8 +934,8 @@
   "topics": [
     {
       "name": "大模型",
-      "count": 11191,
-      "share": 31.5,
+      "count": 11052,
+      "share": 31.1,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -980,19 +975,19 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 261
+          "count": 135
         },
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 32
+          "count": 19
         }
       ]
     },
     {
       "name": "训练与系统",
-      "count": 9063,
-      "share": 25.5,
+      "count": 8800,
+      "share": 24.8,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1025,26 +1020,26 @@
           "count": 391
         },
         {
-          "slug": "ijcai-2026",
-          "name": "IJCAI 2026",
-          "count": 352
-        },
-        {
           "slug": "aaai-2026",
           "name": "AAAI 2026",
           "count": 247
         },
         {
+          "slug": "ijcai-2026",
+          "name": "IJCAI 2026",
+          "count": 97
+        },
+        {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 29
+          "count": 21
         }
       ]
     },
     {
       "name": "评测与安全",
-      "count": 8831,
-      "share": 24.8,
+      "count": 8470,
+      "share": 23.8,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1072,11 +1067,6 @@
           "count": 624
         },
         {
-          "slug": "ijcai-2026",
-          "name": "IJCAI 2026",
-          "count": 452
-        },
-        {
           "slug": "cvpr-2026",
           "name": "CVPR 2026",
           "count": 410
@@ -1087,16 +1077,21 @@
           "count": 231
         },
         {
+          "slug": "ijcai-2026",
+          "name": "IJCAI 2026",
+          "count": 92
+        },
+        {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 23
+          "count": 22
         }
       ]
     },
     {
       "name": "检索与知识",
-      "count": 5560,
-      "share": 15.6,
+      "count": 5232,
+      "share": 14.7,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1119,11 +1114,6 @@
           "count": 516
         },
         {
-          "slug": "ijcai-2026",
-          "name": "IJCAI 2026",
-          "count": 387
-        },
-        {
           "slug": "neurips-2025",
           "name": "NeurIPS 2025",
           "count": 238
@@ -1139,16 +1129,21 @@
           "count": 117
         },
         {
+          "slug": "ijcai-2026",
+          "name": "IJCAI 2026",
+          "count": 58
+        },
+        {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 7
+          "count": 8
         }
       ]
     },
     {
       "name": "推理",
-      "count": 4775,
-      "share": 13.4,
+      "count": 4706,
+      "share": 13.2,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1188,19 +1183,19 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 120
+          "count": 59
         },
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 12
+          "count": 4
         }
       ]
     },
     {
       "name": "生成与视觉",
-      "count": 4060,
-      "share": 11.4,
+      "count": 4024,
+      "share": 11.3,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1240,7 +1235,7 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 98
+          "count": 62
         },
         {
           "slug": "preprints-2026",
@@ -1250,61 +1245,9 @@
       ]
     },
     {
-      "name": "Agent",
-      "count": 3863,
-      "share": 10.9,
-      "conferences": [
-        {
-          "slug": "emnlp-2026",
-          "name": "EMNLP 2026",
-          "count": 948
-        },
-        {
-          "slug": "icml-2026",
-          "name": "ICML 2026",
-          "count": 879
-        },
-        {
-          "slug": "acl-2026",
-          "name": "ACL 2026",
-          "count": 708
-        },
-        {
-          "slug": "iclr-2026",
-          "name": "ICLR 2026",
-          "count": 656
-        },
-        {
-          "slug": "neurips-2025",
-          "name": "NeurIPS 2025",
-          "count": 263
-        },
-        {
-          "slug": "ijcai-2026",
-          "name": "IJCAI 2026",
-          "count": 170
-        },
-        {
-          "slug": "cvpr-2026",
-          "name": "CVPR 2026",
-          "count": 138
-        },
-        {
-          "slug": "aaai-2026",
-          "name": "AAAI 2026",
-          "count": 83
-        },
-        {
-          "slug": "preprints-2026",
-          "name": "高质量预印本 2026",
-          "count": 18
-        }
-      ]
-    },
-    {
       "name": "多模态",
-      "count": 3858,
-      "share": 10.9,
+      "count": 3800,
+      "share": 10.7,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1344,19 +1287,71 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 109
+          "count": 59
         },
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 18
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "Agent",
+      "count": 3771,
+      "share": 10.6,
+      "conferences": [
+        {
+          "slug": "emnlp-2026",
+          "name": "EMNLP 2026",
+          "count": 948
+        },
+        {
+          "slug": "icml-2026",
+          "name": "ICML 2026",
+          "count": 879
+        },
+        {
+          "slug": "acl-2026",
+          "name": "ACL 2026",
+          "count": 708
+        },
+        {
+          "slug": "iclr-2026",
+          "name": "ICLR 2026",
+          "count": 656
+        },
+        {
+          "slug": "neurips-2025",
+          "name": "NeurIPS 2025",
+          "count": 263
+        },
+        {
+          "slug": "cvpr-2026",
+          "name": "CVPR 2026",
+          "count": 138
+        },
+        {
+          "slug": "aaai-2026",
+          "name": "AAAI 2026",
+          "count": 83
+        },
+        {
+          "slug": "ijcai-2026",
+          "name": "IJCAI 2026",
+          "count": 72
+        },
+        {
+          "slug": "preprints-2026",
+          "name": "高质量预印本 2026",
+          "count": 24
         }
       ]
     },
     {
       "name": "AI for Science",
-      "count": 1083,
-      "share": 3.0,
+      "count": 1044,
+      "share": 2.9,
       "conferences": [
         {
           "slug": "icml-2026",
@@ -1389,25 +1384,25 @@
           "count": 79
         },
         {
-          "slug": "ijcai-2026",
-          "name": "IJCAI 2026",
-          "count": 76
-        },
-        {
           "slug": "aaai-2026",
           "name": "AAAI 2026",
           "count": 59
         },
         {
+          "slug": "ijcai-2026",
+          "name": "IJCAI 2026",
+          "count": 38
+        },
+        {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 3
+          "count": 2
         }
       ]
     },
     {
       "name": "机器人与具身",
-      "count": 1009,
+      "count": 1001,
       "share": 2.8,
       "conferences": [
         {
@@ -1448,19 +1443,19 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 33
+          "count": 20
         },
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 7
+          "count": 12
         }
       ]
     },
     {
       "name": "语音与音频",
-      "count": 664,
-      "share": 1.9,
+      "count": 653,
+      "share": 1.8,
       "conferences": [
         {
           "slug": "acl-2026",
@@ -1500,17 +1495,12 @@
         {
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
-          "count": 20
-        },
-        {
-          "slug": "preprints-2026",
-          "name": "高质量预印本 2026",
-          "count": 2
+          "count": 11
         }
       ]
     }
   ],
-  "classified_papers": 27483,
-  "unclassified_papers": 8057,
-  "summary": "全部论文库共 35540 篇，其中 27483 篇获得至少一个主题标签，8057 篇暂未明确归类。主题信号最强的方向为大模型（11191篇）、训练与系统（9063篇）、评测与安全（8831篇）、检索与知识（5560篇）、推理（4775篇）。主题支持多标签，因此各主题计数之和大于论文总数。"
+  "classified_papers": 27058,
+  "unclassified_papers": 8468,
+  "summary": "全部论文库共 35526 篇，其中 27058 篇获得至少一个主题标签，8468 篇暂未明确归类。主题信号最强的方向为大模型（11052篇）、训练与系统（8800篇）、评测与安全（8470篇）、检索与知识（5232篇）、推理（4706篇）。主题支持多标签，因此各主题计数之和大于论文总数。"
 }
