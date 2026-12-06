@@ -1,0 +1,216 @@
+{
+  "issue_date": "2026-12-06",
+  "issue_number": 20,
+  "generated_at": "2026-12-06T11:59:07.238089+08:00",
+  "description": "从 4 个数据通道收录 5 条 AI 研究更新，聚焦综合、训练与系统、评测与安全。",
+  "ai_enabled": true,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "empty",
+      "item_count": 0,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "partial",
+      "item_count": 8,
+      "errors": [
+        "Google DeepMind: Invalid XML from Google DeepMind: not well-formed (invalid token): line 1, column 0"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "crossref-64ee711cb987",
+      "title": "Memory-Guided Completion Network for Incomplete-Modality Text-Based Person Re-Identification",
+      "summary": "",
+      "authors": [
+        "Yixiu Liu",
+        "Qiang Chen",
+        "Shaoxiong Zhang",
+        "Chenggang Yan",
+        "Yunhong Wang"
+      ],
+      "url": "https://doi.org/10.1007/s11263-026-03141-2",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "IJCV",
+      "kind": "journal",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "venue": "International Journal of Computer Vision",
+      "tags": [
+        "综合",
+        "IJCV"
+      ],
+      "score": 30.25,
+      "zh_title": "以文字为基础的不完整补全网络",
+      "zh_summary": "以文字为基础的不完整补全网络",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1007/s11263-026-03141-2",
+      "dedupe_keys": [
+        "doi:10.1007/s11263-026-03141-2",
+        "external:10.1007/s11263-026-03141-2",
+        "title:memoryguidedcompletionnetworkforincompletemodalitytextbasedpersonreidentification",
+        "url:https://doi.org/10.1007/s11263-026-03141-2"
+      ]
+    },
+    {
+      "id": "huggingface-8c1cd23afc8a",
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We introduce OcuBench, a multi-source benchmark comprising 10,280 controllable synthetic pairs, 732 real-input pseudo-pairs, and 458 independent real-world test images, supporting both paired evaluation and assessment beyond generated supervision. We further propose OcuFlow, an ocular-adaptive pixel MeanFlow (pMF) framework for efficient, detail-preserving restoration. It combines geometry-adaptive representation with one-step pMF to focus reconstruction on reflection-obscured ocular regions, together with native-resolution frequency-preserving synthesis to retain reliable observed details. Experiments across diverse reflection conditions demonstrate that OcuFlow achieves consistent advantages in reflection removal quality, ocular fidelity, and efficiency. In a blind user study, it receives 67.32% of selections, 6.2times the next-best share. The code and dataset will be released at https://github.com/NTU-AI4X/OcuFlow.",
+      "authors": [
+        "Tao Liu",
+        "Youwei Pang",
+        "Kailai Zhou",
+        "Jiaming Zuo",
+        "Hanqi Liu",
+        "Wei Ji",
+        "Peng-Tao Jiang",
+        "Xiaofeng Liu",
+        "Weisi Lin",
+        "Xiaoqi Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2610.10703",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-11-21T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "生成与创造",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 21.5,
+      "zh_title": "透视玻璃:多来源基准和眼镜反射的显像素均价",
+      "zh_summary": "眼镜反射清除对于智能手机成像,视频会议,以及其他以面部为中心的视觉应用都很重要. 这项任务具有挑战性,因为反射范围从轻度光度污染到严重视障,需要有选择地矫正和合理重建,而不改变身份或自然外观。 现有数据集涵盖有限的反射条件,将泛化到复杂的现实世界场景和系统评价. 我们采用Ocu Bench这一多源基准,包括10,280对可控合成对、732个实际输入伪页和458个独立真实世界测试图像,支持在生成的监督之外进行对配评价和评估。 我们进一步提议",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2610.10703",
+      "dedupe_keys": [
+        "arxiv:2610.10703",
+        "external:2610.10703",
+        "title:seeingthroughtheglareamultisourcebenchmarkandocularadaptivepixelmeanflowforeyeglassreflectionremoval",
+        "url:https://arxiv.org/abs/2610.10703"
+      ]
+    },
+    {
+      "id": "rss-23c5883870b9",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "authors": [],
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "OpenAI",
+      "kind": "report",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "venue": "OpenAI 官方博客",
+      "tags": [
+        "评测与安全",
+        "Company"
+      ],
+      "score": 18.5,
+      "zh_title": "人民必须掌握未来",
+      "zh_summary": "OpenAI提出共享AI安全标准的起点,以帮助确保人们在AI能力增强时保持控制.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:peoplemustremainincontrolofthefuture",
+        "url:https://openai.com/index/people-must-remain-in-control-of-the-future"
+      ]
+    },
+    {
+      "id": "rss-b63bbad0bce5",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
+      "authors": [
+        "Ayush Gupta",
+        "Hima Varshini Surisetty",
+        "Sreevidya Bollineni",
+        "Varad Ingale",
+        "Tuhina Tripathi",
+        "Abhishek Lalwani",
+        "Somya Chatterjee",
+        "Sadid Hasan"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Microsoft Research",
+      "kind": "report",
+      "published_at": "2026-11-30T17:00:54+00:00",
+      "venue": "Microsoft Research 官方博客",
+      "tags": [
+        "综合",
+        "Research Blog"
+      ],
+      "score": 16.0,
+      "zh_title": "被遗忘,还是躲起来? 压力测试AI模型如何解开学习",
+      "zh_summary": "当AI“忘记”时, 标准测试可以表明AI模型成功遗忘了具体信息. 一项受控的微软研究发现,当研究人员改变问题并使用战略提示时,情况会有所不同. 调查结果表明,在看似信息被遗忘和使其无法恢复之间存在着差距。 被遗忘的帖子,还是只是隐藏? 在微软研究中,",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:forgottenorjusthiddenstresstestinghowaimodelsunlearn",
+        "url:https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+      ]
+    },
+    {
+      "id": "rss-35383be4c8de",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "authors": [],
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Google AI",
+      "kind": "report",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "venue": "Google AI 官方博客",
+      "tags": [
+        "综合",
+        "Search",
+        "AI"
+      ],
+      "score": 16.0,
+      "zh_title": "我们正在推出搜索服务历史的新模式训练控制.",
+      "zh_summary": "使用新设置管理您的 Google 数据, 允许您选择退出 AI 训练, 同时保留您的搜索、 地图和购物历史 。 更新你的。",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:wererollingoutanewmodeltrainingcontrolforsearchserviceshistory",
+        "url:https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+      ]
+    }
+  ]
+}
