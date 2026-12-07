@@ -1,0 +1,506 @@
+{
+  "issue_date": "2026-12-07",
+  "issue_number": 21,
+  "generated_at": "2026-12-07T12:19:27.278050+08:00",
+  "description": "从 4 个数据通道收录 11 条 AI 研究更新，聚焦大模型、训练与系统、生成与创造。",
+  "ai_enabled": true,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "empty",
+      "item_count": 0,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "crossref-27b1aa1894c7",
+      "title": "Implicit Semantic Recovery and Matching: A Unified Probabilistic Perspective for Zero-Shot Video Moment Localization",
+      "summary": "",
+      "authors": [
+        "Zezhong Lv",
+        "Bing Su",
+        "Jun Zhang",
+        "Guangyue Niu",
+        "Jian Zhao",
+        "Limei Song"
+      ],
+      "url": "https://doi.org/10.1007/s11263-026-03155-w",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "IJCV",
+      "kind": "journal",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "venue": "International Journal of Computer Vision",
+      "tags": [
+        "生成与创造",
+        "IJCV"
+      ],
+      "score": 32.73,
+      "zh_title": "隐含语义恢复与匹配:零热视频瞬间本地化的统一概率视角",
+      "zh_summary": "隐含语义恢复与匹配:零热视频瞬间本地化的统一概率视角",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1007/s11263-026-03155-w",
+      "dedupe_keys": [
+        "doi:10.1007/s11263-026-03155-w",
+        "external:10.1007/s11263-026-03155-w",
+        "title:implicitsemanticrecoveryandmatchingaunifiedprobabilisticperspectiveforzeroshotvideomomentlocalization",
+        "url:https://doi.org/10.1007/s11263-026-03155-w"
+      ]
+    },
+    {
+      "id": "huggingface-e8e4c8df195e",
+      "title": "Robots Should Not Start Over",
+      "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence. Using this context, the VLM determines how past experience applies to the current scene and takes new measurements where needed to adapt its actions. Feedback from these actions then informs the memory agent's revisions, closing a recursive loop in which experience guides execution and execution refines experience. Evaluations in simulation and on real robots demonstrate the value of carrying experience forward: SnowBall achieves an average success rate of 56.50% on RoboDojo, while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%. Further evaluations show fewer control decisions in later successful Franka trials and reuse across tasks and embodiments. Together, these results show why robots should not start over with every new task.",
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Shaohan Yu",
+        "Yong Wang",
+        "Ken Li",
+        "Jiazhe Wei",
+        "Wende Tan",
+        "Yujun Shen",
+        "Yukang Cao",
+        "Chenyang Si"
+      ],
+      "url": "https://arxiv.org/abs/2612.05284",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "community pick"
+      ],
+      "score": 30.73,
+      "zh_title": "机器人不应该重新开始",
+      "zh_summary": "新的任务集并不总是一个新的问题。 过去尝试可能已经掌握了机器人下次成功的关键. 成功提供了继续前进的战略;失败、前进的教训。 把这些经验带入类似的任务中,让机器人在前作的基础上更进一步,而不是重新开始. 我们介绍SnowBall, 这个框架将过去的机器人处决变成可重复使用的经验, 一个内存智能体首先将执行记录转化为有条件的案件和可重复使用的知识,为VLM提供适用条件和佐证. 利用这一背景,VLM确定过去的经验如何适用于当前场景,并在必要时采取新的测量方法来调整其行动. 饲料",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.05284",
+      "dedupe_keys": [
+        "arxiv:2612.05284",
+        "external:2612.05284",
+        "title:robotsshouldnotstartover",
+        "url:https://arxiv.org/abs/2612.05284"
+      ]
+    },
+    {
+      "id": "huggingface-50406db03e18",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
+      "authors": [
+        "Longbin Ji",
+        "Wenxue Li",
+        "Kaifei Wang",
+        "Yujia Zhang",
+        "Jiaqi Xu",
+        "Songlian Li",
+        "Xiaodi Li",
+        "Le Wang",
+        "Quande Liu",
+        "Xi Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.07890",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "Agent",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 27.23,
+      "zh_title": "代码V:通过智能体编码调制视频生成",
+      "zh_summary": "录像制作的最新进展 正在改变范式 从粗糙的合成转向精细的精细的导演控制。 然而,现有的模型仍然难以满足复杂、构成上的制约因素,特别是在实现精细的意向一致、准确和表现性的运动动态以及各种镜头和观点之间持续的场景状态一致性方面。 为了应对这些挑战,我们提出了CodeV, 这个框架由代码驱动的spatiotopal代用生成与基于传播的光现实主义视频合成。 为了在错综复杂的制约下构建准确的代词,我们开发了用于协调约束解释、瞬间规划、适应运动模型和鳕鱼的等级智能体管弦乐团。",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.07890",
+      "dedupe_keys": [
+        "arxiv:2612.07890",
+        "external:2612.07890",
+        "title:codevtamingvideogenerationviaagenticcoding",
+        "url:https://arxiv.org/abs/2612.07890"
+      ]
+    },
+    {
+      "id": "huggingface-8df8a6fe8cd0",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.",
+      "authors": [
+        "Minhyuk Hwang",
+        "Joonghyuk Shin",
+        "Jaesik Park"
+      ],
+      "url": "https://arxiv.org/abs/2612.07628",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "生成与创造",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 24.73,
+      "zh_title": "PokéWorld:训练视频世界模式 一个小时长的角色扮演游戏",
+      "zh_summary": "视频世界模式显示,在互动投入之后,可能出现一代人,但其结果可能与遥远的历史不同。 据我们所知,我们首先研究这个在游戏时间上的差距:在Pokémon Emerald中,选择几分钟到几小时前就决定屏幕上出现什么,还是应该发生一个故事事件。 由于缺乏这样的基准,我们从附有程序状态注释的游戏游戏中构建了PokéLogic,测试输入效果,持久性和历史依赖事件,包括模型是否回顾了在开始(伙伴)时选择的Pokémon,并开始与过去的游戏游戏一致的故事事件. 使用这个基准,我们发现标准训练在长文本游戏逻辑上失败,并提议PokéWorld,一个三阶段训练r",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.07628",
+      "dedupe_keys": [
+        "arxiv:2612.07628",
+        "external:2612.07628",
+        "title:pokéworldtrainingvideoworldmodelsforanhourslongroleplayinggame",
+        "url:https://arxiv.org/abs/2612.07628"
+      ]
+    },
+    {
+      "id": "huggingface-28cc046a90a2",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
+      "authors": [
+        "Gongjie Zhang",
+        "Lanting Zeng",
+        "Hang-Yu Fan",
+        "Zuping Xi",
+        "Xinyi Wu",
+        "Siquan Li",
+        "Yihe Huang",
+        "Quyu Kong",
+        "Panrong Tong",
+        "Hui Xue",
+        "Jianan Zhang",
+        "Steven Hoi",
+        "Jialing Tao",
+        "Geng Hong",
+        "Yue Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.07271",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "检索与知识",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 24.73,
+      "zh_title": "移动世界安全:确定安全和兼容的移动用途智能体的基准",
+      "zh_summary": "通过图形用户界面操作智能手机的移动用户智能体正在从研究原型推进到商业个人助理. 他们利用个人数据、付款和装置设置,使安全成为部署的核心挑战,但是仍然缺乏对安全和遵守情况的全面评价。 以前的工作有三个限制。 首先,现有基准只涵盖次级风险,往往侧重于迅速注射或隐私。 其次,它们忽略了精细的应用规则,这些规则定义了哪些业务智能体可以履行 -- -- 随着应用治理的不断发展而新出现的要求,而用户同意的限制是不能超越的。 第三,它们没有充分评估自主性:智能体是否寻求澄清或授权",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.07271",
+      "dedupe_keys": [
+        "arxiv:2612.07271",
+        "external:2612.07271",
+        "title:mobileworldsafetybenchmarkingsafeandcompliantmobileuseagents",
+        "url:https://arxiv.org/abs/2612.07271"
+      ]
+    },
+    {
+      "id": "huggingface-b6bf9770fe71",
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images. DaRo constructs a distribution corridor by matching rollout-state distributions at each step to those of target images noised to the same level. It measures energy distance between token feature distributions from a frozen visual encoder to encourage mode coverage. Each loss updates only the step that produced the corresponding state, avoiding backpropagation through the full rollout. Across Qwen-Image, Z-Image and HunyuanImage-3.0, DaRo consistently improves image quality over teacher-based and reward-based post-training baselines, shifts the output distribution toward the target data, and preserves substantially more sample diversity than existing few-step models. The code and project page are available at: https://baojudezeze.github.io/DaRo/",
+      "authors": [
+        "Zeyu Jiang",
+        "Lai Man Po",
+        "Yuying Hao",
+        "Xinlong Sun",
+        "Xuyuan Xu",
+        "Guoping Gong",
+        "Yexin Wang",
+        "Xi Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.05783",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "检索与知识",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 23.23,
+      "zh_title": "True Teacher Is Data: 将扩散启动与数据发布匹配",
+      "zh_summary": "传播后训练一般依靠教师分数或中间预测,黑盒发电机无法使用,学生只能接受教师分配. 直接的微调会监督前哨数据,使模型的采样状态得不到监督. 我们建议数据对齐的推出分配匹配(DaRo),监督信号完全来自目标图像. DaRo通过将每个步骤的推出状态分布与同级标靶图像的分布相匹配,构建了分布走廊. 它测量符状特征分布与冷冻的视觉编码器之间的能量距离,以鼓励模式覆盖. 每个损失只更新产生相应状态的步骤, 避免",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.05783",
+      "dedupe_keys": [
+        "arxiv:2612.05783",
+        "external:2612.05783",
+        "title:thetrueteacherisdatamatchingdiffusionrolloutstodatadistributions",
+        "url:https://arxiv.org/abs/2612.05783"
+      ]
+    },
+    {
+      "id": "huggingface-8eab39dc4d15",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+      "authors": [
+        "Zoooo Team",
+        "Zeyu Zhang",
+        "Xianghao Kong",
+        "Songlin Yang",
+        "Longji Huang",
+        "Mingchen Li",
+        "Xuyi Yang",
+        "Hohin Kwan",
+        "Shiqin Hou",
+        "Yudi Xie",
+        "Siyu Huang",
+        "Xuhuan Shen",
+        "Eddy Chen",
+        "Lvmin Zhang",
+        "Anyi Rao"
+      ],
+      "url": "https://arxiv.org/abs/2611.35062",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 21.5,
+      "zh_title": "走向社会世界模式:新兴故事和可玩电影世界",
+      "zh_summary": "我们设想的社会世界模式可以维持持续不断演变的虚拟社会,其中自主的角色可以积累经验,发展关系,并创造人们可以观看、进入和影响的故事。 要实现这一愿景,就必须维护将事件、关系和用户行动长期联系在一起的社会原因和后果。 我们提出Zoooo-WM,这是朝着这个愿景迈出的一步,它是围绕三个关键能力构建的:长视社会进化,明确的国家控制,以及多智能体互动。 这些能力支持不断发展的社会历史,从这些历史中可以发现有意义的故事,从不同的角度来体验,并通过用户参与塑造。 通过带来 新兴的故事telli",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2611.35062",
+      "dedupe_keys": [
+        "arxiv:2611.35062",
+        "external:2611.35062",
+        "title:towardsocialworldmodelsemergentstoriesandplayablecinematicworlds",
+        "url:https://arxiv.org/abs/2611.35062"
+      ]
+    },
+    {
+      "id": "huggingface-7fd0bca2f0d8",
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, text encoder, or VAE at inference, CoRe matches a same-data contrastive-only baseline in global understanding and reaches COCO-30K FID 10.10, comparable to much larger generators built on pretrained components. In controlled comparisons at equal data and architecture, CoRe generates better in both directions (text to image and image to text) than a representation shaped by understanding alone and then frozen, and follows prompts better than generating in a space that understanding does not shape. In the other direction, with an attentive segmentation probe, on monocular depth, and when read by a frozen language model, CoRe surpasses the contrastive-only baseline: generation adds information that stronger readouts reach. Because generation runs inside the understanding representation, frozen real-image probes read and steer intermediate states and the model ranks its own samples without extra training. Because both modalities use continuous flows, both also distill to a few steps. Our controls indicate why one representation suffices: understanding organizes the representation semantically, while generation makes it retain more information.",
+      "authors": [
+        "Hangke Sui",
+        "Chang Li",
+        "Yuyan Li",
+        "Mohammad Haris Baig",
+        "Daniel Ulbricht"
+      ],
+      "url": "https://arxiv.org/abs/2611.31397",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-11-23T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 21.5,
+      "zh_title": "Core: 共同学习背景说明,以了解和生成",
+      "zh_summary": "我们引入了CoRe, 在其中,理解和生成共同塑造了一个图像的背景代表和一个文本,从零开始训练。 每个表示值被读作理解,条件为另一种模式,是该模式由高斯噪音持续流产生的空间. CoRe在CC12M上训练了383M参数,没有经过预先训练的语言模型,文本编码器,或推断的VAE,因此与全球理解中的同一数据对比性唯一基线相匹配,并达到了COCO-30K FID 10.10,与在预先训练的组件上建造的更大的发电机相当. 在对等数据和架构进行控制比较时, CoRe 生成的双向(文本到图像和图像到文本)胜过代表式",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2611.31397",
+      "dedupe_keys": [
+        "arxiv:2611.31397",
+        "external:2611.31397",
+        "title:corejointlylearningcontextualrepresentationsforunderstandingandgeneration",
+        "url:https://arxiv.org/abs/2611.31397"
+      ]
+    },
+    {
+      "id": "huggingface-7e88d942fb60",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
+      "authors": [
+        "Kunlun Zhu",
+        "Hongyi Du",
+        "Junyu Lu",
+        "Zhenhailong Wang",
+        "Cheng Qian",
+        "Zhongzhu Zhou",
+        "Malavika Venu",
+        "Xiangru Tang",
+        "Xiaomin Li",
+        "Pan Lu",
+        "Shang Zhu",
+        "Jiaxuan You",
+        "James Zou",
+        "Heng Ji",
+        "Gene Robinson"
+      ],
+      "url": "https://arxiv.org/abs/2612.06455",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "Agent",
+        "community pick"
+      ],
+      "score": 20.73,
+      "zh_title": "NatureSwarm:大型LLM多智能体系统的自然激励协调",
+      "zh_summary": "LLM多智能体系统越来越依赖于一个协调员,一个能读出每份报告并给出每个命令的智能体,因此其负载随团队而增长,其故障阻止了它. 动物组没有协调 在这里,我们测量LLM多智能体系统中中央协调的限度,并显示无领袖动物团体的机制何时做得更好. 在最多有1 024名智能体商(动物团体的集体决定、无人机救援和流行病反应)的三张试验床上,我们比较了一名协调员和每个协调员使用一种这种机制的设计,以及一个适应性组织NatureSwarm,这个组织通过任务采用这种机制,只跟随一名协调员,同时它迅速为小组服务。 随着队伍的成长,由较小的LLMs经营的协调员倒下了",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.06455",
+      "dedupe_keys": [
+        "arxiv:2612.06455",
+        "external:2612.06455",
+        "title:natureswarmnatureinspiredcoordinationforlargescalellmmultiagentsystems",
+        "url:https://arxiv.org/abs/2612.06455"
+      ]
+    },
+    {
+      "id": "huggingface-2a77fb6ccd2e",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "authors": [
+        "Xunhao Lai",
+        "Vito Zhang",
+        "Yufeng Yang",
+        "Weiqi Xu",
+        "Xiaoyu He",
+        "Xiaolong Li",
+        "Yanxi Wu",
+        "Haichao Zhu",
+        "Qingliang Zhang",
+        "Da Chen",
+        "Zihang Ma",
+        "Xingyi Han",
+        "Yulong Ao",
+        "Songquan Zhu",
+        "Jinkai Hu",
+        "Zhaowu Pan",
+        "Zekun Li",
+        "Jiayao Li",
+        "Ziyao Ren",
+        "Simin Xiong",
+        "Jingkai Zhou",
+        "Haohai Sun",
+        "Pengyu Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.07395",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "community pick"
+      ],
+      "score": 19.73,
+      "zh_title": "MiniMax Sparse 注意2: 边疆尺度的硬件有效长文本建模",
+      "zh_summary": "Sparse 注意会将每个查询所处理的符号数绑定,然而减少理论上的FLOP不会自动转换成端到端的速率. 在现代GPU上,实现的效率由矩阵单位算术强度,特殊功能硬件吞吐量,以及计算,通信,内存访问的管弦. 我们提出MiniMax Sparse Region 2(MSA2),它是与这些硬件限制共同设计的. 主处引入了共享-KV MQA,其中拓宽了查询头和更大的头尺寸,提升了算术强度,分期摊还软max指数成本,并实现了精细的块选择. Index Branch 仅使用低序数对多头对数进行简单最大分数",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.07395",
+      "dedupe_keys": [
+        "arxiv:2612.07395",
+        "external:2612.07395",
+        "title:minimaxsparseattention2hardwareefficientlongcontextmodelingatfrontierscale",
+        "url:https://arxiv.org/abs/2612.07395"
+      ]
+    },
+    {
+      "id": "huggingface-4633c525c07c",
+      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+      "summary": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends. We present GC-Motion, a streaming text-to-motion framework that learns from annotations of different temporal granularity. Its granularity-aware conditioning uses temporally aligned descriptions to supervise token-level diffusion forcing, while clip- and class-level captions train the same generator through whole-window denoising. A generated motion can still exhibit foot sliding when root displacement and local pose are decoded separately. Our contact-guided decoder uses predicted foot contacts and foot kinematics to adjust the horizontal root displacement before each block is emitted. Experiments show that granularity-aware conditioning reduces heading drift when incorporating additional motion data with mixed annotations. With the generator and latents fixed, contact-guided decoding lowers median stance-ankle speed from 5.08 to 1.44 cm/s. Compared with four streaming baselines, GC-Motion scores higher on text matching, smoothness, and physics while meeting our real-time targets. We further demonstrate real-time onboard generation on a full-size humanoid robot.",
+      "authors": [
+        "Leo Fung",
+        "Jamie",
+        "Jack Yu",
+        "Zhao Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.38624",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "生成与创造",
+        "机器人与具身",
+        "community pick"
+      ],
+      "score": 19.0,
+      "zh_title": "GC- Motion: 以 Granularity- Aware 条件化和联系人引导解码方式对文本进行流换",
+      "zh_summary": "流转的文本到运动产生连续运动,从一次到达一个指令,无法接触未来的提示. 训练这样的模型应该为它所描述的动作分配每个文本,然而许多运动数据集会给整个片段字幕,而不给每个动作开始和结束的地方打上标记. 我们提出GC-Motion,这是一个从不同时间颗粒性的说明中吸取教训的流转式文本对动框架。 它的颗粒感知调节使用时间对齐的描述来监督符号级的传播强制,而剪辑级和类级的字幕通过全窗解诺来训练同一个生成器. 当根移位和当地姿势分开解码时,产生的运动仍然可以显示脚滑。 我们",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2611.38624",
+      "dedupe_keys": [
+        "arxiv:2611.38624",
+        "external:2611.38624",
+        "title:gcmotionstreamingtexttomotionwithgranularityawareconditioningandcontactguideddecoding",
+        "url:https://arxiv.org/abs/2611.38624"
+      ]
+    }
+  ]
+}
