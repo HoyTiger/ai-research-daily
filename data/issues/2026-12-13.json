@@ -1,0 +1,79 @@
+{
+  "issue_date": "2026-12-13",
+  "issue_number": 26,
+  "generated_at": "2026-12-13T18:01:22.826082+08:00",
+  "description": "从 4 个数据通道收录 1 条 AI 研究更新，聚焦综合。",
+  "ai_enabled": true,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "empty",
+      "item_count": 0,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "crossref-658254412b3e",
+      "title": "Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning",
+      "summary": "",
+      "authors": [
+        "Jisu Shin",
+        "Seunghyun Shin",
+        "Hae-Gon Jeon"
+      ],
+      "url": "https://doi.org/10.1007/s11263-026-03159-6",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "IJCV",
+      "kind": "journal",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "venue": "International Journal of Computer Vision",
+      "tags": [
+        "综合",
+        "IJCV"
+      ],
+      "score": 29.87,
+      "zh_title": "场景结构指导网络:将图解分解为空间特征学习",
+      "zh_summary": "场景结构指导网络:将图解分解为空间特征学习",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1007/s11263-026-03159-6",
+      "dedupe_keys": [
+        "doi:10.1007/s11263-026-03159-6",
+        "external:10.1007/s11263-026-03159-6",
+        "title:scenestructureguidancenetworkunfoldinggraphpartitioningintospatialfeaturelearning",
+        "url:https://doi.org/10.1007/s11263-026-03159-6"
+      ]
+    }
+  ]
+}
