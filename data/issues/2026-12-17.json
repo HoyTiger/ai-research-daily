@@ -1,0 +1,1380 @@
+{
+  "issue_date": "2026-12-17",
+  "issue_number": 29,
+  "generated_at": "2026-12-17T11:17:56.323537+08:00",
+  "description": "从 5 个数据通道收录 36 条 AI 研究更新，聚焦大模型、Agent、综合。",
+  "ai_enabled": true,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "ok",
+      "item_count": 108,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "crossref-6eca59490694",
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "summary": "Modern scientific research demands fluency across a rapidly expanding ecosystem of specialized tools, from databases, simulation software and machine learning models to autonomous experimental platforms. Large language model (LLM) agents offer a promising route to such fluency, yet under the prevailing ‘LLM + tool use’ paradigm they rely on predefined tools or early-stage tool generation, limiting their adaptability and scalability to complex scientific tasks. Here we introduce CASCADE, a self-evolving agentic framework representing an early instantiation of the transition from ‘LLM + tool use’ to ‘LLM + skill acquisition’. CASCADE enables agents to master complex external tools and codify knowledge through two meta-skills: continuous learning via web search, code extraction and memory utilization; self-reflection via introspection, knowledge graph exploration and others. On SciSkillBench, a benchmark of 116 materials science and chemistry research tasks, CASCADE, even without memory, achieves a 94.5% success rate with GPT-5, versus 85.3% for Codex and 82.8% for OpenClaw at the same LLM backbone. With memory enabled, skills accumulate across runs and can be reused across models for repeated or related tasks: the success rate of GPT-4.1-mini retrieving from the memory GPT-5 built increases from 72.8% to 96.6%. We demonstrate real-world applications in computational analysis, autonomous laboratory experiments and reproduction of published results. Along with human–agent collaboration, CASCADE accumulates executable skills that can be shared across agents and scientists, moving towards scalable AI-assisted scientific research.",
+      "authors": [
+        "Xu Huang",
+        "Junwu Chen",
+        "Yuxing Fei",
+        "Zhuohan Li",
+        "Philippe Schwaller",
+        "Gerbrand Ceder"
+      ],
+      "url": "https://doi.org/10.1038/s42256-026-01350-5",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "Nature Machine Intelligence"
+      ],
+      "score": 40.29,
+      "zh_title": "通过自主发展和演变积累促进技能",
+      "zh_summary": "现代科学研究要求跨越迅速扩展的专门工具生态系统,从数据库、模拟软件和机器学习模型到自主实验平台。 大语言模型(LLM)智能体商为这种流畅提供了一条很有希望的路线,然而在流行的`LLM+工具使用 ' 范式下,他们依赖于预先定义的工具或早期工具生成,将其适应性和可扩展性限制于复杂的科学任务. 我们在此介绍CASCADE,这是一个自我演变的智能体框架,代表着从“LLM+工具使用”到“LLM+技能获取”的过渡的早期即时化。 CASCADE使智能体能够掌握复杂的外部工具,并通过两种元技能编纂知识:通过我们不断学习",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01350-5",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01350-5",
+        "external:10.1038/s42256-026-01350-5",
+        "title:cumulativeagenticskillcreationthroughautonomousdevelopmentandevolution",
+        "url:https://doi.org/10.1038/s42256-026-01350-5"
+      ]
+    },
+    {
+      "id": "huggingface-0c73943b3926",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback. Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.",
+      "authors": [
+        "Yidong Huang",
+        "Subhojyoti Mukherjee",
+        "Krishna Kumar Singh",
+        "Trung Bui",
+        "Branislav Kveton",
+        "Yong Jae Lee",
+        "Mohit Bansal"
+      ],
+      "url": "https://arxiv.org/abs/2612.25016",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "多模态",
+        "训练与系统",
+        "community pick"
+      ],
+      "score": 33.79,
+      "zh_title": "IDedit: IDentity- 为忠实视频编辑保留后训练",
+      "zh_summary": "基于指令的视频编辑需要执行期望的转换,同时保留源视频的基本内容,结构和运动. 然而,现有的评价和奖励信号很难区分预期的编辑和意想不到的变化。 视觉语言模型往往忽略微妙的空间和时间扭曲,而基于像素的度量衡则惩罚合法的外观转变. 为了克服这些局限性,我们引入了IDedit,这是一个任务意识,4D知情的保存分数,明确评价区域外观保存和瞬间结构一致性. 通过利用空间遮罩、单聚深度估计和光学流,IDedit提供了仍然可靠的保存信号",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25016",
+      "dedupe_keys": [
+        "arxiv:2612.25016",
+        "external:2612.25016",
+        "title:ideditidentitypreservingposttrainingforfaithfulvideoediting",
+        "url:https://arxiv.org/abs/2612.25016"
+      ]
+    },
+    {
+      "id": "arxiv-75a37c8aafbe",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "summary": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+      "authors": [
+        "Haoxuan Liu",
+        "Mingjiu Yang",
+        "Yaxuan Bo",
+        "Xuesong Shen",
+        "Liyuan Jiang",
+        "Ming Kong"
+      ],
+      "url": "https://arxiv.org/abs/2612.22966",
+      "pdf_url": "https://arxiv.org/pdf/2612.22966",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "检索与知识",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "score": 24.11,
+      "zh_title": "由LLM驱动的可审计机械设计、闭环设计-分析验证的循证多剂框架",
+      "zh_summary": "为解决将大语言模型(LLM)剂应用于长周期机械设计方面的问题,例如不作为计算先决条件而执行通过检索增强生成(RAG)获取的知识、通过对话历史不可靠的工程状态表述、由于缺乏参数变化的依赖-意识失败机制而过时的结果传播、以及依赖脆弱的催化而不是代码级执行的流程标准,本文建议在LLMs基础上建立一个证据限制的多智能体框架,以支持可审计机械设计。 该框架引入了建设性可审计模式,包括三个相互关联的机制:证据录取规则,其中要求每个参数",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.22966",
+      "dedupe_keys": [
+        "arxiv:2612.22966",
+        "external:2612.22966",
+        "title:anevidenceconstrainedmultiagentframeworkdrivenbyllmforauditablemechanicaldesignwithclosedloopdesignanalysisverification",
+        "url:https://arxiv.org/abs/2612.22966"
+      ]
+    },
+    {
+      "id": "rss-27fabd556247",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "authors": [],
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "OpenAI",
+      "kind": "report",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "venue": "OpenAI 官方博客",
+      "tags": [
+        "Agent",
+        "Company"
+      ],
+      "score": 23.67,
+      "zh_title": "AI的使用正在加速. 公司之间的差距也一样。",
+      "zh_summary": "2026年企业AI使用量翻了一番多,智能体商遍布各行业. 参见边疆企业如何与AI合作以及如何为2027年的智能体企业做准备.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:aiuseisacceleratingsoisthegapbetweencompanies",
+        "url:https://openai.com/index/enterprise-ai-in-2027"
+      ]
+    },
+    {
+      "id": "crossref-a5324eadefe2",
+      "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+      "summary": "",
+      "authors": [
+        "Lingdong Shen",
+        "Linlin Chao",
+        "Tang Liu",
+        "Qi Liu",
+        "Guowei Zhou",
+        "Hao Wang",
+        "Xinyue Dong",
+        "Tianhong Li",
+        "Xiaoming Zhang",
+        "Jinren Ni"
+      ],
+      "url": "https://doi.org/10.1038/s42256-026-01344-3",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "AI for Science",
+        "Nature Machine Intelligence"
+      ],
+      "score": 37.79,
+      "zh_title": "从隐含的学习到对高效蛋白质语言建模的明显结构限制",
+      "zh_summary": "从隐含的学习到对高效蛋白质语言建模的明显结构限制",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01344-3",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01344-3",
+        "external:10.1038/s42256-026-01344-3",
+        "title:fromimplicitlearningtoexplicitstructuralconstraintsforefficientproteinlanguagemodeling",
+        "url:https://doi.org/10.1038/s42256-026-01344-3"
+      ]
+    },
+    {
+      "id": "huggingface-202cfd12d673",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
+      "authors": [
+        "Daniel Wang",
+        "Lan Wang",
+        "Yu-Jhe Li",
+        "Ayush Jain",
+        "Phillip Lee",
+        "Ruxiao Duan",
+        "Patrick Rim",
+        "Jui-Hsin Lai",
+        "Leonidas Guibas",
+        "Alex Wong",
+        "Ming-Hsuan Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.14252",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "community pick"
+      ],
+      "score": 29.0,
+      "zh_title": "遵循BEEP:对实体的信念",
+      "zh_summary": "我们引入了BEEP(Belief Objects for Embodys for Embody Space Perception),这个空间模型将场景状态预测为直接从RGB角度对其实体的一种信念. 鉴于一个询问中指定了一组对象,房间或相机,BEEP估计了每个匹配实体的度量3D属性分布,如对象的位置,大小和方向,包括视图仅部分显示或完全显示的实体. 一种冷冻的视觉语言模型(VLM)剂将这种信念作为其空间推理和主动探索的单一界面,分布分散了估计不确定性的量化,告诉它在哪里看,何时停止. 单是3D说明,BEEP就领导了13个基准中的12个",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.14252",
+      "dedupe_keys": [
+        "arxiv:2612.14252",
+        "external:2612.14252",
+        "title:followthebeepbeliefoverentitiesforembodiedspatialperception",
+        "url:https://arxiv.org/abs/2612.14252"
+      ]
+    },
+    {
+      "id": "arxiv-61af4b1cd61c",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+      "authors": [
+        "Anirudh Khatry",
+        "Calvin Smith",
+        "Greg Durrett",
+        "Isil Dillig",
+        "Graham Neubig"
+      ],
+      "url": "https://arxiv.org/abs/2612.22969",
+      "pdf_url": "https://arxiv.org/pdf/2612.22969",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "推理",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "SkillRefiner: 离线技能从历史智能体跟踪的改进",
+      "zh_summary": "技能捕捉有助于智能体解决复杂任务的程序性知识. 现有的技能改进方法改进了这些指示,产生了具有候选人技能的新的推广方案,如果环境无法重现,或者在部署后才有监督,则费用高昂或不切实际。 我们引入了SkillRefiner,一种离线方法,从历史的处决痕迹和观察到的结果中完善部署的智能体技能. SkillRefiner总结了长的轨迹,集群反复出现的行为和失败模式,并从每个集群中得出目标编辑. 成功的集群强化了有效行为,而失败集群则产生护栏和程序矫正,根据佐证加以检查。 我们评价SkillR",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.22969",
+      "dedupe_keys": [
+        "arxiv:2612.22969",
+        "external:2612.22969",
+        "title:skillrefinerofflineskillrefinementfromhistoricalagenttraces",
+        "url:https://arxiv.org/abs/2612.22969"
+      ]
+    },
+    {
+      "id": "crossref-241230067558",
+      "title": "Soft yet effective robots via holistic co-design",
+      "summary": "",
+      "authors": [
+        "Maximilian Stölzle",
+        "Niccolò Pagliarani",
+        "Francesco Stella",
+        "Josie Hughes",
+        "Cecilia Laschi",
+        "Daniela Rus",
+        "Matteo Cianchetti",
+        "Cosimo Della Santina",
+        "Gioele Zardini"
+      ],
+      "url": "https://doi.org/10.1038/s42256-026-01357-y",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "机器人与具身",
+        "Nature Machine Intelligence"
+      ],
+      "score": 32.79,
+      "zh_title": "软而有效的机器人通过整体协同设计",
+      "zh_summary": "软而有效的机器人通过整体协同设计",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01357-y",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01357-y",
+        "external:10.1038/s42256-026-01357-y",
+        "title:softyeteffectiverobotsviaholisticcodesign",
+        "url:https://doi.org/10.1038/s42256-026-01357-y"
+      ]
+    },
+    {
+      "id": "crossref-08c0de3eec6c",
+      "title": "Methodological guidelines for reproducible empirical research with large language models as research subjects",
+      "summary": "",
+      "authors": [
+        "Greta Ontrup",
+        "Meltem Aksoy",
+        "Giulia Barbareschi",
+        "Nils Köbis",
+        "Alexander Marx",
+        "Sven Mayer",
+        "Anna Neumann",
+        "Rebekah Overdorf",
+        "Jatinder Singh",
+        "Alfio Ventura",
+        "Muhammad Bilal Zafar",
+        "Markus Pauly"
+      ],
+      "url": "https://doi.org/10.1038/s42256-026-01355-0",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "大模型",
+        "Nature Machine Intelligence"
+      ],
+      "score": 32.79,
+      "zh_title": "以大语言模型为研究课题的可复制经验研究方法指南",
+      "zh_summary": "以大语言模型为研究课题的可复制经验研究方法指南",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01355-0",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01355-0",
+        "external:10.1038/s42256-026-01355-0",
+        "title:methodologicalguidelinesforreproducibleempiricalresearchwithlargelanguagemodelsasresearchsubjects",
+        "url:https://doi.org/10.1038/s42256-026-01355-0"
+      ]
+    },
+    {
+      "id": "crossref-740501199db4",
+      "title": "A thank you to our referees",
+      "summary": "",
+      "authors": [],
+      "url": "https://doi.org/10.1038/s42256-026-01371-0",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "综合",
+        "Nature Machine Intelligence"
+      ],
+      "score": 30.29,
+      "zh_title": "感谢我们的裁判",
+      "zh_summary": "感谢我们的裁判",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01371-0",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01371-0",
+        "external:10.1038/s42256-026-01371-0",
+        "title:athankyoutoourreferees",
+        "url:https://doi.org/10.1038/s42256-026-01371-0"
+      ]
+    },
+    {
+      "id": "crossref-a8e60216d18c",
+      "title": "AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network",
+      "summary": "",
+      "authors": [
+        "Jundong Zhou",
+        "Jiachen Yuan",
+        "Wenxiang Shi",
+        "Zhaoyu Zeng",
+        "Chenqi Yan",
+        "Junhan He",
+        "Chengming Liu",
+        "Qinying Gu",
+        "Guang-Zhong Yang",
+        "Xinbing Wang",
+        "Nanyang Ye"
+      ],
+      "url": "https://doi.org/10.1038/s42256-026-01348-z",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "Nature Machine Intelligence",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "Nature Machine Intelligence",
+      "tags": [
+        "综合",
+        "Nature Machine Intelligence"
+      ],
+      "score": 30.29,
+      "zh_title": "AeroACE通过时间强度编码和专家字典网络实现无人驾驶航空器控制",
+      "zh_summary": "AeroACE通过时间强度编码和专家字典网络实现无人驾驶航空器控制",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1038/s42256-026-01348-z",
+      "dedupe_keys": [
+        "doi:10.1038/s42256-026-01348-z",
+        "external:10.1038/s42256-026-01348-z",
+        "title:aeroaceachievesuavcontrolwithtemporalforcegatedencodingandanexpertdictionarynetwork",
+        "url:https://doi.org/10.1038/s42256-026-01348-z"
+      ]
+    },
+    {
+      "id": "crossref-5bfbc5a8a59d",
+      "title": "Learning Across Identity Islands: Cross-Modal Domain Generalization Person ReID",
+      "summary": "",
+      "authors": [
+        "Hao Ni",
+        "Yijun Xue",
+        "Lianli Gao",
+        "Sunghoon Im",
+        "Heng Tao Shen",
+        "Jingkuan Song"
+      ],
+      "url": "https://doi.org/10.1007/s11263-026-03128-z",
+      "pdf_url": "",
+      "source_id": "crossref",
+      "source_name": "IJCV",
+      "kind": "journal",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "venue": "International Journal of Computer Vision",
+      "tags": [
+        "综合",
+        "IJCV"
+      ],
+      "score": 30.29,
+      "zh_title": "跨越身份群岛学习:跨摩多尔域域普及",
+      "zh_summary": "跨越身份群岛学习:跨摩多尔域域普及",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "10.1007/s11263-026-03128-z",
+      "dedupe_keys": [
+        "doi:10.1007/s11263-026-03128-z",
+        "external:10.1007/s11263-026-03128-z",
+        "title:learningacrossidentityislandscrossmodaldomaingeneralizationpersonreid",
+        "url:https://doi.org/10.1007/s11263-026-03128-z"
+      ]
+    },
+    {
+      "id": "huggingface-9a660904f076",
+      "title": "Residual Ordered Action Tokenization",
+      "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such as Ordered Action Tokenization (OAT) address this by enabling progressive decoding and anytime inference. However, OAT relies on a single stage of finite scalar quantization, which inevitably loses fine action details. Simply expanding the vocabulary to compensate increases prediction difficulty and degrades policy performance. To overcome this limitation, we propose Residual Ordered Action Tokenization (ROAT), which enhances ordered action representations through residual refinement without enlarging the vocabulary. It combines Affine Residual Quantization to recover lost action details with Interleaved Pair Modeling to preserve anytime prefix decoding. Together, these designs substantially improve action reconstruction fidelity while retaining flexible autoregressive generation. Extensive experiments across four simulation benchmarks and two physical manipulation tasks show that ROAT achieves lower reconstruction error and outperforms existing baselines in task success rates, improving average simulation success by 9.5 percentage points over OAT. Moreover, these gains come with negligible parameter and computational overhead.",
+      "authors": [
+        "Kai Zhao",
+        "Zhixing Yang",
+        "Qihua Wu",
+        "Yaying Lei",
+        "Pudu He",
+        "Haoran Jiang",
+        "Enquan Yang",
+        "Wubang Yuan",
+        "Deng-Ping Fan",
+        "Dan Zeng"
+      ],
+      "url": "https://arxiv.org/abs/2612.00919",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "训练与系统",
+        "检索与知识",
+        "community pick"
+      ],
+      "score": 29.0,
+      "zh_title": "剩余有序行动",
+      "zh_summary": "动作符号化对于视觉语言动作(VLA)模型中的自动递归策略至关重要,是机器人学习中连续控制与离散符号序列的关键接口. 现有的动作符号化器一般需要在解码前生成完整的序列,牺牲解码的灵活性. 有序行动调试(OAT)等有序方法通过逐步解码和随时推论来解决这一问题。 然而,OAT依赖于一个有限的卡勒量化的单一阶段,这不可避免地会失去精细的动作细节. 简单地扩大词汇以补偿预测困难,降低策略绩效。 为了克服这一限制,我们提议采取剩余的行动。",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.00919",
+      "dedupe_keys": [
+        "arxiv:2612.00919",
+        "external:2612.00919",
+        "title:residualorderedactiontokenization",
+        "url:https://arxiv.org/abs/2612.00919"
+      ]
+    },
+    {
+      "id": "huggingface-29301769974c",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.",
+      "authors": [
+        "Chaojian Shi",
+        "Xulan Qiu",
+        "Hangxu Liu",
+        "Kaipeng Fang",
+        "Xuekun Jiang",
+        "Jinghao Yan",
+        "Jiafei Cao",
+        "Zhaoyang Lyu",
+        "Jiarong Xu",
+        "Yunsong Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.24998",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "检索与知识",
+        "生成与创造",
+        "机器人与具身",
+        "community pick"
+      ],
+      "score": 26.29,
+      "zh_title": "将Dexterous World Action Models作为实际代表性的基础",
+      "zh_summary": "世界行动模式(WAMS)通过共同预测未来的视频和行动,从视频生成器的物理前科中学习机器人策略,但将两者的对应关系留待隐含学习. 这足以使平行的抓取器,其动作几乎直接转化为可见的动作,但为可变的手而分解,像素只通过手物体交互和手指表达来反映一个动作,两个过程的图像只部分暴露出来. 我们的关键洞察力是,可沿这两个过程实际地将非曲直的视频-动作通信因素化,而不是从不确定的像素观测中推断出来. 我们介绍Sage -Dexman, 一个有身体基础的世界行动模式, 用于dexterous manipulatio",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.24998",
+      "dedupe_keys": [
+        "arxiv:2612.24998",
+        "external:2612.24998",
+        "title:groundingdexterousworldactionmodelsinphysicalrepresentations",
+        "url:https://arxiv.org/abs/2612.24998"
+      ]
+    },
+    {
+      "id": "huggingface-fac0c019281f",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment; fast-slow synchronization updates object poses and asynchronously refines physics to curb drift; and repairs that work become skills for later episodes. We evaluate RehearseBot on eight long-horizon tasks and twelve safety tasks across three simulated benchmarks. On the long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline, while requiring 27% fewer robot executions per completed subtask than a no-sandbox variant. Formal task specifications improve rehearsal feedback and task success over natural-language specifications in these experiments. On ManiGuard, RehearseBot achieves 68.3% safe success versus 11.7% for the best fine-tuned policy.",
+      "authors": [
+        "Jixin Yan",
+        "Simon Sinong Zhan",
+        "Yiyan Peng",
+        "Feishi Wang",
+        "Changhe Chen",
+        "Xiangyu Shi",
+        "Philip Wang",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Qi Zhu"
+      ],
+      "url": "https://arxiv.org/abs/2612.24939",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "评测与安全",
+        "机器人与具身",
+        "community pick"
+      ],
+      "score": 26.29,
+      "zh_title": "RehearseBot: 物理沙盒中用于智能体操纵的特制-环绕式重排",
+      "zh_summary": "编码剂通过在廉价的,可重置的沙盒中测试程序而快速地进行迁移. 在机器人上,真实场景的试验和错误可能代价高昂,不可逆转. 我们介绍RehearseBot,一个多智能体框架,将观测到的场景重建成物理沙盒,环境与现实世界隔绝,机器人在其中排练一个程序,预测其结果,在行动前接收反馈. 一项共同的正式任务规格统一了与任务有关的模型,在排练时对任务条件和安全限制进行了确定性检查,并进行了视线验证进度评估;快速同步更新物体,同步改进物理学以遏制漂移;修理工作成为以后各集的技能。 我们离开",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.24939",
+      "dedupe_keys": [
+        "arxiv:2612.24939",
+        "external:2612.24939",
+        "title:rehearsebotspecificationgroundedrehearsalinphysicalsandboxesforagenticmanipulation",
+        "url:https://arxiv.org/abs/2612.24939"
+      ]
+    },
+    {
+      "id": "huggingface-59f33846ce1b",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
+      "authors": [
+        "Siqi Zhu",
+        "Zhanyang Jin",
+        "Suozhi Huang",
+        "Jiaxuan You"
+      ],
+      "url": "https://arxiv.org/abs/2612.25599",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T23:06:26+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "推理",
+        "community pick"
+      ],
+      "score": 25.24,
+      "zh_title": "循环算作理性步骤吗? 关于预训练循环语言模型中再现的性质",
+      "zh_summary": "循环语言模型通过反复应用Transformer层的共享块来缩放测试时间计算. 每个循环在预训练语言模型中计算什么? 我们研究了每个循环后 接下来的预测和隐藏的开放量模型状态 并对隐藏状态进行干预 我们发现循环一般与推理步骤不对应一对一. 一个后期循环比它改变更频繁地完善了现有的预测:在每一个模型中,它都保留了排名最高的代币,并把42\\%的生成代币的概率提高到68\\%,并替换为3\\%到22\\%. 默认循环计数附近的推理精度饱和度增益,最有可能的下一个符号稳定隐藏状态是趋同,漂移,还是cycl",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25599",
+      "dedupe_keys": [
+        "arxiv:2612.25599",
+        "external:2612.25599",
+        "title:doloopscountasreasoningstepsonthenatureofrecurrenceinpretrainedloopedlanguagemodels",
+        "url:https://arxiv.org/abs/2612.25599"
+      ]
+    },
+    {
+      "id": "huggingface-d241cf31be8c",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scoring. The tasks are adapted from established benchmarks, generated from programmatic rules, or extracted from agent trajectories and open-environment rollouts. For dataset quality control, we use two frontier language models to verify items through unanimous agreement, enforcing three-way agreement with reference labels where available. We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems. Seventeen of the 18 decision models score lower on agent-native items than on adapted items, with the gap concentrated in long-trajectory completion verification. Multi-step failure localization and execution reflection triggering also remain key bottlenecks. At four matched parameter scales from 2B to 27B, the strongest dedicated decision model exceeds the corresponding direct-output Qwen3.5 judge by 6.0-8.3 percentage points. We release the benchmark, predictions, and scoring code to support evaluation of System-One models for agents.",
+      "authors": [
+        "Zifei Shan",
+        "Yao Zhou",
+        "Haolin Yan",
+        "Dahai Peng",
+        "Lifan Zhao",
+        "Jizhan Fang",
+        "Qian Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.22634",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 24.79,
+      "zh_title": "AS1 Bench:评估整个智能体生命周期的系统决定",
+      "zh_summary": "智能体系统在整个执行过程中作出许多本地决定,如技能选择、内存相关性、标点分级、反应核实和安全检查。 \" 一个系统 \" 决策模式的兴起为智能体商在效率和效益方面提供了新的机会,但缺少一个跨越整个生命周期的智能体-本土基准。 我们提出AS1 Bench,一个围绕智能体机生命周期组织的基准,有一个共同的接口. 基准包含横跨8个域的15,696个文本项目和80个任务,每个项目按绝对选择、二进制判断或正数评分键键。 这些任务是根据既定基准、方案规则产生的基准,或从智能体轨迹和开放环境的推出中提取。 F 级",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.22634",
+      "dedupe_keys": [
+        "arxiv:2612.22634",
+        "external:2612.22634",
+        "title:as1benchevaluatingsystemonedecisionsacrosstheagentlifecycle",
+        "url:https://arxiv.org/abs/2612.22634"
+      ]
+    },
+    {
+      "id": "arxiv-54c764bf8955",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "summary": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6\\% to lead in text at 95.6\\%. These aggregate gains also conceal opposing task-level effects: every model improves on Net, whereas four of five decline on Fifteen. The interface therefore shapes both the challenge agents face and the strengths the benchmark rewards.",
+      "authors": [
+        "Luyang Si",
+        "Dongsheng Ma",
+        "Zhixiong Han",
+        "Leyi Pan",
+        "Lijie Wen"
+      ],
+      "url": "https://arxiv.org/abs/2612.22981",
+      "pdf_url": "https://arxiv.org/pdf/2612.22981",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "评测与安全",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "B. 完成《公约》之外的工作:消除因他们如何看待和采取行动而导致的智能体",
+      "zh_summary": "任务完成和视网膜接口控制是计算机使用智能体的相关但明确的目标。 当一个智能体失败了计算机任务时,仅结果并不能显示难度在于解决任务还是与其接口相互作用. 我们引入了ScreenPlay,这是来自六个本土开源游戏项目90项任务的基准,包含截图观察,键盘和mouse控制,以及本土结果验证. 对于45项任务,我们额外提供了自然语言状态和限定的象征性行动,同时保留了初始情景,游戏规则和目标. 5个被评价的模型 改变界面会改变赢家 即使每个模型都有改进 在45对任务上, GPT-6 Sol 领导 GUI",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.22981",
+      "dedupe_keys": [
+        "arxiv:2612.22981",
+        "external:2612.22981",
+        "title:beyondgettingitdonedecouplingwhatagentsachievefromhowtheyseeandact",
+        "url:https://arxiv.org/abs/2612.22981"
+      ]
+    },
+    {
+      "id": "arxiv-1c5197300548",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "summary": "Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver methods, configurations, and complementary procedures. This has made it increasingly difficult to identify which method to use on a particular problem instance. Moreover, available computational resources add an important dimension to method selection and configuration, in particular when many problems must be solved in a limited amount of time using shared resources. To address this challenge, we introduce OPTAgent, an agentic policy-synthesis framework that leverages LLMs to construct method selection and configuration policies from a toolbox of optimization solvers. During offline discovery, an LLM proposes and searches a space of compact decision-tree policies that allocates a computational budget to method(s) and their configurations to solve collections of problems. At deployment, the compiled deterministic policy replaces the LLM, avoiding the reliability risks of black-box method selection during execution.",
+      "authors": [
+        "Hanyang Jiang",
+        "Changkun Guan",
+        "Miao Li",
+        "Danlin Li",
+        "Sikai Cheng",
+        "Pascal Van Hentenryck",
+        "Russell Bent"
+      ],
+      "url": "https://arxiv.org/abs/2612.23020",
+      "pdf_url": "https://arxiv.org/pdf/2612.23020",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "检索与知识",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 24.11,
+      "zh_title": "OPP智能体:从独立解决方案到部署-智能解决方案生态系统",
+      "zh_summary": "许多数值优化研究在固定问题设置中开发和评价单个算法或解析器组件. 因此,在数字优化方面的持续进展,稳步扩大了潜在解决方案方法、配置和补充程序的工具箱。 这使得越来越难以确定在特定问题中采用哪种方法。 此外,现有的计算资源为方法选择和配置增加了一个重要的方面,特别是在必须利用共享资源在有限时间内解决许多问题的情况下。 为了应对这一挑战,我们引入了 \" 被占领土管理人 \" 方案,这是一个智能体性的策略综合框架,利用LLMs构建方法选择a。",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23020",
+      "dedupe_keys": [
+        "arxiv:2612.23020",
+        "external:2612.23020",
+        "title:optagentfromstandalonesolverstodeploymentawaresolverecosystems",
+        "url:https://arxiv.org/abs/2612.23020"
+      ]
+    },
+    {
+      "id": "arxiv-6beda6b97abb",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "summary": "Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration near failures, but their allocation must account for learning progress across failure modes and the changing relevance of historical contexts to the evolving policy. We propose PACE, a Progress-Aware Curriculum from Execution Feedback that combines hierarchical curriculum scheduling, skill-conditioned on-policy self-distillation, and error-incidence-weighted policy updates. PACE maintains a pool of pre-error contexts grouped by task type and diagnosed error type, then prioritizes categories with larger recent reductions in diagnosed error incidence. Within each selected category, it favors contexts with lower prefix policy drift, less recent reuse, and larger predictive entropy differences relative to the task's initial context. The current policy learns jointly from fresh partial and full-task rollouts using outcome advantages and skill-derived token-level advantages, with current category error incidence scaling their combination for local updates. Full-task rollouts preserve learning from initial states and continually refresh the error statistics and context pool. Experiments on ALFWorld, WebShop, and search-based question answering across two model sizes demonstrate the effectiveness of PACE.",
+      "authors": [
+        "Hongyu Wang",
+        "Li Wang",
+        "Zhechen He",
+        "Haotian Zhou",
+        "Haoxuan Ma",
+        "Haoran Xu",
+        "Huiming Wang",
+        "Lei Lv",
+        "Feng Hong",
+        "Mengyu Zhou",
+        "Dexin Wang",
+        "Ruihui Li",
+        "Xiaoxi Jiang",
+        "Guanjun Jiang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23090",
+      "pdf_url": "https://arxiv.org/pdf/2612.23090",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "训练与系统",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "PACE: 执行反馈中用于智能体强化学习的进步-知识课程",
+      "zh_summary": "加强LLM剂的学习成本很高,因为轨迹收集需要反复的模型生成和环境互动. 部分从历史前期推展,避免了重现前缀,集中探索近似失败,但其分配必须顾及不同失败模式的学习进展以及历史背景与不断演变的策略之间不断变化的相关性。 我们提出PACE, 执行反馈中进步意识课程, PACE 维持一组按任务类型和诊断错误类型分组的预错误背景,然后优先排序较大 re 的类别",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23090",
+      "dedupe_keys": [
+        "arxiv:2612.23090",
+        "external:2612.23090",
+        "title:paceprogressawarecurriculumfromexecutionfeedbackforagenticreinforcementlearning",
+        "url:https://arxiv.org/abs/2612.23090"
+      ]
+    },
+    {
+      "id": "arxiv-45f3a08117e2",
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "summary": "For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LLM judge scores better often lose more meaning. Validate: against 1,465 human ratings, a pairwise LLM judge prompted with the domain's plain-language rules reaches the correlation of trained raters and is robust to position bias and self-preference. Diagnose: a critic-refine loop (the loop) built from this judge wins its duels. But the criterion favours simplicity over meaning preservation, and in counselling an omission may remain invisible to the reader. When we score meaning first, the verdict flips in the duels that meaning decides: the loop silently drops or dilutes twice as many of the source's core messages as a larger zero-shot model. A blind human study confirms the reversal. Distill: a 3B on-premise student model reaches meaning parity with its $\\sim 40\\times$ larger teacher when distilled from the meaning-preserving zero-shot outputs rather than from the loop. The teacher's remaining advantage (65:35) lies entirely in simplicity.",
+      "authors": [
+        "Eric Rudolph",
+        "Philipp Steigerwald",
+        "Jens Albrecht"
+      ],
+      "url": "https://arxiv.org/abs/2612.23275",
+      "pdf_url": "https://arxiv.org/pdf/2612.23275",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "评测与安全",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "score": 24.11,
+      "zh_title": "验证、诊断、扭曲:LLM文本的首次评价",
+      "zh_summary": "对于有认知障碍或语言障碍的读者来说,基于文本的心理咨询往往用无法获取的复杂德语写成. 因此,我们的移动咨询应用将顾问信息翻译成了按需使用的简化语言。 情况很关键,因为简化错误会扭曲治疗意义。 我们提出一个三阶段研究(验证、诊断、提炼), 并表明LLM评分更好的简化往往失去更多意义。 校验:针对1,465人评分,一名双智的LLM法官在域的平话规则的激励下,达到了训练有素的评分者的关联性,并且强势地定位偏差和自我偏爱. 诊断:由这个Ju构建的批判-refine循环(循环)",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23275",
+      "dedupe_keys": [
+        "arxiv:2612.23275",
+        "external:2612.23275",
+        "title:validatediagnosedistillmeaningfirstevaluationofllmtextsimplificationforaccessiblepsychosocialcounselling",
+        "url:https://arxiv.org/abs/2612.23275"
+      ]
+    },
+    {
+      "id": "arxiv-89255eb73f6e",
+      "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "summary": "Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these tasks, although embedding models built on large language models have since moved the field forward. We introduce SPECTER3, a family of embedding models for scientific papers and patents at 270M (small), 0.6B (base/late) and 4B (large) parameters, and SPECTER-Bench, with 11 training tasks, 28 development and 54 test sets sourced from Asta research-assistant usage logs, the Semantic Scholar paper and patent citation graphs, and public datasets. We add BM25 candidates to the mined hard negatives and remove likely false negatives with a learned cross-encoder (training sets) or relabeling with GPT-6.1 (evaluation sets). A recipe ladder including cross-encoder distillation, and ablations on the development sets measure what each training decision contributes. SPECTER3-base gains .065 nDCG@10 over its base model on the trained tasks and .033 on held-out tasks, and is .107 ahead of SPECTER2 overall. Our smaller models are on par with or better than larger general embedders: SPECTER3-base (.828) against Octen-Embedding-4B (.822), and SPECTER3-small (.802) against harrier-0.6B (.792). SPECTER3-large matches its teacher on the trained tasks (.843 vs .839) but lags on held-out tasks (.901 vs .934). In whole-corpus retrieval, SPECTER3-large (recall@100 .838) leads every embedder, and with Matryoshka training and quantization, SPECTER3-base's 1,024-bit binary codes (128 bytes per paper, .802) outperform the float embeddings of the model that serves Semantic Scholar's snippet search API (.774, 4 KB per paper). SPECTER3-late, a multi-vector model trained on the same data, rises from .771 to .824 nDCG@10, level with SPECTER3-base (.828). We release the models, the data, and the associated code.",
+      "authors": [
+        "Shriya Atmakuri",
+        "Dany Haddad",
+        "Varsha Kishore",
+        "Aryeh Tiktinsky",
+        "Doug Downey",
+        "Sergey Feldman",
+        "Amanpreet Singh"
+      ],
+      "url": "https://arxiv.org/abs/2612.23488",
+      "pdf_url": "https://arxiv.org/pdf/2612.23488",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "SPECTER3:为科学搜索和专利检索嵌入",
+      "zh_summary": "嵌入基于科学文档的检索能授权文献搜索,推荐,以及审查者匹配. SPECTER2,2023年发布,仍然是这些任务最受欢迎的模型之一,尽管基于大语言模型的嵌入模型从此将球场推向前进. 我们提出SPECTER3,这是一套以270M(小)、0.6B(基础/晚)和4B(大)参数嵌入科学论文和专利模型的系统,以及SPECTER-Bench, 其11项训练任务、28项开发和54项测试集来自阿斯塔研究-协助使用日志、语义学者论文和专利引用图表以及公共数据集。 在挖掘出来的硬底片中加入BM25的候选件,并用有学识的交叉编码器去除可能的假底片(列车)",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23488",
+      "dedupe_keys": [
+        "arxiv:2612.23488",
+        "external:2612.23488",
+        "title:specter3embeddingsforscientificsearchandpatentretrieval",
+        "url:https://arxiv.org/abs/2612.23488"
+      ]
+    },
+    {
+      "id": "arxiv-77a3233c3ced",
+      "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
+      "summary": "Small local language models can produce valid-looking records that disagree with benchmark annotations. Signals available at inference were compared for selecting such records for review. First, Qwen2.5-3B, Gemma 3 4B and Qwen2.5-7B extracted intents and slots for 1,000 requests from MASSIVE, with one greedy and four sampled replies each. The field score is the negative log-probability of the least probable intent or slot token of the greedy reply. Its area under the receiver operating characteristic curve (AUROC) for detecting wrong records was 0.80-0.83, against 0.60-0.69 for disagreement, the share of samples that differ from the greedy record. A replication, with protocol and decision rule published before its development, test and format calls, ran Qwen2.5-7B and Granite 4.1 3B on the 700 SNIPS test requests and 500 further MASSIVE requests. The field score exceeded disagreement by 0.17-0.20 AUROC in all four comparisons, every 95% interval above zero. There, all four samples repeated the greedy record for 59-71% of wrong records. At 30% review by rank, the field score selected 30-62 more annotation mismatches per 1,000 requests than disagreement, leaving 22-28% errors among accepted records; at 10%, all four intervals of the difference included zero. Summing the field-token scores ranked errors slightly better than taking the worst token. Removing the label before each example answer in the prompt nearly eliminated text around the record on Qwen2.5-3B and Gemma 3 4B. All requests were short and in English; all runs used one machine.",
+      "authors": [
+        "Oleksandr Kholodniak",
+        "Oleksandr Prokhorov"
+      ],
+      "url": "https://arxiv.org/abs/2612.23581",
+      "pdf_url": "https://arxiv.org/pdf/2612.23581",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "检测本地语言小模型中单行道符号分数在意图和空间提取中的错误",
+      "zh_summary": "小型本地语言模型可以产生与基准说明不一致的有效外观记录. 在选择供审查的这类记录时,比较了推断可用的信号。 首先,Qwen2.5-3B,Gemma 3 4B和Quen2.5-7B从MASSIVE中提取了1000项请求的意向和插槽,每份都有1个贪婪,4个抽样答复. 字段分数是贪婪回复中最小的可能意图或插槽符号的负对数概率. 其位于接收器操作特征曲线(AUROC)下,用于检测错误记录的面积为0.80-0.83,而分歧为0.60-0.69,样本份额不同于贪婪记录. 复制,在开发、测试和格式调用前公布协议和决定规则,",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23581",
+      "dedupe_keys": [
+        "arxiv:2612.23581",
+        "external:2612.23581",
+        "title:detectingerrorsinintentandslotextractionbysmalllocallanguagemodelswithsinglepasstokenscores",
+        "url:https://arxiv.org/abs/2612.23581"
+      ]
+    },
+    {
+      "id": "arxiv-d4e744eadd5f",
+      "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+      "summary": "Large language models generate fluent long-form answers, but these answers often contain factual errors. Most factuality evaluators decompose a response into atomic claims and verify each claim independently against retrieved evidence. This approach detects incorrect facts but misses incorrect connections between facts that are individually supported. We define such an unsupported connection as a relational hallucination. We introduce RelGraph-Judge, a factuality evaluator that represents a response as a typed graph of span-grounded claims and expressed relations, spanning seven verifiable relation types such as causal, temporal, and identity. RelGraph-Judge converts each relation into a self-contained proposition and verifies claim and relation propositions separately, allowing it to distinguish claim errors from relation errors. To control retrieval cost, a graph-guided scheduler prioritizes highly connected units and reuses evidence across related units only when a coverage checker finds sufficient information for the target proposition. Otherwise, the system retrieves new evidence. We evaluate RelGraph-Judge on four complementary factuality benchmarks under a matched backbone, audit its relation predictions on a human-annotated subset of naturally generated responses, and use a separate LongFact set for efficiency analysis. RelGraph-Judge achieves a score MAE of 1.07 points against human F1@K' on FaStFact-Bench and 84.29% pairwise accuracy on RelPerturb. Coverage-constrained evidence reuse cuts search queries by 27.90% over retrieving independently for every unit, while the reported quality differences are not statistically significant. These results indicate that explicit relation verification can improve factuality evaluation while controlling the additional cost.",
+      "authors": [
+        "Shubo Zhang",
+        "Zhengyi Zhao",
+        "Binyang Li",
+        "Kam-Fai Wong"
+      ],
+      "url": "https://arxiv.org/abs/2612.23642",
+      "pdf_url": "https://arxiv.org/pdf/2612.23642",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.11,
+      "zh_title": "RelGraph-Judge:核查长期事实评价索偿关系",
+      "zh_summary": "大语言模型生成流畅的长式答案,但这些答案往往包含事实错误. 大多数事实评估人员将答复分为原子索赔,并对照收集的证据独立核实每项索赔。 这种方法发现不正确的事实,但忽略了个别支持的事实之间的不正确联系。 我们把这种不支持的连接定义为关系幻觉. 我们介绍了RelGraph-Judge,他是一个事实评估员,代表了作为打字图表的跨度求偿要求的回复,并表达了关系,涵盖因果、时间和身份等7种可核实的关系类型。 RelGraph-Judge 将每个关系转换为自成一体的命题,并验证索赔和关系prop",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23642",
+      "dedupe_keys": [
+        "arxiv:2612.23642",
+        "external:2612.23642",
+        "title:relgraphjudgeverifyinginterclaimrelationsforlongformfactualityevaluation",
+        "url:https://arxiv.org/abs/2612.23642"
+      ]
+    },
+    {
+      "id": "arxiv-31fdb65f1ea3",
+      "title": "Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology",
+      "summary": "Predicting spatial gene expression from histopathology offers an accessible alternative to spatial transcriptomics, yet preserving transcriptomic heterogeneity remains challenging. Recent methods combine pathology foundation model (PFM) features with contextual modeling to improve expression prediction. However, pretrained features may underrepresent transcriptomic differences between spots, while aggregation of overlapping neighborhood context can further weaken these differences. We introduce FRECKLE, which integrates regionally pooled patch tokens with global CLS embeddings from a frozen PFM to capture fine-grained morphology. Before global contextual aggregation, a KL-divergence objective aligns inter-spot feature similarity distributions with targets derived from measured expression correlations, encouraging transcriptionally meaningful representations. Distance-aware global attention and a regression head then predict the spatial gene expression. Experiments on ST-Net, HER2ST, and SCC demonstrate state-of-the-art gene expression prediction and improved preservation of inter-spot transcriptomic heterogeneity. Experiments across multiple PFMs further support the applicability of FRECKLE beyond a single encoder. Our code is available at https://github.com/MAGIC-AI4Med/FRECKLE.",
+      "authors": [
+        "Zhuoyan Ge",
+        "Sinuo Xu",
+        "Dexuan He",
+        "Weidi Xie",
+        "Xiao Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.23156",
+      "pdf_url": "https://arxiv.org/pdf/2612.23156",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "检索与知识",
+        "cs.CV"
+      ],
+      "score": 24.11,
+      "zh_title": "Beyond Space Smoothing:从历史病理学角度调整基因表达预测的成像异质性",
+      "zh_summary": "从组织病理学中预测空间基因表达提供了空间转录组学的可选方法,但保留转录体异质性仍然具有挑战性。 近期的方法将病理基础模型(PFM)特征与上下文模型相结合,以改善表达预测. 然而,经过预先训练的特征可能不足以代表不同斑点之间的语录差异,而邻里环境重叠的集合则会进一步削弱这些差异. 我们引入FRECKLE,将区域集合补丁符号与冰冻的PFM嵌入的Global CLS集成,以捕捉精细的形态. 在全球背景汇总之前, KL- 潜水目标将点间特征相似分布与",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23156",
+      "dedupe_keys": [
+        "arxiv:2612.23156",
+        "external:2612.23156",
+        "title:beyondspatialsmoothingaligningtranscriptomicheterogeneityforgeneexpressionpredictionfromhistopathology",
+        "url:https://arxiv.org/abs/2612.23156"
+      ]
+    },
+    {
+      "id": "arxiv-c29336a78bf2",
+      "title": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "summary": "Retrieving molecules from Cell Painting images, and images from molecules, is becoming a standard tool for linking chemistry to cell biology. But a match alone says little: to understand a mechanism or improve a drug candidate, scientists need to know which chemical group causes which cellular change. Current retrieval models cannot answer this, nor let scientists steer the search toward the effect they care about. To make this possible, we introduce BRUSH, which represents molecules and cells in a shared space of interpretable concepts. Each concept has two faces: on the molecular side, it is expressed by chemical fragments, and on the image side, by prototypical cells in a single fluorescence channel. Every retrieval can therefore be traced to the fragments, concepts, and individual cells behind it. Moreover, a scientist can steer the retrieval by removing a fragment from the query molecule or excluding the cells that carry a concept from the query well, and directly observe how the ranking changes. BRUSH outperforms black-box retrieval models while using a fraction of their parameters. On a synthetic screen with predefined causes, it recovers the true fragment, cellular change, and affected cells. Molecule-phenotype retrieval can thus be both accurate and interpretable, making it a practical tool for mechanism discovery and drug design. The code and dataset are available at https://github.com/gmum/BRUSH.",
+      "authors": [
+        "Sebastian Musia{\\l}",
+        "Micha{\\l} Szymocha",
+        "Matthias Zeppelzauer",
+        "Bartosz Zieli\\'nski",
+        "Tomasz Danel",
+        "Dawid Rymarczyk"
+      ],
+      "url": "https://arxiv.org/abs/2612.23259",
+      "pdf_url": "https://arxiv.org/pdf/2612.23259",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "检索与知识",
+        "生成与创造",
+        "AI for Science",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "score": 24.11,
+      "zh_title": "BRUSH: Bottleneck 检索 使用 Stain-level 人类解释性概念",
+      "zh_summary": "从细胞绘画图像中获取分子,以及从分子中获取图像,正成为将化学与细胞生物学联系起来的标准工具. 但光是匹配就说得不多:要了解一个机制或改进一个药物候选者,科学家需要知道哪个化学群体导致细胞改变。 目前的检索模型无法回答这个问题,也不允许科学家将搜索引向他们所关心的效果。 为了做到这一点,我们引入了BRUSH,它代表分子和细胞在可解释概念的共享空间. 每个概念有两个面:在分子面上,用化学碎片来表示,在图像面上,用一个荧光通道中的原型细胞来表示. 因此,每次检索都可以追查到",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23259",
+      "dedupe_keys": [
+        "arxiv:2612.23259",
+        "external:2612.23259",
+        "title:brushbottleneckretrievalusingstainlevelhumaninterpretableconcepts",
+        "url:https://arxiv.org/abs/2612.23259"
+      ]
+    },
+    {
+      "id": "arxiv-dc5f44724b03",
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "summary": "We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neumann backward solver (Neumann-4) and a batched exact reverse-time BPTT baseline (Reverse-BPTT) against an identical stateless control (NoState) across 35M and 125M models trained on 20B tokens. Carrying a latent state lowers pretraining perplexity by 10.5%-12.4%, carries that gain through instruction tuning, and improves 125M zero-shot accuracy by up to +1.28 pp at no additional per-token decode compute, at the cost of slower prompt prefill and per-step training. During initial constant-LR pretraining, higher token efficiency offsets solver overhead, requiring 13% fewer total training FLOPs to match NoState's Stage-0 loss and reaching wall-clock parity at 125M on RTX 5090 runs (1.04x projected on RTX 4090). Compared to exact Reverse-BPTT, Neumann-4 matches validation loss while running over 2x faster per full-context step (1.7x-1.9x end-to-end on packed runs) with less than half the peak memory. At inference, zero-retraining parallel Picard iteration accelerates single-prompt prefill by up to 20x. Finally, we discuss the alignment-monitoring risk posed by carrying continuous latent states across tokens outside the discrete text stream.",
+      "authors": [
+        "Tobias Kerner"
+      ],
+      "url": "https://arxiv.org/abs/2612.23076",
+      "pdf_url": "https://arxiv.org/pdf/2612.23076",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "训练与系统",
+        "生成与创造",
+        "评测与安全",
+        "cs.LG"
+      ],
+      "score": 24.11,
+      "zh_title": "对自动递减变换器的深层国家宣传",
+      "zh_summary": "我们引入了深层国家宣传(DLSP),这是一个双倍宽的Prelude-Coda自旋Transformer,它从一个符号的输出附近直接传递到下一个符号的输入附近,并伴随着因果自觉。 为了在不扭曲DLSP顺序前行轨迹的情况下进行训练,我们比较一个平行的W-term Neumann后行解析器(Neumann-4)和一个分批准确的逆向时间BPTT基线(Reverse-BPTT),与一个跨越35M和125M型号的无国籍控制(No State),经过20B令牌训练. 携带潜伏状态会降低10.5%-12.4%的预训练杂乱性,通过指令调谐带增益,提高125M的零射精度,最高为+1.28pp,没有额外的每托肯解码compu",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23076",
+      "dedupe_keys": [
+        "arxiv:2612.23076",
+        "external:2612.23076",
+        "title:deeplatentstatepropagationforautoregressivetransformers",
+        "url:https://arxiv.org/abs/2612.23076"
+      ]
+    },
+    {
+      "id": "arxiv-33d7872f2c38",
+      "title": "Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin",
+      "summary": "Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence passes and overwrite shared residual workspace. We introduce Asymmetric Two-Sweep Architecture (ATSA), a backbone-agnostic paradigm separating linear-time reading and exclusive prefix maintenance from target-selective latent refinement. Pass 1 processes all N tokens once via a linear-time recurrent encoder, a dense latent sweep over a shared procedure library, and exclusive FP32 prefix memory; Pass 2 gathers only M<<N targets and re-executes same procedure weights conditioned on prefix memory plus Pass-2-only sparse Mixture-of-Experts bank. We prove a bfloat16 stagnation bound requiring FP32 prefix-memory accumulation, and show convexly pooled shared-weight multi-workspace branches incur collinear terminal gradients; a collapse confirmed empirically (W=3 cosine similarity 0.99895). In matched 124M from-scratch study (1.0B FineWeb-Edu tokens), ATSA outperforms modernized Transformer by 1.67 FineWeb-Edu PPL, 2.74 WikiText-103 PPL, 4.31 PPL on 2x length extrapolation, and +2.4 pp on LAMBADA while tracking identical 3:1 single-pass hybrid within 0.19 PPL at fewer parameters (Sweep 2 contributing -9.62 PPL). At 0.88B scale, Sweep-2-only MoE shows growing causal reliance under Experts-Off interventions; post-RL verifiable accuracy doubles (6.0% to 13.4%) with 75.0% unseen-harness agentic transfer; Two-Sweep Jacobian Lens demonstrates 93.5%-100.0% cross-sweep causal edit survival (vs. 18.7% in homogeneous loops) while diagnosing why memory gain alpha=0.1 caps prefix-slot amplitude. Exact streaming primitives sustain zero-offload 256K-token training and 5.44x-5.67x faster margin-verified decoding on one 16 GiB GPU.",
+      "authors": [
+        "Keqin Xie"
+      ],
+      "url": "https://arxiv.org/abs/2612.23081",
+      "pdf_url": "https://arxiv.org/pdf/2612.23081",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "生成与创造",
+        "cs.LG"
+      ],
+      "score": 24.11,
+      "zh_title": "通过非对称双扫模式读取目标- 选择的后台重现",
+      "zh_summary": "标准自旋模型将上下文读取和目标计算绑在一个统一的堆栈中,迫使内存/计算在长历史和预测边框上对称的缩放. 同环式变压器通过重量再利用放松固定深度,但重复全序通过并覆盖共享的剩余工作空间. 我们引入了非对称双扫架构(ATSA),这是一种将线性时间读取和排他性前缀维护与目标选择性潜在改进相分离的骨干-不可知性范式. 通过一个线性时间的经常性编码器,对共享程序库进行密集的潜伏扫描,以及专用的FP32前缀内存,通过一次通过一次处理所有N令牌; 2号通道只收集 MQQN 目标,并重新执行相同的程序权重",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23081",
+      "dedupe_keys": [
+        "arxiv:2612.23081",
+        "external:2612.23081",
+        "title:decouplingsequencereadingfromtargetselectivelatentrecurrenceviaasymmetrictwosweepmodelin",
+        "url:https://arxiv.org/abs/2612.23081"
+      ]
+    },
+    {
+      "id": "arxiv-b8400fc42587",
+      "title": "Can a weight editor still identify its target after quantization?",
+      "summary": "A language model can keep every tested answer after compression while losing the information a particular editor needs to decide whom to update. We study corrections that identify an employee by a previous assignment. A valid move requires exactly one holder. We encode site counts in a single existing projection and prove that, under a span condition, a rank-one perturbation can change the inferred counts while preserving every logit along fixed transcripts. We derive an integer uniqueness test and a sharp worst-case bound for concentrating the count response into one column during storage. On 48 new panels, a direct readout restores all decision triples for Qwen2.5-3B-Instruct after four-bit rounding. On SmolLM2-135M-Instruct, the same readout passes no panel with a dense probe and all 48 with a coordinate probe. The model also answers correctly for both movers on 29 panels. In a separate 32-panel SmolLM2 experiment, a storage-only reflection preserves all outward and return decisions on every panel, compared with none for an angle-matched random reflection. Stochastic rounding also preserves every decision cycle. Only ten aligned panels recover all four mover answers, and none recovers every person's answers across the cycle. These results separate the information required to authorize an edit from the information required to generate its consequences.",
+      "authors": [
+        "Dekun Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23086",
+      "pdf_url": "https://arxiv.org/pdf/2612.23086",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "检索与知识",
+        "cs.LG"
+      ],
+      "score": 24.11,
+      "zh_title": "量子编辑器在量化后还能识别它的目标吗?",
+      "zh_summary": "一个语言模型可以在压缩后保留每一个被测试的答案,同时丢失特定编辑器需要决定谁更新的信息. 我们研究通过以前的任务确定雇员的更正。 有效的动作需要完全一个持有者. 我们把地点编码成一个现有的投影点,并证明,在一个跨度条件下,一级扰动可以改变推断的计数,同时沿固定记录誊本保留每个记录。 我们得到一个整数独有性测试和一个尖锐的最坏情况 以在存储时将计数反应集中到一列。 在48个新面板上,一个直接读出恢复了四位舍入后Quen2.5-3B-Instruct的所有决定三进制. 在SmolLM2-135M-指示上,同样的读出传出",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23086",
+      "dedupe_keys": [
+        "arxiv:2612.23086",
+        "external:2612.23086",
+        "title:canaweighteditorstillidentifyitstargetafterquantization",
+        "url:https://arxiv.org/abs/2612.23086"
+      ]
+    },
+    {
+      "id": "arxiv-a7846665296c",
+      "title": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
+      "summary": "LLM agents can now write GPU kernels, but each of their optimization steps is judged only by a single measured speedup, and the decisions of the optimization have no clear owners. Free-scope agents mix several changes in one edit, so it is unclear which change helped, and the edit history of every kernel is hard to read. Staged agents follow a preset order and cannot track a bottleneck that moves as the kernel is optimized. We propose decision ownership, which gives each of these decisions a clear owner. We implement this principle in MEAKO, Mixture of Expert Agents for Kernel Optimization. Tuning decisions are divided into optimization directions, and each direction belongs to one expert, which bundles the related changes within its direction into one edit, using its own profile filter, playbook, and private memory. Search decisions belong to an LLM router: at each step it reads the profiles and lineages of the candidate kernels, selects one from the dynamic pool, and hands it off across directions to the experts that address its measured bottleneck. A rule-based progress monitor controls the exploration mode. On KernelBench with an NVIDIA A100 GPU, under an evaluation protocol that closes known loopholes, MEAKO reaches a geometric mean speedup of 3.23x over PyTorch across all three levels, 1.28x to 1.54x that of existing agent frameworks, and it also leads them at equal cost.",
+      "authors": [
+        "Lin Gao",
+        "Ziqi Liu",
+        "Zhe Xiao"
+      ],
+      "url": "https://arxiv.org/abs/2612.23217",
+      "pdf_url": "https://arxiv.org/pdf/2612.23217",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "score": 24.11,
+      "zh_title": "Bundle In, Hand Off Over: LLM 核心优化的决定所有权",
+      "zh_summary": "LLM智能体现在可以写出GPU内核,但其每个优化步骤只能通过单个测量速度来判断,优化的决定没有明确的所有者. Free-scope智能体在一个编辑中混合了几个修改,所以不清楚哪个修改帮助了,每个内核的编辑历史都很难读取. 分阶段智能体遵循预设命令,无法跟踪随着内核优化而移动的瓶颈. 我们建议决策所有权,使每个决定都有一个明确的所有人。 我们在MEAKO中执行这一原则, \" 内核优化专家智能体混合 \" 。 训导决定分为优化方向,每个方向属于一位专家,将方向内的相关变化捆绑到o.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23217",
+      "dedupe_keys": [
+        "arxiv:2612.23217",
+        "external:2612.23217",
+        "title:bundlewithinhandoffacrossdecisionownershipforllmkerneloptimization",
+        "url:https://arxiv.org/abs/2612.23217"
+      ]
+    },
+    {
+      "id": "arxiv-139312db8a8e",
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "summary": "Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon interactions. We propose CoCo-Alpha, a continual co-evolving framework that formulates alpha mining as a long-horizon agentic task with partially observable Markov decision processes and trains a single LLM agent through interaction with the stock markets. CoCo-Alpha lets the agent analyze and summarize its own agent-market interaction histories into genuine structural alpha-skills and, conditioned on these alpha-skills, serve as its own teacher that provides token-level dense supervision through on-policy self-distillation (OPSD). Jointly optimized with group relative policy optimization (GRPO), the policy and the alpha-skill researcher share parameters and thus co-evolve, while the deployed agent requires no alpha-skill researcher, or external memory. On unseen test seeds in the CSI500 market, CoCo-Alpha-4B, trained from Qwen3-4B-Thinking, achieves an annualized excess return (AER) of 0.582 within the evolution window and retains an AER of 0.407 with an information ratio (IR) of 3.657 out of the window, where all single- and multi-agent baselines driven by frontier LLMs such as Kimi-K3 and DeepSeek-V4-Pro suffer negative AER and IR.",
+      "authors": [
+        "Gaochen Wu",
+        "Yuehan Jin",
+        "Junhui Liu",
+        "Dingbin Huang",
+        "Hengyu Zhang",
+        "Yu Lei",
+        "Min Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23219",
+      "pdf_url": "https://arxiv.org/pdf/2612.23219",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "训练与系统",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "score": 24.11,
+      "zh_title": "CoCo-Alpha: 阿尔法矿业持续共同演化的 \" 长视距 \" 智能体",
+      "zh_summary": "阿尔法采矿旨在发现来自金融市场的有价值的预测信号,然而,市场高度维度、时间变化不定、尾声大、信号对噪声率低,因此很难找到在发现之后仍然有效的盈利性阿尔法。 现有的基于LLM的方法要么是协调冻结,通常是在多剂框架中的专有性LLMs,积累外部内存的经验而不是模型权重,要么是训练一个仅由微弱的轨迹级奖励驱动的增强学习的单一剂,这只提供粗糙的信用分配,以进行长距离相互作用。 我们提议CoCo-Alpha, 一种不断演变的框架, 将α 采矿作为龙",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23219",
+      "dedupe_keys": [
+        "arxiv:2612.23219",
+        "external:2612.23219",
+        "title:cocoalphacontinualcoevolvinglonghorizonagenticonpolicyselfdistillationforalphamining",
+        "url:https://arxiv.org/abs/2612.23219"
+      ]
+    },
+    {
+      "id": "arxiv-a9c61698041f",
+      "title": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "summary": "We show that a frozen autoregressive (AR) model can serve as its own speculative drafter. SoloSpec trains only a LoRA on the attention layers: with it on, the model drafts a block bidirectionally in one forward pass; with it off, the same weights verify the block causally, preserving the output distribution. It needs no separate draft model, no extra KV cache (reuses from verifier), and adds up to 19x fewer parameters than released external drafters. SoloSpec introduces (1) a prediction carry that seeds each draft with the verifier's distributions on rejected tokens, (2) a new training objective that maximizes the expected accepted length, (3) LiteTree, a learned head that re-scores draft candidates for tree verification, (4) lossy drafting (lower precision, fewer experts, sparse attention) under exact verification, and (5) a one-pass variant that verifies one block while drafting the next in a single forward pass. Across seven dense, MoE, hybrid, looped, and diffusion-trained targets and three GPUs, it accepts 1.3-2.3x as many tokens per verification as the fastest released drafter and, at batch size one, is up to 3.7x as fast as AR and 1.5x as fast as DFlash.",
+      "authors": [
+        "Pavlo Molchanov",
+        "Ali Taghibakhshi",
+        "Gongfan Fang",
+        "Yonggan Fu",
+        "Shih-Yang Liu",
+        "Jindong Jiang",
+        "Lexington Whalen",
+        "Ruisi Cai",
+        "Marianne Arriola",
+        "Pin-Jui Ku",
+        "Hao Guo",
+        "Chenhan Yu",
+        "Nicolai Oswald",
+        "Andrii Skliar",
+        "Jan Kautz"
+      ],
+      "url": "https://arxiv.org/abs/2612.23239",
+      "pdf_url": "https://arxiv.org/pdf/2612.23239",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "生成与创造",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "score": 24.11,
+      "zh_title": "SoloSpec: 将任意 LLM 转换为自有扩散起草器",
+      "zh_summary": "我们显示,一个冷冻的自动递归(AR)模型可以作为自己的投机性起草者. SoloSpec列车只在注意层上装有一个LORA:在它上,模型在一个前传中双向起草一个区块;随着它的关闭,同样的权重会因果地验证区块,保留输出分布. 它不需要单独的草稿模型,不需要额外的 KV 缓存(从验证器重用),加起来的参数最多比发布的外部起草器少19x. 索洛斯佩克(SoloSpec) 引入了(1) 预言,每个草稿的种子与被否决的代币上的核查者分配,(2) 一个新的训练目标,最大限度地扩大预期接受的长度,(3) LiteTree,一个学习的主管,负责重新为树的验证起草候选人,(4) 写法失当(低于pr)",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.23239",
+      "dedupe_keys": [
+        "arxiv:2612.23239",
+        "external:2612.23239",
+        "title:solospecturninganyllmintoitsowndiffusiondrafter",
+        "url:https://arxiv.org/abs/2612.23239"
+      ]
+    },
+    {
+      "id": "rss-d5c985432529",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "authors": [
+        "Raluca Ada Popa"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Google AI",
+      "kind": "report",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "venue": "Google AI 官方博客",
+      "tags": [
+        "综合",
+        "Gemini models",
+        "AI"
+      ],
+      "score": 23.29,
+      "zh_title": "用双子座泰坦尼推进前沿网络防御",
+      "zh_summary": "金属蓝色背景上的双子巨人标志",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:advancingfrontiercyberdefensewithgeminititanium",
+        "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+      ]
+    },
+    {
+      "id": "rss-9598ab17b358",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "authors": [],
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "OpenAI",
+      "kind": "report",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "venue": "OpenAI 官方博客",
+      "tags": [
+        "Agent",
+        "Intelligence Age"
+      ],
+      "score": 22.92,
+      "zh_title": "保险是答案吗?",
+      "zh_summary": "Dean Ball探索了保险商如何利用独立评估来为研究实验室内部失去对前沿AI智能体的控制的风险定价.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:isinsurancetheanswer",
+        "url:https://openai.com/index/is-insurance-the-answer"
+      ]
+    },
+    {
+      "id": "rss-62e5948cb65c",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+      "authors": [
+        "Mark Russinovich"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Microsoft Research",
+      "kind": "report",
+      "published_at": "2026-12-14T17:01:03+00:00",
+      "venue": "Microsoft Research 官方博客",
+      "tags": [
+        "评测与安全",
+        "Research Blog"
+      ],
+      "score": 22.86,
+      "zh_title": "小的模型编辑可以删除AI拒绝行为,但基于训练的防御持续",
+      "zh_summary": "避免对有害请求作出可采取行动的回答的能力对AI安全至关重要. 微软研究者发现,愚人之金(Fool's Gold)这个使有害AI答案不可靠的辩护理由,仍然有效对抗Sparbliterate,这一新技术比测试过的现有方法更能有效消除拒绝. 结果表明,即使拒绝失败,大赦国际的保障措施仍能保持复原力。 Small模型编辑后可以移除AI拒绝行为,但基于训练的防御持续在Microsoft Research上首先出现.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:smallmodeleditscanremoveairefusalbehaviorbutatrainingbaseddefensepersists",
+        "url:https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
+      ]
+    },
+    {
+      "id": "rss-9ba1dcb638f5",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "authors": [],
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "OpenAI",
+      "kind": "report",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "venue": "OpenAI 官方博客",
+      "tags": [
+        "训练与系统",
+        "Company"
+      ],
+      "score": 22.54,
+      "zh_title": "在超级情报时代保持人类的理解",
+      "zh_summary": "OpenAI概述了它计划如何将AI研究置于人类指导之下,以及为什么它不会追求完全的递归自我改进.",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:preservinghumanunderstandingintheageofsuperintelligence",
+        "url:https://openai.com/index/preserving-human-understanding"
+      ]
+    }
+  ]
+}
