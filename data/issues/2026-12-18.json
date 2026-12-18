@@ -1,0 +1,1423 @@
+{
+  "issue_date": "2026-12-18",
+  "issue_number": 30,
+  "generated_at": "2026-12-18T10:22:32.472570+08:00",
+  "description": "从 5 个数据通道收录 36 条 AI 研究更新，聚焦大模型、Agent、综合。",
+  "ai_enabled": false,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "ok",
+      "item_count": 108,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "arxiv-d09a0a151e6e",
+      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
+      "summary": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important imaging indicators for early diagnosis. Although MRI is free of ionizing radiation and offers superior soft-tissue contrast, most existing studies rely on CT. Moreover, a comprehensive assessment requires evaluating PCLs together with the main pancreatic duct (MPD) and the common bile duct (CBD), yet no existing work on MRI assesses all three jointly. We develop PanAgent, a prior-guided multi-agent system for pancreatic anatomy analysis on MRI. First, we train an anatomy-aware deep learning framework on a large population-based cohort to segment the pancreas, PCLs, MPD and CBD. Second, we leverage anatomical priors to guide a vision-language model (VLM) in refining the segmentation. Finally, we integrate these components into a multi-agent framework with a clinical knowledge base, which takes a radiologist's free-text query and returns an image-based assessment. To evaluate the system, we construct a visual question-answering (VQA) benchmark for common pancreatic findings. The system accurately segments all four structures, and VLM-guided refinement increases the PCL detection precision from 0.61 to 0.72. On the VQA benchmark, PanAgent achieves a mean balanced accuracy of 0.75, compared with at most 0.56 for nine open-weight VLM baselines. The agents reason in a radiologist-like manner, planning measurements, verifying evidence on the image and applying guideline criteria, so that each answer is grounded in quantitative measurements, evidence images and cited clinical criteria.",
+      "authors": [
+        "Hanyi Zhang",
+        "Zs\\'ofia Somogyin\\'e Nagy",
+        "Weilu Chai",
+        "Johannes Haubold",
+        "Christoph M. Friedrich",
+        "B\\\"orge Schmidt",
+        "Fabian Bamberg",
+        "Christopher L. Schlett",
+        "Marco Reisert",
+        "Anna K\\\"ottgen",
+        "Thoralf Niendorf",
+        "Tobias Pischon",
+        "Michael Leitzmann",
+        "Henry V\\\"olzke",
+        "Mark Oliver Wielp\\\"utz",
+        "Andreas Teufel",
+        "Thomas Keil",
+        "Lilian Krist",
+        "Rafael Mikolajczyk",
+        "Miriam Klau{\\ss}",
+        "Hans-Ulrich Kauczor",
+        "Philipp Mayer",
+        "Bettina K. Budai"
+      ],
+      "url": "https://arxiv.org/abs/2612.26279",
+      "pdf_url": "https://arxiv.org/pdf/2612.26279",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "cs.CV",
+        "cs.MA"
+      ],
+      "score": 34.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.26279",
+      "dedupe_keys": [
+        "arxiv:2612.26279",
+        "external:2612.26279",
+        "title:anatomyinthelooppriorguidedmultiagentvisionlanguagereasoningforcomplexpancreasandincidentalcystassessmentonmri",
+        "url:https://arxiv.org/abs/2612.26279"
+      ]
+    },
+    {
+      "id": "huggingface-95abb79d5253",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
+      "authors": [
+        "Hui Liu",
+        "Ziwei Wu",
+        "Ziwei Dong",
+        "Yan Han",
+        "Juanhui Li",
+        "Xing Wu",
+        "Hongye Sun",
+        "Rui Mao",
+        "Zhiji Liu",
+        "Qi He"
+      ],
+      "url": "https://arxiv.org/abs/2612.25282",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T18:31:32+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "检索与知识",
+        "community pick"
+      ],
+      "score": 28.51,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25282",
+      "dedupe_keys": [
+        "arxiv:2612.25282",
+        "external:2612.25282",
+        "title:roversirollingverifiedrecursiveselfimprovementfromnoisyfeedbackinbatcheddatastreams",
+        "url:https://arxiv.org/abs/2612.25282"
+      ]
+    },
+    {
+      "id": "rss-b25b1e442a37",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "",
+      "authors": [],
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Google DeepMind",
+      "kind": "report",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "venue": "Google DeepMind 官方博客",
+      "tags": [
+        "综合",
+        "technical report"
+      ],
+      "score": 20.48,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:lyria4evolvingmusicgenerationintocoproduction",
+        "url:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+      ]
+    },
+    {
+      "id": "arxiv-2ff3ac21b26b",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed serpentine interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eightfold that of the initial user-provided design and within 1% of the simulation prediction. For stretchable interconnects with motif design, AIDE identifies more than three times as many mechanical-electrical Pareto-optimal geometries as random sampling within the same 50-simulation budget. In a human benchmark on a buckling-dominated filamentary serpentine network, AIDE completes inverse design 93-fold faster than novices and 35-fold faster than a domain expert, with the highest score in blinded expert evaluation. These results demonstrate autonomous, efficient and simulation-grounded inverse design of stretchable electronic structures and suggest a scalable route to structural design under coupled mechanical and electrical constraints.",
+      "authors": [
+        "Xinyi Lin",
+        "Zheliang Wang",
+        "Lezhi Gu",
+        "Yuyang Zhang",
+        "Hang Yang",
+        "Alexander Vladimirov Papazov",
+        "Xianke Feng",
+        "Yuhao Xu",
+        "Shicheng Qiu",
+        "Na Li",
+        "Jia Liu",
+        "Nanshu Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.25217",
+      "pdf_url": "https://arxiv.org/pdf/2612.25217",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "cs.AI",
+        "cond-mat.mtrl-sci"
+      ],
+      "score": 31.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25217",
+      "dedupe_keys": [
+        "arxiv:2612.25217",
+        "external:2612.25217",
+        "title:aideendtoendagenticaiforinversestructuraldesignofstretchableelectronics",
+        "url:https://arxiv.org/abs/2612.25217"
+      ]
+    },
+    {
+      "id": "huggingface-f9eac5df6eee",
+      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed language-model agents continually improve from scientific experience, without model retraining or correct-answer labels. DiME scores each attempt with a language model that never sees the answer and distils well-supported experience into human-readable principles that describe analysis strategies and checks rather than answers. On BioMysteryBench's open-ended bioinformatics problems on real data, DiME raises Claude Opus 5.5 to 85.6%, above the best leaderboard entry, Claude Fable 5.2 (83.7%), and lifts DeepSeek V4.1 Flash from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how the same agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. Because the memory is readable and checkable, DiME could help agents accumulate methodology in biomedical and other sciences where confirmation comes late.",
+      "authors": [
+        "Chen Jin",
+        "Kexin Xu",
+        "Hossein A. Rahmani",
+        "Mozhgan Saeidi",
+        "Colleen McGregor",
+        "Chloe Hyun-Jung Lee",
+        "David Fawkner-Corbett",
+        "Chaeeun Lee",
+        "Meng Zhou",
+        "Liqun Zhao",
+        "Jamie Albert Park",
+        "Yishu Malhotra",
+        "Amrutha Saseendran",
+        "Emine Yilmaz",
+        "Dino Oglic",
+        "Tom Diethe",
+        "Chris Rands",
+        "Sergio Arredondo",
+        "Greet De Baets",
+        "Daniel Muthas",
+        "Daniel J. B. Marks",
+        "Daniel C. Alexander",
+        "Mihaela van der Schaar",
+        "Agne Antanaviciute",
+        "Ryutaro Tanno",
+        "Philip Teare"
+      ],
+      "url": "https://arxiv.org/abs/2612.24873",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-15T16:54:03+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 28.41,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.24873",
+      "dedupe_keys": [
+        "arxiv:2612.24873",
+        "external:2612.24873",
+        "title:memoryenablescontinualimprovementofbiomedicalaiagents",
+        "url:https://arxiv.org/abs/2612.24873"
+      ]
+    },
+    {
+      "id": "rss-43a9b65199ff",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "",
+      "authors": [],
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Google DeepMind",
+      "kind": "report",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "venue": "Google DeepMind 官方博客",
+      "tags": [
+        "综合",
+        "technical report"
+      ],
+      "score": 20.47,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:howgemini4ishelpingscientistsacceleratetheirresearch",
+        "url:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+      ]
+    },
+    {
+      "id": "arxiv-6712ead2b1ad",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "summary": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and authors the actor's articulated motion. A video model synthesizes the final video from a render of the program and a scene reference. Subsequent instructions revise the same program before rendering the video again, enabling localized changes to the underlying motion. To help the agent write motions with appropriate contact and timing, we retrieve procedural motion code as in-context examples, which the agent adapts to the actor and scene. To evaluate our method, we present ComplexMotionIndoors, a new benchmark for scene-based motion generation and successive editing with diverse articulated subjects. In a user study, our method improves generation prompt following from 81.9% to 91.5% and edit success from 21.0% to 78.1% over direct video generation and editing, while better preserving unaffected video content. Compared with bounding-box control and neural motion authoring, our method achieves substantially higher geometric control adherence and motion naturalness, respectively.",
+      "authors": [
+        "Maxwell Jones",
+        "Ashley Hu",
+        "Ruslan Salakhutdinov",
+        "Jun-Yan Zhu",
+        "Fabian Caba Heilbron",
+        "Josef Sivic",
+        "Cusuh Ham",
+        "Bryan Russell"
+      ],
+      "url": "https://arxiv.org/abs/2612.25288",
+      "pdf_url": "https://arxiv.org/pdf/2612.25288",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "cs.CV"
+      ],
+      "score": 31.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25288",
+      "dedupe_keys": [
+        "arxiv:2612.25288",
+        "external:2612.25288",
+        "title:agenticprogrammingofarticulatedmotionforvideoauthoringandediting",
+        "url:https://arxiv.org/abs/2612.25288"
+      ]
+    },
+    {
+      "id": "arxiv-f116f993faa6",
+      "title": "GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents",
+      "summary": "Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone.",
+      "authors": [
+        "Hongling Pan",
+        "Ruoxuan Wang",
+        "Hao Tong",
+        "Yuhui Lin",
+        "Yuhang Zhao",
+        "Kaidong Wu",
+        "Xiang Jing",
+        "Ying Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.26261",
+      "pdf_url": "https://arxiv.org/pdf/2612.26261",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "Agent",
+        "cs.MA",
+        "cs.CV"
+      ],
+      "score": 31.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.26261",
+      "dedupe_keys": [
+        "arxiv:2612.26261",
+        "external:2612.26261",
+        "title:geoverdictimagegeolocalizationasdynamicevidentialargumentationwithvisionlanguageagents",
+        "url:https://arxiv.org/abs/2612.26261"
+      ]
+    },
+    {
+      "id": "arxiv-ebb8ba6dfcd7",
+      "title": "Can LLMs Plan Without PDDL Post-Training?",
+      "summary": "In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stage of their training. Previous work has often suggested that these improvements come from memorization or heavy exposure to PDDL tasks during training. However, very little is actually known about what is needed to improve the PDDL capabilities of such models. Proprietary training corpora leave open whether exposure to PDDL benchmarks or PDDL-specific post-training is necessary for these gains. So a crucial question remains: how much PDDL-specific training does a model need during post-training to improve in classical planning? In this paper, we use open training pipelines to test this question directly on unmodified benchmarks. We audit the public training corpora of the Olmo 3 family across base training and post-training and evaluate every post-training stage on the IPC 2023 Learning Track training tasks. We found no match for any of the tested IPC tasks in the audited data. Only two post-training prompts contained PDDL, both during preference tuning, and neither was about solving these problems. Across three runs on 977 tasks, a 7B reasoning model solved 21.9% on average, compared with 0.0% for the base model (before any post-training) and 0.4% for the direct-answer post-trained (i.e., without chain-of-thought) model. We observed a similar result for its larger 32B version, rising from 0.6% to 49.4%. This shows that LLMs can have significant improvements in planning performance without PDDL-specific post-training.",
+      "authors": [
+        "Augusto B. Corr\\^ea",
+        "Alexander Tuisov",
+        "Alexander Shleyfman",
+        "Andr\\'e G. Pereira"
+      ],
+      "url": "https://arxiv.org/abs/2612.25471",
+      "pdf_url": "https://arxiv.org/pdf/2612.25471",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "训练与系统",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25471",
+      "dedupe_keys": [
+        "arxiv:2612.25471",
+        "external:2612.25471",
+        "title:canllmsplanwithoutpddlposttraining",
+        "url:https://arxiv.org/abs/2612.25471"
+      ]
+    },
+    {
+      "id": "arxiv-967facbdcf4e",
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "summary": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
+      "authors": [
+        "Chufan Gao",
+        "Timo Kohlberger",
+        "Tiffany Chen",
+        "Maddie Traverse",
+        "Fayaz Jamil",
+        "Liron Yatziv",
+        "Dave Steiner",
+        "Mike Schaekermann",
+        "Yun Liu",
+        "Tiya Tiyasirichokchai",
+        "Shravya Shetty",
+        "Kavi Goel",
+        "Dale Webster",
+        "Avinatan Hassadim",
+        "Yossi Matias",
+        "Katherine Chou",
+        "Quang Duong",
+        "Daniel Golden",
+        "Peggy Bui"
+      ],
+      "url": "https://arxiv.org/abs/2612.25603",
+      "pdf_url": "https://arxiv.org/pdf/2612.25603",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "检索与知识",
+        "cs.AI"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25603",
+      "dedupe_keys": [
+        "arxiv:2612.25603",
+        "external:2612.25603",
+        "title:modelspecializeranagenticsystemtodemocratizellmfinetuning",
+        "url:https://arxiv.org/abs/2612.25603"
+      ]
+    },
+    {
+      "id": "arxiv-967a06492d36",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
+      "authors": [
+        "Kuiye Ding",
+        "Zhen Huang",
+        "Han Chen",
+        "Ying Zhang",
+        "Lu Qin",
+        "Hanchen Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.25872",
+      "pdf_url": "https://arxiv.org/pdf/2612.25872",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "推理",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25872",
+      "dedupe_keys": [
+        "arxiv:2612.25872",
+        "external:2612.25872",
+        "title:canweightspaceprogrammingreplacegrpoforllmposttraining",
+        "url:https://arxiv.org/abs/2612.25872"
+      ]
+    },
+    {
+      "id": "arxiv-26c0eeb5bf08",
+      "title": "Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs",
+      "summary": "Interpreting histopathology requires recognizing fine-grained cellular morphology and tissue architecture. Yet pathology vision-language models (VLMs) can answer many diagnostic questions from text alone, making aggregate accuracy an unreliable measure of visual grounding. To understand how visual evidence interacts with language priors, we introduce a three-stage probing framework combining paired behavioral decomposition, internal vocabulary readout (MC-Lens), and visual intervention. We evaluate five pathology and medical VLMs on 1,920 multiple-choice questions. First, language priors heavily dominate model behavior: adding the image leaves 62.6-76.4% of predictions unchanged, and every model is far more likely to stick with a wrong text-only guess than to fix it (50.6-74.2% vs. 9.4-34.4%). Second, internal probing explains this persistence through representational inertia: even after seeing the image, decoder layers continue to activate words tied to the model's text-only guess at the exact same depth (81.7-95.7% of cases), showing that visual input rarely displaces early textual preferences. Third, even when the image does fix a text-only mistake, that correction is fragile: blurring fine cellular detail causes the model to lose the fix and snap back to its exact original wrong guess in 69.0-90.5% of disrupted cases. These findings suggest that visual detail can temporarily suppress a competing language prior. Evaluation of pathology VLMs should therefore track visual error correction and its resilience to detail loss.",
+      "authors": [
+        "Gexin Huang",
+        "Myeongkyun Kang",
+        "Beidi Zhao",
+        "Zu-hua Gao",
+        "Xiaoxiao Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.25499",
+      "pdf_url": "https://arxiv.org/pdf/2612.25499",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "检索与知识",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25499",
+      "dedupe_keys": [
+        "arxiv:2612.25499",
+        "external:2612.25499",
+        "title:dowordsoutweighvisualevidenceprobinginsidepathologyvlms",
+        "url:https://arxiv.org/abs/2612.25499"
+      ]
+    },
+    {
+      "id": "arxiv-a758d6ac357c",
+      "title": "Realigning Generative Priors for Mismatched Inverse Problems",
+      "summary": "Generative models have achieved remarkable success in image reconstruction, serving as strong priors for solving ill-posed inverse problems. However, most algorithms assume that the distribution captured by the generative prior is the same as the distribution of the images that we try to reconstruct. This assumption often fails in real-world applications, including scientific and medical imaging, where clean data from the target distribution are limited and training a specialized prior for each domain can be computationally prohibitive. In this work, we propose Realignment of Mismatched Priors (RAMP), an efficient algorithm that aligns an existing mismatched generative prior using only a limited number of measurements from the target distribution. RAMP realigns the prior offline through a measurement-space alignment objective, producing a better prior for downstream inverse problems on the target distribution. We show that fitting the measurements avoids reinforcing the bias of the mismatched prior, and that the shared adapter partially recovers the content that the forward model does not observe. The aligned prior is reused at no test-time cost and transfers to forward models that were not used for alignment. We validate RAMP across several models and datasets, showing consistent gains on a range of inverse problems, including compressed sensing, phase retrieval, computed tomography, and magnetic resonance imaging.",
+      "authors": [
+        "Timofey Efimov",
+        "Aswin C. Sankaranarayanan"
+      ],
+      "url": "https://arxiv.org/abs/2612.25626",
+      "pdf_url": "https://arxiv.org/pdf/2612.25626",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "推理",
+        "训练与系统",
+        "检索与知识",
+        "cs.CV"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25626",
+      "dedupe_keys": [
+        "arxiv:2612.25626",
+        "external:2612.25626",
+        "title:realigninggenerativepriorsformismatchedinverseproblems",
+        "url:https://arxiv.org/abs/2612.25626"
+      ]
+    },
+    {
+      "id": "arxiv-3621c8030802",
+      "title": "MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models",
+      "summary": "In plant phenotyping, crop disease diagnosis has traditionally relied on expert assessment of visible symptoms and on models tailored to specific crops or diseases, and both are difficult to scale across field conditions. Recent methods provide frozen vision-language models with source-grounded knowledge bases that summarize the typical symptoms of each disease but describe little of how symptoms vary across individual cases. We introduce MACE (Memory-Augmented Crop-Disease Evaluation), a training-free method that supplements the knowledge base with a memory of symptom descriptions paired with known disease labels. MACE matches a description of the query image against this memory and retrieves only text descriptions and disease labels, so the query is the only image that the diagnosis model sees. Across ten crops, MACE with Claude Sonnet 5.5 improved accuracy over the knowledge-base baseline from 42.8% to 62.2% in distribution and from 50.7% to 57.0% on held-out image collections. Retrieved disease labels accounted for most of the gain, and adding the corresponding text descriptions improved in-distribution accuracy by about six percentage points.",
+      "authors": [
+        "Tirtho Roy",
+        "Shreyan Ganguly",
+        "Muhammad Arbab Arshad",
+        "Nikhil Bhattacharya",
+        "Soumik Sarkar"
+      ],
+      "url": "https://arxiv.org/abs/2611.28573",
+      "pdf_url": "https://arxiv.org/pdf/2611.28573",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "检索与知识",
+        "cs.MA",
+        "cs.AI"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2611.28573",
+      "dedupe_keys": [
+        "arxiv:2611.28573",
+        "external:2611.28573",
+        "title:macememoryaugmentedcropdiseaseevaluationoffrozenvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2611.28573"
+      ]
+    },
+    {
+      "id": "arxiv-82b5c6cdee9e",
+      "title": "Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda",
+      "summary": "Reinforcement learning (RL) is increasingly used for spatial decision-making, including navigation, coordination, sensor placement, and resource allocation, but evaluation practices remain underdeveloped. This scoping review synthesises spatial RL research across computer science, robotics, ecology, conservation, water management, forestry, transportation, and GIScience within a common Markov decision process framework. We identify six methodological gaps: spatial state representation, reward specification, evaluation under geographic distribution shift, safety-aware deployment, cross-geography generalisation, and simulation-to-reality transfer. Four small, reproducible simulations (30 independent seeds each) illustrate these gaps; they are didactic and do not rank methods. In one, with the learning algorithm fixed, adding the other agent's position to the state increased two-agent success in a one-lane corridor from 0% to 97%; in another, policies that solved all training configurations of a moving-obstacle task failed partly or completely on held-out rows, depending on state representation. To address the gaps, we propose encoder benchmarks, reward-ablation reporting, a six-step held-out geography protocol, a practitioner flowchart, and a three-level safety maturity framework.",
+      "authors": [
+        "Ebenezer Afrifa-Yamoah",
+        "Stephen Bradshaw",
+        "Yaw Kwaafo Awuah-Mensah",
+        "Bright Wiredu Nuakoh",
+        "Wei Hong Tan",
+        "Wallelgn Melese Tema",
+        "Francky Fouedjio",
+        "Emet Arya"
+      ],
+      "url": "https://arxiv.org/abs/2612.25789",
+      "pdf_url": "https://arxiv.org/pdf/2612.25789",
+      "source_id": "arxiv",
+      "source_name": "arXiv stat.ML",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "评测与安全",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "score": 29.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25789",
+      "dedupe_keys": [
+        "arxiv:2612.25789",
+        "external:2612.25789",
+        "title:reinforcementlearningforspatialdecisionmakingmethodologicalgapsingiscienceandaresearchagenda",
+        "url:https://arxiv.org/abs/2612.25789"
+      ]
+    },
+    {
+      "id": "arxiv-03abca5e941d",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of skill evolution, RSIGraph improves how reasoning is organized, reducing the burden on individual agents while preserving the structural relationships required for global inference. Extensive experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and scales, especially on larger instances where direct end-to-end reasoning is less reliable.",
+      "authors": [
+        "Amal Alamri",
+        "Jiaming Cui"
+      ],
+      "url": "https://arxiv.org/abs/2612.25152",
+      "pdf_url": "https://arxiv.org/pdf/2612.25152",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "推理",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25152",
+      "dedupe_keys": [
+        "arxiv:2612.25152",
+        "external:2612.25152",
+        "title:rsigrapharecursivelyselfimprovingplannerforscalablegraphreasoning",
+        "url:https://arxiv.org/abs/2612.25152"
+      ]
+    },
+    {
+      "id": "arxiv-2b6de1a80297",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilistic miscalibration. We evaluate this framework on four clinical prediction benchmarks (spanning prognostic prediction and disease diagnosis tasks) using diverse LLMs, agent architectures, and calibration methods over both MIMIC-III and MIMIC-IV datasets, and on an external in-hospital mortality cohort from an independent hospital (TJH). Extensive experiments, supported by theoretical motivation under assumptions, demonstrate that $C^2$Align improves calibration while maintaining or enhancing discrimination. Our work provides a theoretical, methodological, and benchmark reference for developing well-calibrated agentic LLMs for trustworthy clinical prediction.",
+      "authors": [
+        "Zheqi Lv",
+        "Fuying Ding",
+        "Meihan Wei",
+        "Haoyang Li",
+        "Christos Faloutsos",
+        "Fei Wang",
+        "Chengxi Zang"
+      ],
+      "url": "https://arxiv.org/abs/2612.25160",
+      "pdf_url": "https://arxiv.org/pdf/2612.25160",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "检索与知识",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25160",
+      "dedupe_keys": [
+        "arxiv:2612.25160",
+        "external:2612.25160",
+        "title:calibratingagenticllmsforclinicalprediction",
+        "url:https://arxiv.org/abs/2612.25160"
+      ]
+    },
+    {
+      "id": "arxiv-094e1dde6fc2",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+      "authors": [
+        "Marzieh Karimi",
+        "Mehran Safayani",
+        "Alireza Basiri"
+      ],
+      "url": "https://arxiv.org/abs/2612.25402",
+      "pdf_url": "https://arxiv.org/pdf/2612.25402",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "推理",
+        "检索与知识",
+        "cs.AI"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25402",
+      "dedupe_keys": [
+        "arxiv:2612.25402",
+        "external:2612.25402",
+        "title:clarexcollaborativelegalagentretrievalviatermexpansionandqueryreformulationovergraphbasedexperientialmemory",
+        "url:https://arxiv.org/abs/2612.25402"
+      ]
+    },
+    {
+      "id": "arxiv-b2e5a5c35985",
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "summary": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) consisting of sentences with double center embeddings (CE2) to test three potential agreement sites. We use a minimal pair completion task where verbs either agree or disagree in number with the controlling noun and compare critical-region likelihoods for eleven dense, open-weight autoregressive base models (124M-72B parameters). The eleven models are all least accurate at the middle verb (V2), whose controller is the second noun phrase, NP2. All eleven are more accurate when the first noun phrase matches the controller in number (averaging over the two cases where the noun nearest to V2 (NP3) either agrees or disagrees in number with the controller). The 95% bootstrap interval excludes zero for ten of the eleven models. In some cases, accuracy falls below chance when only the first noun mismatches: the controller and the nearest noun both favor the grammatical form. Larger models often do better when the nearest noun matches the controller, but greater size does not consistently improve accuracy when it mismatches. We also used a counterbalanced A/B forced-choice task, based on the minimal pair task, on seven proprietary systems from OpenAI and Anthropic. Six tests provided useful responses, and both sets of models continued to demonstrate less accurate agreement under conflict.",
+      "authors": [
+        "David Miguel Gray"
+      ],
+      "url": "https://arxiv.org/abs/2612.25450",
+      "pdf_url": "https://arxiv.org/pdf/2612.25450",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "生成与创造",
+        "cs.CL"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25450",
+      "dedupe_keys": [
+        "arxiv:2612.25450",
+        "external:2612.25450",
+        "title:whenagreementbreakshowllmshandlecompetingnounsincenterembedding",
+        "url:https://arxiv.org/abs/2612.25450"
+      ]
+    },
+    {
+      "id": "arxiv-fb945eb2ba4d",
+      "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+      "summary": "Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only complete responses and must be built for each domain. We observe that the model can supervise itself: thinking that leaves its answer distribution unchanged cannot change its expected accuracy, so a frozen copy of the model can act as a teacher that tells, without reference answers, whether to think and where in the thinking the answer settles. We introduce SkipStop, which treats the thinking length as a stopping time and learns it by self-distillation from this teacher: a cross-entropy loss fits the probability of not thinking to a soft label, a survival loss places the end of the thinking at the settled point, and two on-policy KL losses distill the teacher's answers after thinking into the no-think responses and keep the thinking close to the teacher. Trained jointly on mathematics, code, science, and function calling, a single model generates 40% fewer tokens than thinking mode at nearly the same accuracy, a larger saving than that of any baseline within one point of it, and halves the wait for an answer on easy problems. In multi-turn code and tool use, only SkipStop saves more than 20% of the thinking tokens on every test while staying within 3 points of thinking mode.",
+      "authors": [
+        "Lang Lin",
+        "Xinyang Liu",
+        "Chengzhong Wang",
+        "Tianyu Chen",
+        "Shengwei An",
+        "Mingyuan Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.25461",
+      "pdf_url": "https://arxiv.org/pdf/2612.25461",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "推理",
+        "训练与系统",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25461",
+      "dedupe_keys": [
+        "arxiv:2612.25461",
+        "external:2612.25461",
+        "title:skipstopselfdistillingwhetherandhowlongtothinkwithoutaverifier",
+        "url:https://arxiv.org/abs/2612.25461"
+      ]
+    },
+    {
+      "id": "arxiv-0eeefe25adf7",
+      "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction",
+      "summary": "4D reconstruction from a single casual video is highly underconstrained. One of the competitive directions for solving monocular dynamic reconstruction remains the low-rank motion model, popularized by Shape of Motion (SoM). In SoM, the movement of every Gaussian is modelled as a blend of a small set of shared rigid motion bases, which regularizes the reconstruction and keeps it compact. We analyze the behaviour of the motion bases over two monocular reconstruction benchmarks and find that SoM's basis optimization leads to overfitting the training views after a mere three to five bases, and that additional bases do not accurately reflect the rigid body motion in the scenes. To solve these problems, we propose MoMo, a progressive bases optimization scheme that starts with only one prominent motion per scene and adds a basis only where the remaining track residual is high, optimizing the number of bases for each scene individually. MoMo matches SoM's novel-view quality on the DyCheck and NVIDIA datasets with fewer bases, 8.1 and 6.0 on average instead of 10, and fewer motion parameters, and it assigns its bases to the moving parts of the scene.",
+      "authors": [
+        "Yunze Wei",
+        "Lily Goli",
+        "Alec Jacobson"
+      ],
+      "url": "https://arxiv.org/abs/2612.25425",
+      "pdf_url": "https://arxiv.org/pdf/2612.25425",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "训练与系统",
+        "检索与知识",
+        "生成与创造",
+        "cs.CV"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25425",
+      "dedupe_keys": [
+        "arxiv:2612.25425",
+        "external:2612.25425",
+        "title:momoincrementalmotionmodelingforefficientmonocular4dgaussianreconstruction",
+        "url:https://arxiv.org/abs/2612.25425"
+      ]
+    },
+    {
+      "id": "arxiv-b2206c4c549a",
+      "title": "LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation",
+      "summary": "Automated PET/CT report generation requires interpreting whole-body scans while accurately characterizing individual lesions and their tracer uptake. Existing vision-language models rely primarily on scan-level representations, making it difficult to identify focal abnormalities and link each uptake measurement to the corresponding lesion. In this paper, we propose LesionRG, a lesion-grounded vision-language framework that augments the scan-level representation with visual features and uptake measurements for individual lesions. We train a dedicated lesion encoder to align local visual features with lesion descriptions via contrastive learning, then embed the maximum standardized uptake value (SUVmax) of each lesion in its visual representation. A hierarchical lesion-set fusion module models relationships among lesions to capture the overall pattern of disease. During post-training, we use clinical evaluation scores as rewards to refine the report generator. Compared with the state-of-the-art baseline on PSMA PET/CT, our framework improves BLEU-1 from 0.3617 to 0.4572, CIDEr from 0.0312 to 0.1189, and clinical macro F1 from 0.323 to 0.791. After adaptation to FDG PET/CT, our framework also outperforms existing report generation methods for this tracer. These results suggest that lesion-level grounding is a promising direction for automated radiology reporting. Code and model weights will be made publicly available.",
+      "authors": [
+        "Yang Xing",
+        "Savas Ozdemir",
+        "Hongxu Jiang",
+        "Ying Zhang",
+        "Oge Marques",
+        "Chenyu You",
+        "Yang Lu",
+        "Kang Wang",
+        "Tinsu Pan",
+        "Yang Yang",
+        "Kuang Gong"
+      ],
+      "url": "https://arxiv.org/abs/2612.25596",
+      "pdf_url": "https://arxiv.org/pdf/2612.25596",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "训练与系统",
+        "cs.CV"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25596",
+      "dedupe_keys": [
+        "arxiv:2612.25596",
+        "external:2612.25596",
+        "title:lesionrgquantitativeawarelesiongrounded3dvisionlanguagemodelingforpsmapetctreportgeneration",
+        "url:https://arxiv.org/abs/2612.25596"
+      ]
+    },
+    {
+      "id": "arxiv-9a7e3939c280",
+      "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+      "summary": "Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when labeled in hindsight by observing the full trajectory, including how it unfolds after the current step. However, prior PRM approaches observe only part of the trajectory or read it in the reverse direction, creating a mismatch between how the trajectory is observed when assigning labels and how the PRM reads it, which makes it hard to leverage such labels effectively. To address this, we propose the Hindsight Process Reward Model (HPRM), which resolves this mismatch efficiently by letting the scoring token at each step read the entire trajectory as the labeler does within a single forward pass via a modified attention mask. Across various agentic domains and model backbones, HPRM improves label prediction over other PRM approaches, provides a more effective reward signal for RL, and is more robust to reward overoptimization.",
+      "authors": [
+        "Woogyeol Jin",
+        "Juyong Lee",
+        "Zhiyuan He",
+        "Yuqing Yang",
+        "Kimin Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.25436",
+      "pdf_url": "https://arxiv.org/pdf/2612.25436",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "训练与系统",
+        "cs.LG",
+        "cs.CL"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25436",
+      "dedupe_keys": [
+        "arxiv:2612.25436",
+        "external:2612.25436",
+        "title:hindsightprocessrewardmodelingforreinforcementlearningofmultiturnllmagents",
+        "url:https://arxiv.org/abs/2612.25436"
+      ]
+    },
+    {
+      "id": "arxiv-aafa1b0b3bb5",
+      "title": "Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems",
+      "summary": "Cooperative information systems increasingly rely on LLM-curated shared knowledge bases: schema-constrained archives that accumulate structured evidence across queries rather than re-deriving it from scratch on every call. In pluralistic domains, where stakeholders share the same evidence but reach materially different conclusions, such systems face a structural problem: consolidating per-stakeholder positions into a single shared record destroys the attribution that distinguishes one position from another, and no retrieval or reasoning layer can reconstruct attribution that was discarded at curation time. The question is whether encoding pluralism as a schema constraint on every record in the shared knowledge base changes what a system can faithfully report, compared to encoding it as routing logic that handles only anticipated query types. We present Mushawara and instantiate the design in Islamic jurisprudence, a domain with four living Sunni schools of law and a millennium of catalogued, attributed disagreements, whose LLM-curated wiki mandates parallel per-school tracks on every page, populated by a four-stage ingest pipeline and queried by a five-agent deliberative multi-agent system. On a 30-item attribution-faithfulness probe, Mushawara produces cited, school-attributed answers for 73.3% of queries (95% CI [54%-88%]) versus 0% for both a raw-LLM and a RAG baseline drawing on the same underlying evidence. Where the wiki holds a relevant page, every answer is correct and attributed; where it does not, the system falls to chance, cleanly isolating corpus coverage as the binding constraint. Any cooperative information system in a domain where stakeholders share evidence but draw materially different conclusions benefits from per-stakeholder tracks in the shared knowledge base rather than routing logic constrained to anticipated query types.",
+      "authors": [
+        "Yousef Attia",
+        "Jaros{\\l}aw A. Chudziak"
+      ],
+      "url": "https://arxiv.org/abs/2612.25242",
+      "pdf_url": "https://arxiv.org/pdf/2612.25242",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "推理",
+        "cs.IR",
+        "cs.AI"
+      ],
+      "score": 26.66,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25242",
+      "dedupe_keys": [
+        "arxiv:2612.25242",
+        "external:2612.25242",
+        "title:wikisthatdisagreepluralismasarepresentationprimitivefordeliberativeknowledgesystems",
+        "url:https://arxiv.org/abs/2612.25242"
+      ]
+    },
+    {
+      "id": "huggingface-73f472b8696c",
+      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+      "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram map for matrices with sge 2 rows and dge 3 columns. For regrouped N-fold tensor powers with Nge 1, the minimum size of an index shared only by the first input and the output is lceil(d^2/r)^Nrceil. Here r=d(d+1)/2 for ordinary polarization and one less after row centering. Real local linear maps and integer maps on rational coefficients attain this bound. In a final-layer head, we hold the last query, keys and values fixed and perturb the earlier query matrix in directions orthogonal to its column space. The first variation of next-token log odds vanishes. The mixed second variation is a linear image of the centered polarization. In the tied and untied decoders studied, lfloor d/2rfloor+1 prefixes are generically necessary and sufficient for full rank. In five PLDR-LLMs, we fitted one Gram direction per head on 64 validation prefixes of 128 tokens. On 64 test prefixes of the same length, recomputing the centered-logit derivative along this direction retained a median 87.21% of squared derivative energy across 70 heads. On the eighth target sampled per test article, a lower-cost tensor fitted on test retained more energy for one head. Freezing the full map at its validation mean gave a median gain of -0.64% over predicting zero. Reusing the validation mean operator and mean tangent while recomputing attention and the suffix derivative gave 86.37% median gain. At 512 tokens with the same 64 targets and rotary positions restarting at zero, reusing the unscaled 128-token tangent gave negative gains on 69 of 70 heads. Halving the predictions post hoc gave positive gains on all 70. These local measurements do not estimate generation accuracy.",
+      "authors": [
+        "Burc Gokden"
+      ],
+      "url": "https://arxiv.org/abs/2612.25854",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-16T04:09:21+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 26.61,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25854",
+      "dedupe_keys": [
+        "arxiv:2612.25854",
+        "external:2612.25854",
+        "title:tensorrestrictionandnexttokenresponseinpowerlawgraphattention",
+        "url:https://arxiv.org/abs/2612.25854"
+      ]
+    },
+    {
+      "id": "huggingface-fa6b56910885",
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.",
+      "authors": [
+        "Amirhossein Abaskohi",
+        "Yuhang He",
+        "Neel Joshi",
+        "Peter West",
+        "Giuseppe Carenini",
+        "Vibhav Vineet"
+      ],
+      "url": "https://arxiv.org/abs/2612.15943",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "Agent",
+        "推理",
+        "community pick"
+      ],
+      "score": 26.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.15943",
+      "dedupe_keys": [
+        "arxiv:2612.15943",
+        "external:2612.15943",
+        "title:lookaheadspeakoncelatentreasoningdistilledfromprivilegedsolverplansforlonghorizonvisualpuzzles",
+        "url:https://arxiv.org/abs/2612.15943"
+      ]
+    },
+    {
+      "id": "huggingface-6e9106dac2f4",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol.",
+      "authors": [
+        "Guohao Huo",
+        "Zeyu Zhang",
+        "Jia Li",
+        "Hao Tang"
+      ],
+      "url": "https://arxiv.org/abs/2612.25719",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-16T01:28:18+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "生成与创造",
+        "评测与安全",
+        "机器人与具身",
+        "community pick"
+      ],
+      "score": 26.44,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25719",
+      "dedupe_keys": [
+        "arxiv:2612.25719",
+        "external:2612.25719",
+        "title:scouttaskdrivenroboticultrasoundscanningforanatomicaltargetlocalization",
+        "url:https://arxiv.org/abs/2612.25719"
+      ]
+    },
+    {
+      "id": "huggingface-9990b905214f",
+      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+      "summary": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods. To address these challenges, we propose AA-LIO, an axis-aware LIO system for dynamic and geometrically degenerate road tunnels. Built upon a bump-image-enhanced voxel map and its intensity extension, AA-LIO employs a lightweight online tunnel detector to activate an axis-aware branch upon entering a tunnel. Specifically, we first estimate a local circular-arc tunnel axis from a single scan using a trajectory-derived slope plane. Each scan is then projected along this curved axis onto a tunnel cross-section to filter dynamic traffic within a single frame. On the resulting static point cloud, geometric residuals are grouped into axial and non-axial subsets relative to the local axis and normalized under total-weight conservation, strengthening sparse static axial constraints. Finally, a 4-DoF gravity-preserving projection is integrated into a tightly-coupled factor graph to prevent degenerate LiDAR observations from perturbing roll and pitch, suppressing long-range altitude drift. We evaluate AA-LIO against nine state-of-the-art methods on 17 real-world road tunnel sequences from GEODE (3 sequences) and HK-MEMS (14 sequences). AA-LIO achieves the highest accuracy on all sequences, with 20.27-70.70 m 3D APE RMSE on GEODE, and 24.28 m mean 2D APE RMSE with 4.35-21.98 m altitude RMSE on HK-MEMS. Ablation and cross-tunnel experiments further validate the effectiveness and generalization of each module, while the full pipeline runs in real time on a CPU alone at 9.25 ms (GEODE) and 17.62 ms (HK-MEMS) per frame. The code is publicly available at https://github.com/yandanshu/AA-LIO.git.",
+      "authors": [
+        "Danshu Yan",
+        "Zhiguo Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.26110",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-16T08:06:26+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 24.36,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.26110",
+      "dedupe_keys": [
+        "arxiv:2612.26110",
+        "external:2612.26110",
+        "title:aalioaxisawarelidarinertialodometryfordynamicandgeometricallydegenerateroadtunnels",
+        "url:https://arxiv.org/abs/2612.26110"
+      ]
+    },
+    {
+      "id": "arxiv-f446576ce662",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization.",
+      "authors": [
+        "Zheng Zhang",
+        "Dewei Feng",
+        "Kefei Wang",
+        "Ruijie Xi",
+        "Xiaoshan Lin",
+        "Balakrishnan Varadarajan"
+      ],
+      "url": "https://arxiv.org/abs/2612.25198",
+      "pdf_url": "https://arxiv.org/pdf/2612.25198",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "检索与知识",
+        "评测与安全",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25198",
+      "dedupe_keys": [
+        "arxiv:2612.25198",
+        "external:2612.25198",
+        "title:aselfimprovingrubricgenerationagentformachinelearningpaperreproduction",
+        "url:https://arxiv.org/abs/2612.25198"
+      ]
+    },
+    {
+      "id": "arxiv-646a742c21b4",
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "summary": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approaches help build correspondences, but rarely give formal evidence that a transferred fragment keeps its meaning. The method encodes schemas as geometric theories and correspondences as bridge morphisms, following Caramello's \"Toposes as Bridges\" program, and uses SMT solving to decide whether a fragment preserves meaning under stated applicability conditions or, if not, to localize the obstruction. Three layers are evaluated: a pedagogical Part-Material example; a curated aerospace-style eBOM/mBOM/sBOM case with 16 entity sorts, 77 function symbols and 33 axioms; and a public NIST benchmark used as a reproducible coverage study. Over 31 solver-backed checks, median runtimes range from 2.8 ms to 204.9 ms, all below 1 s. On the NIST data, the method supports exact manufacturing-to-inspection correspondence for 56 of 60 runs (93.3%) and traces the four unmatched runs to identifier-level obstructions. Symbolic AI can thus deliver verifiable semantic-assurance evidence on bounded lifecycle-integration corridors.",
+      "authors": [
+        "Thomas Paviot",
+        "Virginie Fortineau",
+        "Samir Lamouri"
+      ],
+      "url": "https://arxiv.org/abs/2612.25357",
+      "pdf_url": "https://arxiv.org/pdf/2612.25357",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "推理",
+        "检索与知识",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25357",
+      "dedupe_keys": [
+        "arxiv:2612.25357",
+        "external:2612.25357",
+        "title:toposesasbridgesforverifyingsemanticinteroperabilityacrosslifecyclebillofmaterialsviews",
+        "url:https://arxiv.org/abs/2612.25357"
+      ]
+    },
+    {
+      "id": "arxiv-62500ae4874c",
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "summary": "Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn their place. Agents ground their hypotheses in a knowledge graph over 1,723 papers whose queries point them at documented but still unexploited economic mechanisms; every candidate becomes executable code, is scored by a deterministic multi-objective evaluator, and counts toward a multiple-testing correction, and the decisive evidence is a five-year walk-forward record in which each half-year block is scored before the system may adapt to it. An ablation of nine configurations against a genetic-programming baseline and a published collection of 101 formulaic alphas then inverts the field's emphasis. A state-of-the-art model prompted on its own produces a collection whose record is no better than what a search over as many candidates without any predictive content would have found by chance. The component that carries the performance is not the evolutionary loop but the grounding of ideas in the literature, which matches the quality of the full system at roughly an eighth of its cost. An adversarial review stage adds no value. The grounded collections rival the published benchmark in combined predictive power while being several times less internally redundant, and this combination survives replication across seeds and transfer to a second, never-seen market. The scarce resource in automated alpha research turns out to be well-directed ideas rather than search intensity. The framework is open source at https://github.com/lucawuerker/alpha-factor-agents.",
+      "authors": [
+        "Luca W\\\"urker"
+      ],
+      "url": "https://arxiv.org/abs/2612.25399",
+      "pdf_url": "https://arxiv.org/pdf/2612.25399",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25399",
+      "dedupe_keys": [
+        "arxiv:2612.25399",
+        "external:2612.25399",
+        "title:groundingbeatsevolutionanablationstudyofliteraturegroundedllmagentsforalphafactorresearch",
+        "url:https://arxiv.org/abs/2612.25399"
+      ]
+    },
+    {
+      "id": "arxiv-2804db47825e",
+      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
+      "summary": "Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead requires choosing the input wires and truth table of each gate while earlier layers are also changing. We ask whether next-token prediction can guide these discrete choices directly, without keeping a floating-point copy of the gate parameters. We introduce BoolGPT, an autoregressive language model whose Transformer trunk replaces all dense linear layers with four-input Boolean gates (LUT-4) and runs with multiplier-free integer and bitwise operations. During training, one backward pass propagates approximate gradients across layer activations, while each layer accumulates evidence across token chunks to rewire gates and update truth tables in place and the trunk itself contains zero trainable floating-point parameters. Pretraining from scratch on FineWeb up to 20M tokens and 155M gates, BoolGPT scales consistently with both data and circuit size, with learned gates substantially outperforming frozen-circuit baselines, especially at larger scales. Compared to floating-point training, BoolGPT surpasses standard SGD entirely and Adam in early stages, while cutting peak training memory by 72.5% to 4.18 GiB at 155M gates. Together, these results take a step toward pretraining and scaling pure Boolean language models directly in discrete logic, without floating-point weights.",
+      "authors": [
+        "Huzi Cheng",
+        "Jiachen Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.25444",
+      "pdf_url": "https://arxiv.org/pdf/2612.25444",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "生成与创造",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25444",
+      "dedupe_keys": [
+        "arxiv:2612.25444",
+        "external:2612.25444",
+        "title:towardspretrainingandscalingpurebooleanlanguagemodels",
+        "url:https://arxiv.org/abs/2612.25444"
+      ]
+    },
+    {
+      "id": "arxiv-739820160518",
+      "title": "Learning Latent Specifications from Structural Peers",
+      "summary": "Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important classes of errors without application-specific knowledge, but functional errors can only be detected against application-specific constraints. Inferring those constraints from code alone risks enshrining existing bugs, while documentation often leaves functional contracts underspecified. We propose a neuro-symbolic approach to infer latent specifications: constraints on intended behavior that are not documented but can be recovered by reconciling multiple sources of evidence. Our central hypothesis is that structurally related implementations within a codebase are evidence of shared invariants. Symbolic program analysis identifies groups of such structural peers and LLM agents then reconcile evidence from the peers, documentation, and domain knowledge to infer candidate specifications and to decide whether differences between implementations are legitimate variation or deviations from intent (i.e. bugs). We evaluate the specifications our approach infers and assess their correctness using bug-detection as a proxy task. On a fixed checkout of wolfSSH, it recalls 5/5 CVEs and 72.8% of defects fixed upstream after the pin (513 of 705), compared with 4/5 CVEs and 47.2% (333 of 705) for an unstructured LLM baseline given the same code scope.",
+      "authors": [
+        "Leyi Cui",
+        "Saikat Chakraborty",
+        "Madanlal Musuvathi",
+        "Sarah Fakhoury"
+      ],
+      "url": "https://arxiv.org/abs/2612.25449",
+      "pdf_url": "https://arxiv.org/pdf/2612.25449",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "cs.AI",
+        "cs.PL"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25449",
+      "dedupe_keys": [
+        "arxiv:2612.25449",
+        "external:2612.25449",
+        "title:learninglatentspecificationsfromstructuralpeers",
+        "url:https://arxiv.org/abs/2612.25449"
+      ]
+    },
+    {
+      "id": "arxiv-36a4fd414543",
+      "title": "Aligning scientific language-model agents at methodological decision points",
+      "summary": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use. In particular, superficially valid but scientifically ill-suited approaches can overshadow the appropriate methodological choice, even when it is directly available for selection. We correct this in the weights of the LLM using supervision focused at the particular points at which the LLMs deviate from scientific best practices; here, scientific best practices take the form of field-specific, deterministic, executable checks mined from the literature. Our approach to scientific alignment greatly improves correct method selection under long context, outperforming standard rejection sampling finetuning under an identical number of training trajectories and gradient steps. Ultimately, these results show that intervening at methodological decision points with supervision derived from the literature offers a direct path for moving LLM agents beyond the illusion of competence and toward trustworthy scientific practice.",
+      "authors": [
+        "Matthew Cox",
+        "Bowen Deng",
+        "Bohan Li",
+        "Abhirup Patra",
+        "Anirban Chandra",
+        "Detlef Hohl",
+        "Ju Li",
+        "Rafael G\\'omez-Bombarelli",
+        "Connor W. Coley"
+      ],
+      "url": "https://arxiv.org/abs/2612.25625",
+      "pdf_url": "https://arxiv.org/pdf/2612.25625",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25625",
+      "dedupe_keys": [
+        "arxiv:2612.25625",
+        "external:2612.25625",
+        "title:aligningscientificlanguagemodelagentsatmethodologicaldecisionpoints",
+        "url:https://arxiv.org/abs/2612.25625"
+      ]
+    },
+    {
+      "id": "arxiv-3b0cdfea1394",
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "summary": "A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We study this distinction in zero-shot language-model classification using existing predictions on HuffPost, Amazon reviews, Yelp, and TweetTopic. We apply an established rate decomposition rather than propose a new mathematical identity or a universal robustness score. Fourteen dataset--model cells evaluated over fixed panels of three or four prompts show that conclusions depend on the chosen prompt panel and on the interpretation of the labels. Paired item bootstrap intervals have empirical null coverage between 93.8% and 96.6% in simulations derived from the observed panels. Controlled composition and conditional-prediction shifts expose an important failure boundary: an explicit class-support screen rarely permits attribution intervals for sparse-class TweetTopic samples, despite adequate coverage for overall accuracy changes. A completed human audit further qualifies the interpretation of TweetTopic degradation. The contribution is a bounded empirical diagnostic study: accuracy ratios should be accompanied by absolute performance, class-conditional analysis, prompt uncertainty, and explicit support checks. This study does not establish causal mechanisms, intervention benefit, or generalization to unseen prompt families.",
+      "authors": [
+        "Manisha Arora",
+        "Siddarth Ranganathan",
+        "Shrimanta Satpati"
+      ],
+      "url": "https://arxiv.org/abs/2612.25438",
+      "pdf_url": "https://arxiv.org/pdf/2612.25438",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25438",
+      "dedupe_keys": [
+        "arxiv:2612.25438",
+        "external:2612.25438",
+        "title:temporalaccuracychangesandpromptsensitivityinzeroshotllmclassifiers",
+        "url:https://arxiv.org/abs/2612.25438"
+      ]
+    },
+    {
+      "id": "arxiv-b0d2de0b9628",
+      "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "summary": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Bangladeshi law. BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials, with lawyer-authored reference answers for the written questions. Beyond providing a benchmark for Bangla legal question answering, BaLeQA introduces a comprehensive evaluation setup that examines both answer selection and open-ended legal reasoning. For MCQs, we assess option dependence, positional sensitivity and prompt effects through controlled perturbations. For open-ended questions, we introduce a human-in-the-loop evaluation framework that assesses model responses using a lawyer-validated rubric. This distinguishes BaLeQA from benchmarks that assess only closed-form legal knowledge or rely on automated evaluation alone. Experiments across diverse model families show that GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance, while Bangla-legal-specialized models consistently underperform stronger general-purpose systems.",
+      "authors": [
+        "Shuchismita Anwar",
+        "Swakkhar Shatabda",
+        "Mousumi Akter"
+      ],
+      "url": "https://arxiv.org/abs/2612.25477",
+      "pdf_url": "https://arxiv.org/pdf/2612.25477",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-17T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.16,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.25477",
+      "dedupe_keys": [
+        "arxiv:2612.25477",
+        "external:2612.25477",
+        "title:baleqaabenchmarkforbanglalegalquestionanswering",
+        "url:https://arxiv.org/abs/2612.25477"
+      ]
+    }
+  ]
+}
