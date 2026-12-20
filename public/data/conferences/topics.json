@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T15:58:34.999055+00:00",
-  "total_papers": 35528,
-  "summary": "全部论文库共 35528 篇，其中 27061 篇获得至少一个主题标签，8467 篇暂未明确归类。主题信号最强的方向为大模型（11051篇）、训练与系统（8804篇）、评测与安全（8465篇）、检索与知识（5235篇）、推理（4706篇）。主题支持多标签，因此各主题计数之和大于论文总数。",
+  "generated_at": "2026-12-20T08:08:59.064985+00:00",
+  "total_papers": 35533,
+  "summary": "全部论文库共 35533 篇，其中 27066 篇获得至少一个主题标签，8467 篇暂未明确归类。主题信号最强的方向为大模型（11050篇）、训练与系统（8804篇）、评测与安全（8470篇）、检索与知识（5231篇）、推理（4706篇）。主题支持多标签，因此各主题计数之和大于论文总数。",
   "topics": [
     {
       "name": "大模型",
-      "count": 11051,
+      "count": 11050,
       "share": 31.1,
       "conferences": [
         {
@@ -51,7 +51,7 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 18
+          "count": 17
         }
       ]
     },
@@ -109,7 +109,7 @@
     },
     {
       "name": "评测与安全",
-      "count": 8465,
+      "count": 8470,
       "share": 23.8,
       "conferences": [
         {
@@ -155,13 +155,13 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 17
+          "count": 22
         }
       ]
     },
     {
       "name": "检索与知识",
-      "count": 5235,
+      "count": 5231,
       "share": 14.7,
       "conferences": [
         {
@@ -207,7 +207,7 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 11
+          "count": 7
         }
       ]
     },
@@ -265,7 +265,7 @@
     },
     {
       "name": "生成与视觉",
-      "count": 4025,
+      "count": 4031,
       "share": 11.3,
       "conferences": [
         {
@@ -311,13 +311,13 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 16
+          "count": 22
         }
       ]
     },
     {
       "name": "多模态",
-      "count": 3798,
+      "count": 3808,
       "share": 10.7,
       "conferences": [
         {
@@ -363,13 +363,13 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 8
+          "count": 18
         }
       ]
     },
     {
       "name": "Agent",
-      "count": 3768,
+      "count": 3772,
       "share": 10.6,
       "conferences": [
         {
@@ -415,13 +415,13 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 21
+          "count": 25
         }
       ]
     },
     {
       "name": "AI for Science",
-      "count": 1042,
+      "count": 1043,
       "share": 2.9,
       "conferences": [
         {
@@ -463,12 +463,17 @@
           "slug": "ijcai-2026",
           "name": "IJCAI 2026",
           "count": 38
+        },
+        {
+          "slug": "preprints-2026",
+          "name": "高质量预印本 2026",
+          "count": 1
         }
       ]
     },
     {
       "name": "机器人与具身",
-      "count": 999,
+      "count": 1006,
       "share": 2.8,
       "conferences": [
         {
@@ -514,13 +519,13 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 10
+          "count": 17
         }
       ]
     },
     {
       "name": "语音与音频",
-      "count": 655,
+      "count": 657,
       "share": 1.8,
       "conferences": [
         {
@@ -566,7 +571,7 @@
         {
           "slug": "preprints-2026",
           "name": "高质量预印本 2026",
-          "count": 2
+          "count": 4
         }
       ]
     }
