@@ -1,0 +1,465 @@
+{
+  "issue_date": "2026-12-29",
+  "issue_number": 40,
+  "generated_at": "2026-12-29T12:41:21.753227+08:00",
+  "description": "从 4 个数据通道收录 11 条 AI 研究更新，聚焦Agent、大模型、检索与知识。",
+  "ai_enabled": false,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "empty",
+      "item_count": 0,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 9,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "huggingface-0295da197914",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the policy itself, and amplifies the contrast between the velocity predictions with and without those tokens during flow integration. We show that ContrastFlow substantially improves the vision-language-action model π_{0.5} and the world action model Cosmos3 on the out-of-distribution tests of LIBERO-PRO and the 120 tasks of RoboLab in simulation. In real-world evaluations across four fine-grained manipulation tasks, our method improves the performance of five models (π_{0.5}, MolmoAct2, Anchor-Align, Cosmos3-Edge, and Qwen-GR00T) spanning three architectures while incurring minimal inference overhead. We further show, through a detailed analysis, that ContrastFlow shifts action plans toward the target and reduces their variance by about half. Project Page: contrastflow.github.io",
+      "authors": [
+        "Dwip Dalal",
+        "Chahit Jain",
+        "Aditya Potnis",
+        "Paul Pamichev",
+        "Yanlin Chen",
+        "Svetlana Lazebnik",
+        "Unnat Jain"
+      ],
+      "url": "https://arxiv.org/abs/2612.27445",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "推理",
+        "训练与系统",
+        "community pick"
+      ],
+      "score": 26.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.27445",
+      "dedupe_keys": [
+        "arxiv:2612.27445",
+        "external:2612.27445",
+        "title:improvinggeneralistpoliciesviacontrastiveflowattesttime",
+        "url:https://arxiv.org/abs/2612.27445"
+      ]
+    },
+    {
+      "id": "rss-359b601d6f1c",
+      "title": "Astryx: Building a Design System With the Community",
+      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
+      "authors": [],
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Meta Engineering",
+      "kind": "report",
+      "published_at": "2026-12-28T17:00:17+00:00",
+      "venue": "Meta Engineering 官方博客",
+      "tags": [
+        "Agent",
+        "Open Source",
+        "Web"
+      ],
+      "score": 25.77,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:astryxbuildingadesignsystemwiththecommunity",
+        "url:https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community"
+      ]
+    },
+    {
+      "id": "huggingface-a75090c3e0e0",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.",
+      "authors": [
+        "Wenrui Bao",
+        "Xinxin Liu",
+        "Bin Ren",
+        "Yunhao Ge",
+        "Yuzhang Shang"
+      ],
+      "url": "https://arxiv.org/abs/2612.42338",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "推理",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 25.71,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.42338",
+      "dedupe_keys": [
+        "arxiv:2612.42338",
+        "external:2612.42338",
+        "title:code2world2actioncodeguidedworldactionmodels",
+        "url:https://arxiv.org/abs/2612.42338"
+      ]
+    },
+    {
+      "id": "huggingface-f15116874f57",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier closed-source realtime voice models on WavAgentBench while preserving foundational spoken and full-duplex capabilities. Finally, we conduct systematic attribution analyses over trajectory synthesis paradigms, role pools, SFT data composition, harness protocols, and RL mechanisms, and open-source the complete framework, benchmark, data, and model weights.",
+      "authors": [
+        "Yangzhuo Li",
+        "Yifu Chen",
+        "Shengpeng Ji",
+        "Shangyue Jia",
+        "Hongchen Pan",
+        "Changhao Pan",
+        "Jingyu Lu",
+        "Tianle Liang",
+        "Haorong Ying",
+        "Wenrui Liu",
+        "Fei Liu",
+        "Sitong Cheng",
+        "Liumeng Xue",
+        "Lin Li",
+        "Qingyang Hong"
+      ],
+      "url": "https://arxiv.org/abs/2612.41890",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 23.21,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41890",
+      "dedupe_keys": [
+        "arxiv:2612.41890",
+        "external:2612.41890",
+        "title:chronicleaunifieddataposttrainingandevaluationframeworkforrealtimedualbrainvoiceagents",
+        "url:https://arxiv.org/abs/2612.41890"
+      ]
+    },
+    {
+      "id": "huggingface-f753051e04fd",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+      "authors": [
+        "Yuning Gong",
+        "Chenjie Cao",
+        "Tengfei Wang",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Junta Wu",
+        "Zhenwei Wang",
+        "Yuanyuan Gao",
+        "Yangfu Li",
+        "Hao Yu",
+        "Yanci Zhang",
+        "Chunchao Guo"
+      ],
+      "url": "https://arxiv.org/abs/2612.42213",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "训练与系统",
+        "生成与创造",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 23.21,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.42213",
+      "dedupe_keys": [
+        "arxiv:2612.42213",
+        "external:2612.42213",
+        "title:terraweldpersistent3dworldsfromimperfectgeneratedviews",
+        "url:https://arxiv.org/abs/2612.42213"
+      ]
+    },
+    {
+      "id": "huggingface-2be8af6c0f79",
+      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+      "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.",
+      "authors": [
+        "Xunzhi Zheng",
+        "Dan Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.40950",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 21.71,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.40950",
+      "dedupe_keys": [
+        "arxiv:2612.40950",
+        "external:2612.40950",
+        "title:sift4dlearningselectivetransferforfeedforward4dreconstructionandtrackinginrealworldvideos",
+        "url:https://arxiv.org/abs/2612.40950"
+      ]
+    },
+    {
+      "id": "huggingface-60beaf86c8ee",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.",
+      "authors": [
+        "Juhyun Park",
+        "Hyunjun Jang",
+        "Seungwon Lim",
+        "Sunghwan Kim",
+        "Junhee Cho",
+        "Dongwook Choi",
+        "Minseok Kang",
+        "Dongha Lee",
+        "Jinyoung Yeo"
+      ],
+      "url": "https://arxiv.org/abs/2612.32646",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "多模态",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 21.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.32646",
+      "dedupe_keys": [
+        "arxiv:2612.32646",
+        "external:2612.32646",
+        "title:towardseverydayegocentricassistantsbenchmarkingmemoryacrossrecurringdailyexperiences",
+        "url:https://arxiv.org/abs/2612.32646"
+      ]
+    },
+    {
+      "id": "huggingface-86be4b8a5ca8",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.",
+      "authors": [
+        "Luca Moroni",
+        "Raffaele Pisano",
+        "Bruno Francesco Nocera",
+        "Luca Gioffré",
+        "Marina Iuliana Aur",
+        "Elena Marafatto",
+        "Alberte Fernández-Castro",
+        "Francesco Ortame",
+        "Roberto Navigli"
+      ],
+      "url": "https://arxiv.org/abs/2612.27322",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-16T16:47:52+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 21.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.27322",
+      "dedupe_keys": [
+        "arxiv:2612.27322",
+        "external:2612.27322",
+        "title:minervaetraininganopensourcemultilingualmoewithtwopivotlanguages",
+        "url:https://arxiv.org/abs/2612.27322"
+      ]
+    },
+    {
+      "id": "huggingface-81498dba99df",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
+      "authors": [
+        "Levi Harris",
+        "Danish Mansoor",
+        "Auroop Ganguly"
+      ],
+      "url": "https://arxiv.org/abs/2612.40160",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "检索与知识",
+        "community pick"
+      ],
+      "score": 16.71,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.40160",
+      "dedupe_keys": [
+        "arxiv:2612.40160",
+        "external:2612.40160",
+        "title:producterrornetworksadeeplearningframeworkforprobabilisticbiascorrectionofradarrainfallerrorsacrossconus",
+        "url:https://arxiv.org/abs/2612.40160"
+      ]
+    },
+    {
+      "id": "huggingface-bb3c27916cb2",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperforms the existing methods we test. When the ciphertext is segmented and each cipher element stands for just one letter, existing tools can still lead. On a previously undeciphered letter of Cosimo I de' Medici without a surviving key, our method recovers readable Italian that matches historical accounts. We also release a web interface and plan to release an open-source library.",
+      "authors": [
+        "Prabal Gupta"
+      ],
+      "url": "https://arxiv.org/abs/2612.38874",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "检索与知识",
+        "community pick"
+      ],
+      "score": 16.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.38874",
+      "dedupe_keys": [
+        "arxiv:2612.38874",
+        "external:2612.38874",
+        "title:unsupervisedjointsegmentationanddeciphermentofsubstitutionciphers",
+        "url:https://arxiv.org/abs/2612.38874"
+      ]
+    },
+    {
+      "id": "huggingface-ab117a167352",
+      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+      "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+      "authors": [
+        "Yang Liu",
+        "Yifeng Fan",
+        "Li Wan",
+        "Yiteng Huang",
+        "Florian Pinel",
+        "Yong Xu",
+        "Jinxi Guo",
+        "Surya Appini",
+        "Ankur Bansal",
+        "Yangyang Shi",
+        "Saurabh Adya",
+        "Ming Sun",
+        "Florian Metze",
+        "Ahmed Aly"
+      ],
+      "url": "https://arxiv.org/abs/2612.38166",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 16.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.38166",
+      "dedupe_keys": [
+        "arxiv:2612.38166",
+        "external:2612.38166",
+        "title:afjevaudiofaithfuljevmodelsthatkeeplisteningastheylearnnewskills",
+        "url:https://arxiv.org/abs/2612.38166"
+      ]
+    }
+  ]
+}
