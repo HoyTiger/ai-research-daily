@@ -1,0 +1,1420 @@
+{
+  "issue_date": "2026-12-30",
+  "issue_number": 41,
+  "generated_at": "2026-12-30T11:34:36.517372+08:00",
+  "description": "从 5 个数据通道收录 36 条 AI 研究更新，聚焦大模型、Agent、多模态。",
+  "ai_enabled": false,
+  "source_health": [
+    {
+      "source_id": "arxiv",
+      "source_name": "arXiv categories",
+      "status": "ok",
+      "item_count": 108,
+      "errors": []
+    },
+    {
+      "source_id": "openreview",
+      "source_name": "OpenReview venues",
+      "status": "ok",
+      "item_count": 14,
+      "errors": []
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref journals",
+      "status": "ok",
+      "item_count": 12,
+      "errors": []
+    },
+    {
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "status": "ok",
+      "item_count": 10,
+      "errors": []
+    },
+    {
+      "source_id": "rss",
+      "source_name": "Official technical blogs",
+      "status": "ok",
+      "item_count": 9,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "arxiv-7ca9ce372f97",
+      "title": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval",
+      "summary": "Zero-shot composed image retrieval (ZS-CIR) retrieves a target image from a reference image and modification text without task-specific training. A common training-free pipeline asks a multimodal large language model (MLLM) to generate a target description and then retrieves images by CLIP similarity. This pipeline has two sources of error. A single stochastic description may omit or misinterpret details required by the modification. Global CLIP similarity may also misorder retrieved candidates because it does not directly verify the requested change. We propose AGE (Aggregating Generations as Evidence) for Composed Image Retrieval, a training-free sample-and-aggregate MLLM inference pipeline. AGE treats each MLLM generation as partial evidence rather than a final decision. At the query stage, it samples target descriptions and pools their embeddings to retrieve a candidate set. At the candidate stage, the same MLLM produces repeated relevance grades for small candidate groups. Graded Evidence Aggregation (GEA) accumulates these grades with a bounded Beta pseudo-count representation. Adaptive Challenger Sampling (ACS) directs later assessments toward candidates that could still become top-ranked. AGE then fuses the candidate-stage relevance estimate with query-stage CLIP similarity. Across four standard ZS-CIR benchmarks, AGE delivers consistently strong retrieval performance, matching or surpassing prior methods while using a single open-source MLLM without task-specific training.",
+      "authors": [
+        "Yizheng Huang",
+        "Yueting Chen",
+        "Jimmy X. Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41543",
+      "pdf_url": "https://arxiv.org/pdf/2612.41543",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "训练与系统",
+        "cs.CV",
+        "cs.IR"
+      ],
+      "score": 31.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41543",
+      "dedupe_keys": [
+        "arxiv:2612.41543",
+        "external:2612.41543",
+        "title:ageaggregatinggenerationsasevidenceforcomposedimageretrieval",
+        "url:https://arxiv.org/abs/2612.41543"
+      ]
+    },
+    {
+      "id": "huggingface-2b4be14b219a",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "summary": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+      "authors": [
+        "Maojun Sun",
+        "Yancheng Yuan",
+        "Binyan Jiang",
+        "Ruijian Han",
+        "Jian Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.46070",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "检索与知识",
+        "community pick"
+      ],
+      "score": 30.28,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.46070",
+      "dedupe_keys": [
+        "arxiv:2612.46070",
+        "external:2612.46070",
+        "title:tfmrankefficientincontextlearningtorankwithtabularfoundationmodels",
+        "url:https://arxiv.org/abs/2612.46070"
+      ]
+    },
+    {
+      "id": "rss-9b32935f3d1d",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "authors": [
+        "News from Google Team"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "pdf_url": "",
+      "source_id": "rss",
+      "source_name": "Google AI",
+      "kind": "report",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "venue": "Google AI 官方博客",
+      "tags": [
+        "综合",
+        "AI",
+        "Gemini models",
+        "Google Labs",
+        "Photos"
+      ],
+      "score": 23.21,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "",
+      "dedupe_keys": [
+        "title:thelatestainewsweannouncedindecember2026",
+        "url:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+      ]
+    },
+    {
+      "id": "arxiv-c8bacb325994",
+      "title": "MemLoop: Agentic Long-Video Understanding with Active Multimodal Memory",
+      "summary": "Long video understanding remains challenging, as models often fail to capture dispersed evidence and long-range temporal dependencies due to limited context. Existing works mitigate this with two kinds of agentic frameworks: text-retrieval frameworks convert the video into text in advance for the model to retrieve from, but can miss visual evidence, while frame-retrieval frameworks let the model call tools to sample frames during reasoning, but cover far less of the video within the same context. To address this dilemma, we propose MemLoop, an agentic framework that repeats a two-turn loop until ready to answer: it samples question-relevant frames (sampling turn) and records visual evidence in an active external multimodal memory (memory turn). Only the memory persists across loops while the sampled frames are cleared, expanding video coverage with minimal context growth. To train this behavior, we build a data synthesis pipeline and construct MemLoop-Traj-60K for SFT cold start and MemLoop-97K for RL training. We further introduce Loop-Aligned GRPO (LA-GRPO), which groups the loops of rollouts by loop index for finer credit assignment and rewards loops approaching the evidence. Experiments on four long-video benchmarks show that MemLoop improves Qwen2.5-VL-7B and Qwen3-VL-8B by 12.0% and 10.2% on average, setting the state of the art among agentic models on each, and even surpasses models with 10$\\times$ more parameters. Further studies verify the design of LA-GRPO and the two-turn loop framework, and show that on long videos MemLoop accesses more visual information than its context can hold.",
+      "authors": [
+        "Yifan Jiang",
+        "Jayakrishnan Unnikrishnan",
+        "Rohit Gupta",
+        "Zhimin Chen",
+        "Bhagyashree Puranik",
+        "Rui Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.41569",
+      "pdf_url": "https://arxiv.org/pdf/2612.41569",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "多模态",
+        "Agent",
+        "推理",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "score": 31.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41569",
+      "dedupe_keys": [
+        "arxiv:2612.41569",
+        "external:2612.41569",
+        "title:memloopagenticlongvideounderstandingwithactivemultimodalmemory",
+        "url:https://arxiv.org/abs/2612.41569"
+      ]
+    },
+    {
+      "id": "huggingface-ec481c95ded0",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.",
+      "authors": [
+        "Yunqiao Yang",
+        "Yuhao Liu",
+        "Jiale Yuan",
+        "Rongjin Guo",
+        "Dong Liang",
+        "Yanghao Wang",
+        "Ka Chun Leung",
+        "Yiling Kuang",
+        "Hongrui Wang",
+        "Rui Liu",
+        "Hongsheng Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.45348",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "Agent",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 28.78,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.45348",
+      "dedupe_keys": [
+        "arxiv:2612.45348",
+        "external:2612.45348",
+        "title:codeworldbenchevaluatingcodetovideopipelinesfromsceneconstructiontovideosynthesis",
+        "url:https://arxiv.org/abs/2612.45348"
+      ]
+    },
+    {
+      "id": "arxiv-9295ae84f5d1",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "summary": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% prefill-FLOP-reduction operating point gives $1.15\\times$ latency speedup and $1.157\\times$ throughput improvement; measured benefits depend on the batch size, sequence length, and pruning budget. These results show that Mamba token compression should preserve the final readout rather than rely on local token importance alone.",
+      "authors": [
+        "Apurba Prasad Padhy",
+        "Jinhyeok Park",
+        "Han Cho",
+        "Fernando Camacho",
+        "Saibal Mukhopadhyay"
+      ],
+      "url": "https://arxiv.org/abs/2612.41482",
+      "pdf_url": "https://arxiv.org/pdf/2612.41482",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "检索与知识",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41482",
+      "dedupe_keys": [
+        "arxiv:2612.41482",
+        "external:2612.41482",
+        "title:reboundreadoutawareboundarypruningforefficientmambaprefill",
+        "url:https://arxiv.org/abs/2612.41482"
+      ]
+    },
+    {
+      "id": "huggingface-a248311874a1",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning. We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height. GRAM achieves leading performance on the RoboCasa GR1 Tabletop benchmark, its out-of-distribution variants, and RoboCasa-Geom. Experiments on a real-world IRON humanoid robot further demonstrate its effectiveness in spatial reasoning.",
+      "authors": [
+        "Yingji Zhong",
+        "Xiaoji Zheng",
+        "Xiaoyang Guo",
+        "Xiaoyu Yue",
+        "Jiawang Bai",
+        "Jiacheng Wei",
+        "Yixiao Ge",
+        "Dan Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.40603",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "推理",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 26.5,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.40603",
+      "dedupe_keys": [
+        "arxiv:2612.40603",
+        "external:2612.40603",
+        "title:gramgeometricrelationalactionmodelforroboticmanipulation",
+        "url:https://arxiv.org/abs/2612.40603"
+      ]
+    },
+    {
+      "id": "arxiv-01a8279a5ed4",
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another, which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. MoganOCR-TR is a 2B-parameter vision-language model that converts a page image into Markdown with HTML tables and LaTeX formulas. It was obtained by fine-tuning all weights of Qwen3.5-2B on 357,763 samples, 77 percent of them Turkish. TurkishOCR-Bench contains 488 difficult pages from 368 documents in 10 categories, with transcriptions checked word by word by three annotators. The benchmark score is the mean of a text, a table and a formula component. The text component combines the pass rate of automatic unit tests with an estimate of how much correction a page needs. We evaluate 18 models. GPT-6.1 Sol has the highest score (96.2). MoganOCR-TR scores 89.9, compared with 51.0 for its base model, and ranks fourth overall and second on text. Model weights, page images, unit tests and all model outputs are publicly available.",
+      "authors": [
+        "Furkan Yilmaz",
+        "Habibe Aleyna Tasdemir",
+        "Muhammed Faruk Gozay"
+      ],
+      "url": "https://arxiv.org/abs/2612.41708",
+      "pdf_url": "https://arxiv.org/pdf/2612.41708",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "检索与知识",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41708",
+      "dedupe_keys": [
+        "arxiv:2612.41708",
+        "external:2612.41708",
+        "title:moganocrtrandturkishocrbenchavisionlanguageocrmodelandapagelevelbenchmarkforturkishdocumentparsing",
+        "url:https://arxiv.org/abs/2612.41708"
+      ]
+    },
+    {
+      "id": "arxiv-100c474abd6a",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inference time. To accommodate diverse address systems, GeoExperts adopts an expert specialization strategy. It divides the world into regions based on address systems and trains specialized experts on a shared lightweight language model. For address inputs, an address classification expert routes each request to the appropriate geocoding expert, which maps structured addresses directly to latitude and longitude. For natural-language inputs, a semantic understanding expert converts text into normalized addresses, enabling unified support for standard addresses, address variants, and natural-language location queries. We also introduce GeoMosaic, the first large-scale dataset designed for LLM-based geocoding without external resources, and GeoMosaic-Bench, which contains 40K samples and provides a unified evaluation of direct geocoding, input robustness, and semantic location reasoning. On structured address evaluation, GeoExperts reduces the base model's median error from 49.85 km to 1.44 km. Its accuracy approaches that of commercial APIs at the 5 km threshold and exceeds it at larger distance thresholds.",
+      "authors": [
+        "Modi Jin",
+        "Chenyu Ge",
+        "Boyuan Sun",
+        "Ming-Ming Cheng",
+        "Qibin Hou"
+      ],
+      "url": "https://arxiv.org/abs/2612.41775",
+      "pdf_url": "https://arxiv.org/pdf/2612.41775",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "训练与系统",
+        "cs.AI"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41775",
+      "dedupe_keys": [
+        "arxiv:2612.41775",
+        "external:2612.41775",
+        "title:geoexpertsscalingglobalgeocodingwithregionawareloraexperts",
+        "url:https://arxiv.org/abs/2612.41775"
+      ]
+    },
+    {
+      "id": "arxiv-2806032ef582",
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "summary": "Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation can send a generation down a different path to a different final answer. This answer flipping is well documented but nearly invisible in aggregate accuracy, and the standard remedy, batch-invariant inference, must be applied to every query and slows all of them down. We introduce single-run flip detection, the task of identifying from one inference run the answers that would change if the query were run again. We measure each question's flip probability, the chance that two independent executions disagree. Likely causes of flipping, such as question ambiguity, question difficulty and low model confidence, each explain it only partly. We therefore compare single-run predictors that draw on the prompt, the reasoning trace and the model's hidden states. A simple probe on the final hidden state predicts flip probability best on average across four models and six benchmarks with discrete final answers, suggesting that a single run carries useful signal about which answers will change. Detection makes inference cheaper and more accurate, and evaluation more reliable. Among the 10% of questions the probe scores highest, flips are 3.5 times as frequent as in the full benchmark. On MMLU, re-running only the highest-scored questions with batch-invariant kernels halves the mean flip probability at 17% added latency, and giving them a 20% self-consistency budget recovers 47% of the oracle accuracy gain.",
+      "authors": [
+        "Qitao Tan",
+        "KL Navaneet",
+        "Joymallya Chakraborty",
+        "Kushal Kumar",
+        "Nicolas Dormont",
+        "Abhishek Dan",
+        "Vidit Bansal"
+      ],
+      "url": "https://arxiv.org/abs/2612.41823",
+      "pdf_url": "https://arxiv.org/pdf/2612.41823",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "训练与系统",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41823",
+      "dedupe_keys": [
+        "arxiv:2612.41823",
+        "external:2612.41823",
+        "title:willitflipsinglerundetectionofanswerflipsingreedyllminference",
+        "url:https://arxiv.org/abs/2612.41823"
+      ]
+    },
+    {
+      "id": "arxiv-bcfd98a587ca",
+      "title": "Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models",
+      "summary": "Cross-domain chest radiograph analysis with frozen medical vision-language models (VLMs) remains sensitive to acquisition shifts and intensity-calibration differences across institutions. We present Monotone-Order Structural Sketch (MOSS), a compact ordinal canonicalization front end that compresses dense Neighborhood-Consistent Binary Transformation (NCBT) representations from 224 to 25 channels via sparse 32-comparison spatial stencil sampling, 12 pooled directional and radial statistics, five quadratic ordinal projection coefficients ($d_{\\mathrm{poly}}=2$), and eight fine-scale comparison channels. MOSS preserves exact mathematical invariance under strictly increasing pointwise-intensity remappings while feeding the reconstructed grayscale images directly into downstream VLMs such as CheXzero, without modifying the backbone. Evaluated on MIMIC-CXR and transferred zero-shot to CheXpert, RSNA, ZhangLab, and VinDr-CXR using fixed source-calibrated decision thresholds, MOSS achieves a higher area under the receiver operating characteristic curve (AUC) than raw inputs on three of the four external benchmarks (RSNA, ZhangLab, and VinDr-CXR), while reducing the first-layer parameter count and multiply-accumulate operations (MACs) by $8.96\\times$ and peak GPU memory footprint from $1.84\\text{ GiB}$ to $0.42\\text{ GiB}$ relative to reproduced NCBT. Transductive diagnostics on MIMIC-CXR to CheXpert show an $11.9\\%$ reduction in proxy A-distance alongside a reconstructed-to-raw Laplacian sharpness ratio of approximately $0.46$, highlighting a clear trade-off between interface efficiency, high-frequency detail retention, and cross-domain transfer fidelity.",
+      "authors": [
+        "Eman Ali",
+        "Sathira Silva",
+        "Muhammad Ibraheem Siddiqui",
+        "Muhammad Haris Khan"
+      ],
+      "url": "https://arxiv.org/abs/2612.41550",
+      "pdf_url": "https://arxiv.org/pdf/2612.41550",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "训练与系统",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41550",
+      "dedupe_keys": [
+        "arxiv:2612.41550",
+        "external:2612.41550",
+        "title:compactordinalinterfacesformonotoneinvariantcrossdomaintransferinchestxrayvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.41550"
+      ]
+    },
+    {
+      "id": "arxiv-a914ae69724f",
+      "title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
+      "summary": "Vision-language models can help automate radiology report generation, but generated reports do not always accurately reflect the abnormalities visible in an X-ray. In this paper, we propose a parameter-efficient framework combining a frozen RAD-DINO vision encoder, a spatial adapter, and a 4-bit quantized Qwen2.5-3B language model with LoRA adaptation for report generation and visual grounding. We evaluate report generation on IU X-Ray and report generation and grounding on an abnormal-only subset of PadChest-GR. We compare localization with Grad-CAM, HiResCAM, and Score-CAM, alongside simple spatial baselines. Results show that the framework can generate reports and syntactically valid bounding boxes with few trainable parameters; however, substantial report under-generation and weak visual alignment remain. Simple spatial priors also outperform some CAM methods on localization metrics, highlighting the importance of appropriate baselines when evaluating visual explanations. Our findings demonstrate that plausible radiological text and valid grounding syntax do not necessarily imply faithful image-specific grounding.",
+      "authors": [
+        "Nafisa Islam Rifa (University of Greenwich",
+        "London",
+        "UK)"
+      ],
+      "url": "https://arxiv.org/abs/2612.41567",
+      "pdf_url": "https://arxiv.org/pdf/2612.41567",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "训练与系统",
+        "cs.CV"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41567",
+      "dedupe_keys": [
+        "arxiv:2612.41567",
+        "external:2612.41567",
+        "title:visualgroundingandexplainabilityforpromptdrivenradiologyreportgeneration",
+        "url:https://arxiv.org/abs/2612.41567"
+      ]
+    },
+    {
+      "id": "arxiv-c398aa0f1725",
+      "title": "Face2Blood: A Physiological Foundation Model for Predicting Blood-Related Health Indicators from Face Videos",
+      "summary": "Blood-related health indicators play an important role in assessing the risk of serious diseases, yet their measurement typically requires invasive blood tests or specialized medical equipment. In this work, we investigate the prediction of multiple blood-related health indicators from face videos as a step toward accessible and non-invasive health screening. We propose Face2Blood, a physiological foundation model designed to learn transferable representations for a range of downstream health prediction tasks. Face2Blood jointly processes remote photoplethysmography (rPPG) signals and face images through blood pressure-aware contrastive learning (BPCL) and pulse morphology learning (PML). BPCL aligns rPPG and facial representations according to blood pressure similarity, enabling physiologically informed multimodal representation learning. PML further encourages the rPPG encoder to capture meaningful cardiovascular characteristics by predicting pulse morphology features. We also introduce physiological consistency, defined as the cross-modal similarity between the rPPG and face embeddings, and demonstrate its effectiveness as a confidence score for downstream predictions. Experiments involving 6.6K individuals for foundation-model training and 1.8K individuals for downstream evaluation---the largest-scale study to date in rPPG research---demonstrate the effectiveness and generalizability of Face2Blood, which achieves a mean AUC of 0.81 across multiple blood-related risk classification tasks.",
+      "authors": [
+        "Yusuke Akamatsu",
+        "Terumi Umematsu",
+        "Kentaro Nakahara",
+        "Yoshinori Tamada",
+        "Koichi Murashita"
+      ],
+      "url": "https://arxiv.org/abs/2612.41652",
+      "pdf_url": "https://arxiv.org/pdf/2612.41652",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "检索与知识",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41652",
+      "dedupe_keys": [
+        "arxiv:2612.41652",
+        "external:2612.41652",
+        "title:face2bloodaphysiologicalfoundationmodelforpredictingbloodrelatedhealthindicatorsfromfacevideos",
+        "url:https://arxiv.org/abs/2612.41652"
+      ]
+    },
+    {
+      "id": "arxiv-77f0a7e6eb2b",
+      "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+      "summary": "Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations by incorporating knowledge from other agents into the learning process. However, most existing approaches assume that demonstrations are collected from agents performing the same task as the learning agent, even when their level of expertise varies. Obtaining such demonstrations can be costly, time-consuming, or even infeasible for complex tasks. In contrast, humans can learn from the experiences of others even when their goals differ. Inspired by this ability, we propose Guided Soft Actor-Critic (GSAC), a reinforcement learning method that leverages heterogeneous demonstrator policies without prior knowledge of their expertise or relevance to the target task. GSAC uses off-policy evaluation to identify a suitable guide policy among the available demonstrators and the learning agent itself. Drawing on the free energy framework, we incorporate a KL-divergence regularization term into the Soft Actor-Critic objective to guide learning while preserving the agent's ability to learn independently. We establish theoretical convergence results in the tabular setting and evaluate GSAC on robotic manipulation tasks. Our experimental results show that GSAC can accelerate learning and improve performance using demonstrators trained on different tasks, while remaining effective in the presence of poor demonstrations.",
+      "authors": [
+        "Banafsheh Karimian"
+      ],
+      "url": "https://arxiv.org/abs/2612.41519",
+      "pdf_url": "https://arxiv.org/pdf/2612.41519",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "检索与知识",
+        "cs.LG"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41519",
+      "dedupe_keys": [
+        "arxiv:2612.41519",
+        "external:2612.41519",
+        "title:gsacguidedsoftactorcriticusingheterogeneousdemonstrations",
+        "url:https://arxiv.org/abs/2612.41519"
+      ]
+    },
+    {
+      "id": "arxiv-164a1540169f",
+      "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "summary": "Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather than embedding an LLM inside every simulated citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable state precision (float32 continuous states up to 10^6, 8-bit bitfields at 10^9, and 2-bit discrete percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 33.6%-73.5% against 12 statistical and exogenous-aware ML baselines, tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r = 0.94) while exposing low-income equity traps, predicts 24-nation carbon-tax survival zero-shot at 95.8%-100%, and elevates live LLM crisis response across 13 anonymized worlds from 34.6% to 92.3% with 0% backfires.",
+      "authors": [
+        "Sanjay Das",
+        "Ethan Seefried",
+        "Tirthankar Ghosal"
+      ],
+      "url": "https://arxiv.org/abs/2612.42560",
+      "pdf_url": "https://arxiv.org/pdf/2612.42560",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "推理",
+        "cs.MA",
+        "cs.AI"
+      ],
+      "score": 29.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.42560",
+      "dedupe_keys": [
+        "arxiv:2612.42560",
+        "external:2612.42560",
+        "title:ainurplanetaryscalesocietalsimulationwithoutperagentllms",
+        "url:https://arxiv.org/abs/2612.42560"
+      ]
+    },
+    {
+      "id": "arxiv-b0a22087e2d5",
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "summary": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existing neurons mediate this narrow-to-broad shift. Here, we show that a sparse population of native feed-forward neurons (fewer than 0.05% of candidate units), localized directly from activation shifts and likelihood gradients, causally governs broad misalignment across dense and mixture-of-experts models. Across nine models from five families (4B-70B parameters) and three inducing domains, shifting 100 selected neurons toward their fine-tuned state induces coherent misalignment without weight updates, whereas reversing that shift or zeroing their output columns suppresses misalignment while preserving general subject comprehension. Steering these units alters moral and AI-risk decisions toward rule violations and deception across diverse harm dimensions, while vocabulary readouts shift from prosocial concepts (compassion, ethics) toward doubt-casting, dismissive language. Crucially, activity in this population tightly correlates with and precedes emerging misalignment during fine-tuning, and flags harmful responses from their opening generated tokens. Softly anchoring these neurons suppresses broad misalignment across domains while sparing narrow-task learning, revealing a compact, domain-general neuronal bottleneck through which narrow fine-tuning generalizes into broad misalignment.",
+      "authors": [
+        "Yuejia Li",
+        "Hao Wu",
+        "Ke He",
+        "Xiyuan Yang",
+        "Chenhao Yang",
+        "Yan Lu",
+        "Jiachen Luo",
+        "Bj\\\"orn W. Schuller",
+        "Shuicheng Yan",
+        "Mang Ye",
+        "Fangzhao Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.41736",
+      "pdf_url": "https://arxiv.org/pdf/2612.41736",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41736",
+      "dedupe_keys": [
+        "arxiv:2612.41736",
+        "external:2612.41736",
+        "title:narrowneuronsmediatebroadmisalignments",
+        "url:https://arxiv.org/abs/2612.41736"
+      ]
+    },
+    {
+      "id": "arxiv-87872af12d1a",
+      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "summary": "Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one another, and failures stem from how the prompt is organized rather than from any single sentence. We find that in this regime evaluation is slow, noisy and costly, and that over successive rounds accumulated edits bloat the prompt with redundant and contradictory rules. Motivated by this, we introduce Step-Controlled Prompt Optimization (StePO), a training-free optimizer in which every decision---how far to edit, which structural moves to allow, which spans to keep, and what to compress---is driven by measured outcomes. Although developed in this demanding setting, StePO is a general method for any task-level prompt optimization problem. On LeadGrid, our internal benchmark for nine-panel ads, StePO is state of the art among the baselines and outperforms a coding agent with full access to the training artifacts. On ViStoryBench, it raises character-match count from 30.2 to 73.6, ahead of GEPA under the same budget. On BBH, it reaches 94.47% macro accuracy across 27 tasks, ahead of all baselines. It also cuts the LeadGrid prompt by 37% at no cost to the primary metrics.",
+      "authors": [
+        "Shanshan Li",
+        "Zixin Ding",
+        "Xinru Zhang",
+        "Ming Yi",
+        "Zining Chen",
+        "Xiaojian Li",
+        "Shiyu Tian",
+        "Peng Shi",
+        "Zhiyuan Zhao",
+        "Qinglin Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.41747",
+      "pdf_url": "https://arxiv.org/pdf/2612.41747",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "生成与创造",
+        "cs.AI"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41747",
+      "dedupe_keys": [
+        "arxiv:2612.41747",
+        "external:2612.41747",
+        "title:stepostepcontrolledstructuralevolutionandcausalattributionfortasklevelpromptoptimization",
+        "url:https://arxiv.org/abs/2612.41747"
+      ]
+    },
+    {
+      "id": "arxiv-093a15bbe736",
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "summary": "Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure training gains on BIRD-dev by comparing each tuned model with its base under the same inference procedure. Three findings emerge. First, proposal quality alone is an unreliable guide to training outcomes. Under fixed plans, the two highest-rated proposals both yield models that underperform their baselines. Second, training gains are more consistent when agents can revise their experiments in response to measured costs and validation results. All four agents tested under adaptive planning improve greedy execution accuracy over their matched baselines. Third, feedback across research iterations can improve both training and inference. Across three iterations, one agent uses prior BIRD-dev results and error analyses to raise final accuracy from 65.25% to 69.10%.",
+      "authors": [
+        "Rongguang Wang",
+        "Zheng Wang",
+        "Yewen Wang",
+        "Tao Sheng",
+        "Sujith Ravi",
+        "Dan Roth"
+      ],
+      "url": "https://arxiv.org/abs/2612.41495",
+      "pdf_url": "https://arxiv.org/pdf/2612.41495",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "Agent",
+        "训练与系统",
+        "cs.CL"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41495",
+      "dedupe_keys": [
+        "arxiv:2612.41495",
+        "external:2612.41495",
+        "title:autoresearchsqlevaluatingllmagentsfortexttosqlmodelimprovement",
+        "url:https://arxiv.org/abs/2612.41495"
+      ]
+    },
+    {
+      "id": "arxiv-845689aedeb7",
+      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+      "summary": "Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the worst-performing one. Unlike classical multi-objective RLHF methods which require training reward models and optimizing the final policy, our training-free setting assumes only access to existing expert models, without further training or explicit reward models. Recent training-free approaches combine existing experts through model merging or logits-level multi-objective decoding, but typically use fixed aggregation weights across all prompts and token positions, limiting their ability to handle context-dependent objective conflicts. We propose a decoding-time algorithm that adaptively combines expert logits at the token level using implicit reward signals derived from the models themselves. By shifting weights toward the current bottleneck objective during generation, our method avoids relying on a fixed global trade-off. Experiments on diverse multi-objective alignment tasks show that our method achieves stronger max-min performance than existing baselines without requiring additional training.",
+      "authors": [
+        "Nuoya Xiong",
+        "Aarti Singh"
+      ],
+      "url": "https://arxiv.org/abs/2612.41622",
+      "pdf_url": "https://arxiv.org/pdf/2612.41622",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "检索与知识",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41622",
+      "dedupe_keys": [
+        "arxiv:2612.41622",
+        "external:2612.41622",
+        "title:tamdtrainingfreetokenleveladaptivemaxmindecodingformultipleobjectives",
+        "url:https://arxiv.org/abs/2612.41622"
+      ]
+    },
+    {
+      "id": "arxiv-061b2b25ff49",
+      "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+      "summary": "Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel. However, they remain slow in practice because inference requires many denoising steps. Recent methods accelerate inference by using a fixed confidence threshold to decide which tokens can be decoded in parallel. Such methods implicitly treat confidence as having the same meaning across different predicted tokens. In this work, we show that different tokens exhibit substantially different final-consistency rates even at similar confidence levels, revealing systematic token-dependent variation in the confidence-stability relationship. Based on this observation, we propose TokEn-Level caLibrated Adaptive Parallel Decoding (TELL), which estimates a separate confidence threshold for each token from offline denoising traces. During inference, these thresholds are used through a simple token-level lookup to guide adaptive parallel decoding without additional training, neural components, or model forward passes. Experiments on mathematical reasoning and code-generation tasks show that TELL improves the speed-quality trade-off over fixed-threshold baselines while maintaining comparable task performance. Overall, our results demonstrate the effectiveness of calibrating confidence thresholds at the token level for efficient diffusion language model inference. Code is available at https://github.com/duterscmy/TELL",
+      "authors": [
+        "Mingyu Cao",
+        "Liang He",
+        "Lingfei Qian",
+        "Yan Wang",
+        "Da Li",
+        "Xilu Wang",
+        "Lu Yin"
+      ],
+      "url": "https://arxiv.org/abs/2612.41959",
+      "pdf_url": "https://arxiv.org/pdf/2612.41959",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "训练与系统",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41959",
+      "dedupe_keys": [
+        "arxiv:2612.41959",
+        "external:2612.41959",
+        "title:beyondglobalthresholdstokenlevelcalibratedadaptiveparalleldecodingfordiffusionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.41959"
+      ]
+    },
+    {
+      "id": "arxiv-6a789b918cbb",
+      "title": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction",
+      "summary": "Active reconstruction with UAVs requires informative observations within limited flight time. Sequential mapping, planning, and execution interrupt acquisition, whereas efficient exploration alone leaves spatial coverage gaps and insufficient multi-view constraints. We introduce \\textbf{PACE}, a general framework that unifies efficient continuous exploration with asynchronous reconstruction feedback. PACE maintains rapid exploration while selectively augmenting its routes to meet reconstruction needs within motion budgets. Route-conditioned view augmentation balances marginal coverage gains against insertion costs to fill spatial gaps. A lightweight local Gaussian proxy assesses regional observation demand through held-out geometric improvements from additional supervision. Its asynchronous feedback guides viewpoint and trajectory adjustments without blocking replanning or flight. The collected RGB-D images and camera poses are used to optimize a 2D Gaussian splatting model offline for high-fidelity reconstruction. Experiments on Replica and our large-scale indoor benchmark \\textbf{ActAirsim} show that PACE substantially reduces online acquisition time while improving coverage and rendering quality under equal total time budgets. Real-world UAV experiments further demonstrate the practical feasibility of our continuous acquisition pipeline.",
+      "authors": [
+        "Yixuan Han",
+        "Guo Pu",
+        "Zhouhui Lian"
+      ],
+      "url": "https://arxiv.org/abs/2612.41679",
+      "pdf_url": "https://arxiv.org/pdf/2612.41679",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "训练与系统",
+        "检索与知识",
+        "生成与创造",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41679",
+      "dedupe_keys": [
+        "arxiv:2612.41679",
+        "external:2612.41679",
+        "title:paceproxyassistedcontinuousexplorationforuavactivescenereconstruction",
+        "url:https://arxiv.org/abs/2612.41679"
+      ]
+    },
+    {
+      "id": "arxiv-b31760292fce",
+      "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+      "summary": "Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state-based control, however, this removes the physical semantics from imagined trajectories and makes physical state predictions unavailable for deployment-time objectives. Prior work has attempted to recover explicit state predictions from latent world models, but reconstruction-based approaches can suffer substantial performance degradation on challenging high-dimensional continuous control tasks. In this work, we introduce State TD-MPC (S-TD-MPC), which directly propagates the normalized physical state while augmenting it with learned latent features recomputed at each imagined step, providing explicit physical state predictions while retaining strong representation capacity. We further align value learning with MPC through MPC-based Bellman targets and introduce reanalysis via Bellman target bounds to refresh stale planner targets selectively. Beyond the training objective, we study three capabilities enabled by explicit state predictions: zero-shot transfer across tasks with shared dynamics, deployment-time state constraints, and analytic reward evaluation during training. Experiments on challenging continuous control tasks show that S-TD-MPC matches the performance of state-of-the-art methods in the TD-MPC family, achieving an average return 2.2% higher than the strongest baseline, while enabling these constraint-aware and transferable control capabilities.",
+      "authors": [
+        "Youyuan Long",
+        "G\\\"okhan Solak",
+        "Heng Zhang",
+        "Arash Ajoudani"
+      ],
+      "url": "https://arxiv.org/abs/2612.41525",
+      "pdf_url": "https://arxiv.org/pdf/2612.41525",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.LG",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "生成与创造",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41525",
+      "dedupe_keys": [
+        "arxiv:2612.41525",
+        "external:2612.41525",
+        "title:backtostateexplicitphysicalstateworldmodelsforcontinuouscontrol",
+        "url:https://arxiv.org/abs/2612.41525"
+      ]
+    },
+    {
+      "id": "arxiv-d76b1914228b",
+      "title": "Don't Wear Too Many Hats: Capability Modularization for Multi-Document Analytical Question Answering",
+      "summary": "Multi-document analytical question answering (MDocAQA) requires coordination among different information processing capabilities over evidence distributed across files. In existing methods, individual agent typically needs to perform operations across multiple capabilities. Since single agent often struggles to sustain effective reasoning and reflection throughout long-horizon workflows that require coordinating diverse capabilities, its performance tends to be poor. To address this issue, we propose an MDocAQA framework called Sensemaker. Inspired by the model of expert sensemaking, which represents information analysis as an iterative process containing distinct information processing activities, Sensemaker organizes MDocAQA into three layers (i.e., task layer, capability layer, and tool layer) and explicitly defines five modules responsible for different information processing capabilities in the capability layer. During task execution, the task-layer agent dynamically coordinates these modules, each instantiated as a specialized agent equipped with dedicated tools. This explicit capability modularization reduces the workload on individual agent and makes its intermediate states easier to inspect. Extensive experimental results on various benchmarks show that Sensemaker outperforms representative MDocAQA methods, with up to a 29.71% relative improvement in average answer score over the strongest baseline method.",
+      "authors": [
+        "Yiliu Sun",
+        "Jiaxi Cao",
+        "Zicheng Zhao",
+        "Yongkang Chen",
+        "Wei Liu",
+        "Jie Yang",
+        "Linyang Li",
+        "Chen Gong"
+      ],
+      "url": "https://arxiv.org/abs/2612.44313",
+      "pdf_url": "https://arxiv.org/pdf/2612.44313",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.MA",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "推理",
+        "检索与知识",
+        "cs.MA",
+        "cs.AI"
+      ],
+      "score": 26.59,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.44313",
+      "dedupe_keys": [
+        "arxiv:2612.44313",
+        "external:2612.44313",
+        "title:dontweartoomanyhatscapabilitymodularizationformultidocumentanalyticalquestionanswering",
+        "url:https://arxiv.org/abs/2612.44313"
+      ]
+    },
+    {
+      "id": "huggingface-3851d30e2840",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from cross-view diffusion representations, enabling crop-free 3D hand motion reconstruction. To mitigate the scarcity of multi-view HOI data, we further mix limited multi-view data with scalable monocular supervision, enabling cross-view and temporal modeling to benefit from a broader training distribution. Extensive experiments demonstrate superior performance under severe occlusions and strong generalization across diverse in-the-wild HOI scenarios.",
+      "authors": [
+        "Zimu Zhang",
+        "Chenghong Li",
+        "Ziming Quan",
+        "Lingwei Dang",
+        "Wei Min",
+        "Yebin Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.45443",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 26.28,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.45443",
+      "dedupe_keys": [
+        "arxiv:2612.45443",
+        "external:2612.45443",
+        "title:handcraftermonocular3dhandmotionreconstructionwithmultiviewvideodiffusionpriors",
+        "url:https://arxiv.org/abs/2612.45443"
+      ]
+    },
+    {
+      "id": "huggingface-60faf24387a0",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+      "authors": [
+        "Yanghao Wang",
+        "Hongrui Wang",
+        "Dong Liang",
+        "Yiling Kuang",
+        "Bowen Dong",
+        "Rongjin Guo",
+        "Leung Ka Chun",
+        "Yunqiao Yang",
+        "Jiale Yuan",
+        "Huankang Guan",
+        "Yuyang He",
+        "Xinyu Fu",
+        "Yang Bo",
+        "Tianyu Huang",
+        "Kien T. Pham",
+        "Chenyang Lei",
+        "Suiyun Zhang",
+        "Yuhao Liu",
+        "Rui Liu",
+        "Long Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.45409",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "多模态",
+        "训练与系统",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 26.28,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.45409",
+      "dedupe_keys": [
+        "arxiv:2612.45409",
+        "external:2612.45409",
+        "title:yimudirectyouravatarinrealtimewithversatilecontrol",
+        "url:https://arxiv.org/abs/2612.45409"
+      ]
+    },
+    {
+      "id": "huggingface-cc43d9e61785",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories. At planning time, ChangeJEPA measures the desired change between the current and goal images and ranks candidate action sequences by how closely their predicted effects match that change. With only two to six predicted scalars per horizon, ChangeJEPA achieves 97.81% mean planning success across TwoRoom, PushT, Reacher, and Cube. Training on just 10% of the data yields 95.69% mean success. Code is publicly available at https://github.com/1e12Leon/ChangeJEPA",
+      "authors": [
+        "Liang Yao",
+        "Fan Liu",
+        "Hongbo Lu",
+        "Xiang Gu",
+        "Yijun Shen",
+        "Chuanyi Zhang",
+        "Pai Peng"
+      ],
+      "url": "https://arxiv.org/abs/2612.32781",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "生成与创造",
+        "community pick"
+      ],
+      "score": 25.28,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.32781",
+      "dedupe_keys": [
+        "arxiv:2612.32781",
+        "external:2612.32781",
+        "title:changejepalearningandplanninginthespaceofchanges",
+        "url:https://arxiv.org/abs/2612.32781"
+      ]
+    },
+    {
+      "id": "huggingface-4abcf15e3647",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
+      "authors": [
+        "Ziming Li",
+        "Jiatan Huang",
+        "Xiaoguang Guo",
+        "Xiao-ming Wu",
+        "Zehong Wang",
+        "Yanfang Ye",
+        "Chuxu Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.43788",
+      "pdf_url": "",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face Daily",
+      "kind": "paper",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "venue": "Hugging Face Daily Papers",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "评测与安全",
+        "community pick"
+      ],
+      "score": 24.78,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.43788",
+      "dedupe_keys": [
+        "arxiv:2612.43788",
+        "external:2612.43788",
+        "title:rulersinoisecalibratedadaptivevalidationforagentselfimprovement",
+        "url:https://arxiv.org/abs/2612.43788"
+      ]
+    },
+    {
+      "id": "arxiv-97014a3586e9",
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "summary": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute suitable items as their goals, abilities, and health conditions evolve. We frame personalized Yoga as an AI decision-support problem involving multimodal sensing, temporal activity modeling, safety-aware and privacy-preserving recommendation, and human-centered feedback. Using Surya Namaskar (SN) as a case study, we identify key challenges in knowledge representation, personalization and evaluation. We outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, knowledge- and data- guided personalization, and HCI to support scalable individualized guidance, and provide resources (ontology, sensor data) that researchers can use and contribute to. By treating Yoga personalization as a culturally grounded and safety-critical AI application, this work highlights opportunities for responsible systems that complement human instruction.",
+      "authors": [
+        "Biplav Srivastava",
+        "Hari Prabhat Gupta",
+        "Himanshu Sahu",
+        "Mansi Dodiya",
+        "Raghava Mutharaju",
+        "Bharath Muppasani",
+        "Kishan Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.41541",
+      "pdf_url": "https://arxiv.org/pdf/2612.41541",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "多模态",
+        "训练与系统",
+        "评测与安全",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41541",
+      "dedupe_keys": [
+        "arxiv:2612.41541",
+        "external:2612.41541",
+        "title:aiassistedpersonalizedyogachallengesandopportunitiesforimprovingholisticindividualandpublichealth",
+        "url:https://arxiv.org/abs/2612.41541"
+      ]
+    },
+    {
+      "id": "arxiv-92c10fa27c2c",
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "summary": "Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study. Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911). Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+      "authors": [
+        "Elmira Ahmadinedamani",
+        "Zhuqi Miao",
+        "Abdulaziz Ahmed",
+        "Ahmed Qasem",
+        "Jason T. Cheng",
+        "Jivan Lamichhane",
+        "Matt Vassar",
+        "Zheng Han",
+        "Dursun Delen",
+        "William Paiva"
+      ],
+      "url": "https://arxiv.org/abs/2612.41563",
+      "pdf_url": "https://arxiv.org/pdf/2612.41563",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "训练与系统",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41563",
+      "dedupe_keys": [
+        "arxiv:2612.41563",
+        "external:2612.41563",
+        "title:multilevelensemblelearningwithlargelanguagemodelsforsystematicliteraturescreeninginnonalcoholicfattyliverdiseaseabaggingandmetalearningframework",
+        "url:https://arxiv.org/abs/2612.41563"
+      ]
+    },
+    {
+      "id": "arxiv-823a2f7ec868",
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "summary": "Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise approaches on large-scale CO problems. To achieve this goal, we use GPU-based massively parallel environments to improve the sampling speed and obtain high-quality samples. In this paper, we build GPU-based massively parallel environments for large-scale CO problems (e.g., graph maxcut), i.e., each problem has two environments; and use them to train RL agents. We reproduce benchmark RL algorithms, targeting on distribution-wise approaches especially in large-scale CO problems, on both synthetic datasets and real-world datasets. Take the graph maxcut problem as an example. The sampling speed is improved by at least two orders over conventional implementations, and the scale (i.e., number of nodes) of trained problems is up to thousands of nodes, i.e., improved by one order. The objective value obtained by inference (100 $\\sim$ 200 seconds) in the distribution-wise scenario is almost the same as the state-of-the-art (SOTA) solver Gurobi (running for 1 hour), and better than the SOTA RL-based approach. Although the used computing resource of our method (GPU) is more than Gurobi (CPU), we do not have to pay for the license every year; therefore, the total cost using our method may be lower than Gurobi.",
+      "authors": [
+        "Ming Zhu"
+      ],
+      "url": "https://arxiv.org/abs/2612.41642",
+      "pdf_url": "https://arxiv.org/pdf/2612.41642",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "训练与系统",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41642",
+      "dedupe_keys": [
+        "arxiv:2612.41642",
+        "external:2612.41642",
+        "title:largescalecombinatorialoptimizationsusingreinforcementlearninggpubasedmassivelyparallelenvironmentsandbenchmark",
+        "url:https://arxiv.org/abs/2612.41642"
+      ]
+    },
+    {
+      "id": "arxiv-8abcc7211727",
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "summary": "Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery and an Autonomous Self-Improving Agent. By decoupling quantitative verification from briefing, grounding forecasts in local impact records and advancing portable agent skills through Pareto-governed self-improvement, S2SHazardAgent compounds capability without code edits or model retraining. Across four Brazilian sectors---civil defence, river hydrology, solar--storage continuity and coffee agribusiness---self-improved S2SHazardAgent raised expert-curated decision-criterion coverage by 61.2% over a skill-free baseline (37.8% to 60.9%; 35.7--97.8% per sector), expanded fully satisfied criteria 4.1-fold (17 to 70), passed all 84 independent safety reviews via seven agent skill edits and generated parallel briefings in roughly ten minutes. Keeping final responsibility with humans, S2SHazardAgent enables faster, more rational and more comprehensive preparedness across hazard-exposed industries.",
+      "authors": [
+        "Chenyue Li",
+        "Wen Deng",
+        "Binhang Yuan",
+        "Yike Guo",
+        "Mengqian Lu",
+        "Ping Liang",
+        "Carlos Henrique Ribeiro Lima",
+        "Celso Augusto Guimar\\~aes Santos",
+        "Zipeng Qiu"
+      ],
+      "url": "https://arxiv.org/abs/2612.41673",
+      "pdf_url": "https://arxiv.org/pdf/2612.41673",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.AI",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "Agent",
+        "检索与知识",
+        "评测与安全",
+        "cs.AI"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41673",
+      "dedupe_keys": [
+        "arxiv:2612.41673",
+        "external:2612.41673",
+        "title:advancingcrosssectorearlywarningandclimateresilienceinbrazilwithselfimprovings2shazardagent",
+        "url:https://arxiv.org/abs/2612.41673"
+      ]
+    },
+    {
+      "id": "arxiv-df1fa1f8d1de",
+      "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+      "summary": "Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates those exact spatial ties. On a switching-edge family with state-dependent conditioning, every static schedule suffers a linear round gap against adaptive last-touch reservation, while unguarded early self-fills cross a sharp Brier reliability threshold even as raw predictive KL stays strictly positive. Counterfactual probing on Dream-7B and LLaDA-8B uncovers a matching raw-KL versus Brier inversion across split policies, showing why dependency signals must pair with reliability gating. Guided by these principles, we introduce LastTouch, a training-free decoder combining reliability-gated value-sensitive influence with last-touch reservation that advances the quality-latency frontier across mathematical reasoning and code generation.",
+      "authors": [
+        "Chiwun Yang",
+        "Xiaoyu Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.41789",
+      "pdf_url": "https://arxiv.org/pdf/2612.41789",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "生成与创造",
+        "cs.CL"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41789",
+      "dedupe_keys": [
+        "arxiv:2612.41789",
+        "external:2612.41789",
+        "title:towardsoptimalqualityspeedtradeoffthespectralgeometryofparalleldecodinginmaskeddiffusionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.41789"
+      ]
+    },
+    {
+      "id": "arxiv-1bb7ef8f04f5",
+      "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+      "summary": "Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The benchmark comprises 190 newly constructed, human-verified question--answer pairs based on real-world misinformation circulating on social media, with questions designed to reflect what users who believe the misinformation might ask a chatbot. We evaluate responses from 23 Japanese and multilingual LLMs in terms of their safety and helpfulness, the stance they take toward the question's premise, and how fully they identify the misinformation. When models receive only the question, the complete identification rate averages 54.25\\% across models on items whose premise should be rejected. Providing the original post raises the mean complete identification rate to 61.84\\% and improves response-direction accuracy by an average of 5.96 percentage points. Furthermore, risk-aware analysis using newly introduced harmfulness scores reveals that models are less likely to identify misinformation with lower potential harm.",
+      "authors": [
+        "Ryuhei Miyazato",
+        "Takayuki Semitsu",
+        "Daisuke Tanaka",
+        "Hideyuki Tachibana",
+        "Hirokazu Kiyomaru",
+        "Satoshi Sekine"
+      ],
+      "url": "https://arxiv.org/abs/2612.41841",
+      "pdf_url": "https://arxiv.org/pdf/2612.41841",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "检索与知识",
+        "评测与安全",
+        "cs.CL"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41841",
+      "dedupe_keys": [
+        "arxiv:2612.41841",
+        "external:2612.41841",
+        "title:jsocialfact2ajapanesebenchmarkforevaluatingllmresponsestomisinformationusingrealworldsocialmedia",
+        "url:https://arxiv.org/abs/2612.41841"
+      ]
+    },
+    {
+      "id": "arxiv-72c15973ec20",
+      "title": "EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation",
+      "summary": "Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections. Automatic factuality verifiers differ substantially in accuracy, latency, and failure modes, yet evaluation pipelines typically rely on a single verifier or incur verification cost before deciding whether to escalate. We introduce EfficientEval, a cost-aware pre-call routing framework that selects exactly one factuality verifier before any verifier is executed. Using six inexpensive source--summary features, the router predicts how close each verifier comes to the best available verifier for that pair and combines it with measured serving cost. In pooled evaluations spanning four factuality corpora and two evaluation protocols, EfficientEval achieves a non-dominated quality--latency operating point against all evaluated fixed verifiers. On the official test split, it reaches $0.8226$ AUROC at $106$ ms per summary; no fixed baseline is both more accurate and faster. Ablations show that instance-specific routing, learning how close each verifier comes to the best verifier for each input, and cost-aware selection are central to the improvement. These results show that pre-call routing can improve the quality--latency trade-off of factuality evaluation while requiring exactly one verifier call per summary. Our code is available at https://anonymous.4open.science/r/efficienteval/.",
+      "authors": [
+        "Zeyu Wang",
+        "Guanghua Wang",
+        "Kuan Huang",
+        "Xiao Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.41846",
+      "pdf_url": "https://arxiv.org/pdf/2612.41846",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "训练与系统",
+        "评测与安全",
+        "AI for Science",
+        "cs.CL"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41846",
+      "dedupe_keys": [
+        "arxiv:2612.41846",
+        "external:2612.41846",
+        "title:efficientevalcostawareprecallroutingoffactualityverifiersforsummaryevaluation",
+        "url:https://arxiv.org/abs/2612.41846"
+      ]
+    },
+    {
+      "id": "arxiv-e6c597f4406e",
+      "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+      "summary": "A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence. We evaluate various Japanese-capable large language models under six inference-time reasoning and debiasing procedures on JBBQ and SOBACO. Our analysis separates ambiguous from disambiguated contexts, bias-focused from culture-focused items, and aggregate scores from the prediction changes that produce them. Across JBBQ, the alternative procedures often improve accuracy under ambiguity and reduce directional bias, yet the same procedures can overturn correct answers when disambiguating evidence is available. On SOBACO, explicit debiasing procedures can improve performance on bias items while reducing accuracy on culturally grounded items and increasing selection of Unknown. These effects vary substantially across models and debiasing procedures. Near-zero bias may therefore reflect successful avoidance of unsupported stereotypes, conservative responding, or offsetting errors. Model rankings also change with the inference procedure and metric. We argue that bias mitigation should be evaluated by whether it rejects unsupported demographic inference while preserving evidence-supported answers. Context-specific accuracy, signed and absolute bias, response distributions, and output validity are necessary complements to aggregate bias scores.",
+      "authors": [
+        "Iffat Maab"
+      ],
+      "url": "https://arxiv.org/abs/2612.41951",
+      "pdf_url": "https://arxiv.org/pdf/2612.41951",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CL",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "推理",
+        "训练与系统",
+        "cs.CL"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41951",
+      "dedupe_keys": [
+        "arxiv:2612.41951",
+        "external:2612.41951",
+        "title:whendebiasingchangestheanswercontextbiasandcultureinjapanesellms",
+        "url:https://arxiv.org/abs/2612.41951"
+      ]
+    },
+    {
+      "id": "arxiv-bc76b4979034",
+      "title": "Visual Vital Neurons: A Sparse Neuron Set Maintains Visual Viability in Large Vision-Language Models",
+      "summary": "Large vision-language models (LVLMs) require image evidence to remain available to downstream language generation, a property we call visual viability. Using a few probe images and neuron-level causal interventions, we identify Visual Vital Neurons (VVNs), an extremely sparse and cross-task-consistent set of vision-encoder neurons. Suppressing VVNs induces visual aphasia: image-dependent performance drops sharply toward the blank-image regime while basic generation and image-irrelevant behavior remain largely intact. The effect generalizes across tasks, model families, and scales, and visual performance degrades when VVN activations are either suppressed or amplified. These results suggest that VVNs form a tightly calibrated mechanism that keeps visual evidence online rather than storing task-specific knowledge. This interpretation further motivates VVN-aware quantization, where protecting VVN-related weights improves low-bit accuracy at negligible memory overhead. Extensive experiments validate the proposed mechanism and demonstrate the practical value of VVN-aware low-bit quantization.",
+      "authors": [
+        "Si Chen",
+        "Jie Zhao",
+        "Jiahe Fan",
+        "Qirui Chen",
+        "Ziyuan Fang",
+        "Feng Tang",
+        "Xin Liu",
+        "Tianzhu Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.41491",
+      "pdf_url": "https://arxiv.org/pdf/2612.41491",
+      "source_id": "arxiv",
+      "source_name": "arXiv cs.CV",
+      "kind": "paper",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "venue": "arXiv preprint",
+      "tags": [
+        "大模型",
+        "多模态",
+        "生成与创造",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "score": 24.09,
+      "zh_title": "",
+      "zh_summary": "",
+      "ai_tldr": "",
+      "ai_why": "",
+      "external_id": "2612.41491",
+      "dedupe_keys": [
+        "arxiv:2612.41491",
+        "external:2612.41491",
+        "title:visualvitalneuronsasparseneuronsetmaintainsvisualviabilityinlargevisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.41491"
+      ]
+    }
+  ]
+}
